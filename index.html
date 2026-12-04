@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f6f8">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="金融学刷题">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<title>金融学 · 刷题</title>
+<style>
+:root {
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+  --ink: #15181f;
+  --ink-2: #3d434f;
+  --muted: #757d8c;
+  --line: #e7e9ee;
+  --line-2: #f0f1f5;
+  --accent: #3a5bd9;
+  --accent-deep: #2f4bc0;
+  --accent-weak: #eef1fe;
+  --ok: #0e9f6e;
+  --ok-bg: #e8f8f1;
+  --bad: #d63c3c;
+  --bad-bg: #fdeeee;
+  --warn: #b7791f;
+  --warn-bg: #fdf6e6;
+  --radius: 18px;
+  --radius-sm: 12px;
+  --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 8px 28px rgba(16, 24, 40, .06);
+  --sans: "PingFang SC", "HarmonyOS Sans SC", "MiSans", "Microsoft YaHei", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif;
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.62 var(--sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; }
+a { color: var(--accent); }
+
+.wrap { max-width: 820px; margin: 0 auto; padding: 18px 18px 110px; }
+.wrap.narrow { max-width: 720px; }
+
+/* ---------- top bar ---------- */
+.topbar {
+  position: sticky; top: 0; z-index: 30;
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 14px;
+  background: rgba(245, 246, 248, .86);
+  backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 1px solid rgba(0, 0, 0, .04);
+}
+.topbar .t-title { font-size: 15px; font-weight: 600; letter-spacing: .2px; }
+.topbar .t-sub { font-size: 12px; color: var(--muted); margin-top: -2px; }
+.icon-btn {
+  width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center;
+  background: var(--surface); border: 1px solid var(--line); font-size: 16px; color: var(--ink-2);
+  flex: none; transition: .16s;
+}
+.icon-btn:active { transform: scale(.96); }
+.spacer { flex: 1; }
+
+/* ---------- hero ---------- */
+.hero { padding: 22px 4px 8px; }
+.kicker {
+  font-size: 11.5px; letter-spacing: 2.4px; color: var(--accent); font-weight: 600;
+  text-transform: uppercase; margin-bottom: 10px;
+}
+.hero h1 {
+  font-family: var(--serif); font-size: 34px; line-height: 1.18; margin: 0 0 8px;
+  letter-spacing: 1px; font-weight: 700;
+}
+.hero .lead { color: var(--muted); font-size: 13.5px; margin: 0; }
+
+/* ---------- cards ---------- */
+.card {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 18px;
+}
+.card + .card { margin-top: 14px; }
+.section-title {
+  display: flex; align-items: baseline; gap: 8px; margin: 26px 2px 12px;
+  font-size: 14px; font-weight: 650; letter-spacing: .3px;
+}
+.section-title small { font-weight: 400; color: var(--muted); font-size: 12px; letter-spacing: 0; }
+
+/* resume */
+.resume {
+  display: flex; align-items: center; gap: 14px; width: 100%; text-align: left;
+  border: 1px solid #d9e0ff; background: linear-gradient(180deg, #f4f6ff, #fff);
+  border-radius: var(--radius); padding: 16px 18px; box-shadow: var(--shadow);
+}
+.resume .r-main { flex: 1; min-width: 0; }
+.resume .r-t { font-weight: 650; font-size: 15.5px; }
+.resume .r-s { color: var(--muted); font-size: 12.5px; margin-top: 2px; }
+.resume .r-go {
+  flex: none; background: var(--accent); color: #fff; border-radius: 999px;
+  padding: 8px 16px; font-size: 13.5px; font-weight: 600;
+}
+
+/* stats strip */
+.strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 14px; }
+.strip .cell {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+  padding: 12px 10px; text-align: center;
+}
+.strip .n { font-size: 21px; font-weight: 700; letter-spacing: .3px; font-variant-numeric: tabular-nums; }
+.strip .l { font-size: 11.5px; color: var(--muted); margin-top: 1px; }
+
+/* chapters */
+.chapters { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.ch {
+  text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+  padding: 12px 13px 11px; transition: .16s; position: relative; overflow: hidden;
+}
+.ch:active { transform: scale(.985); }
+.ch .c-n { font-size: 10.5px; color: var(--muted); letter-spacing: 1.2px; }
+.ch .c-t { font-size: 14.5px; font-weight: 600; margin: 1px 0 8px; }
+.ch .c-bar { height: 3px; border-radius: 3px; background: var(--line-2); overflow: hidden; }
+.ch .c-bar i { display: block; height: 100%; background: var(--accent); border-radius: 3px; }
+.ch .c-m { font-size: 11px; color: var(--muted); margin-top: 6px; display: flex; justify-content: space-between; }
+.ch.done .c-bar i { background: var(--ok); }
+
+/* modes */
+.modes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.mode {
+  display: flex; align-items: center; gap: 12px; text-align: left;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+  padding: 13px 14px; transition: .16s;
+}
+.mode:active { transform: scale(.985); }
+.mode .m-ic {
+  width: 36px; height: 36px; border-radius: 11px; background: var(--accent-weak);
+  color: var(--accent); display: grid; place-items: center; font-size: 15px; font-weight: 700; flex: none;
+}
+.mode .m-t { font-size: 14.5px; font-weight: 600; line-height: 1.3; }
+.mode .m-s { font-size: 11.5px; color: var(--muted); }
+.mode.wide { grid-column: 1 / -1; }
+
+/* segmented */
+.seg {
+  display: inline-flex; background: #eceef3; border-radius: 999px; padding: 3px; gap: 2px;
+}
+.seg button {
+  border-radius: 999px; padding: 7px 14px; font-size: 13px; color: var(--muted); font-weight: 500;
+}
+.seg button.on { background: #fff; color: var(--ink); font-weight: 650; box-shadow: 0 1px 3px rgba(0, 0, 0, .08); }
+
+/* ---------- quiz ---------- */
+.qhead { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 4px 2px 12px; }
+.tag {
+  font-size: 11px; padding: 3px 9px; border-radius: 999px; background: #eceef3; color: #4a5160;
+  letter-spacing: .4px; font-weight: 550;
+}
+.tag.ch { background: var(--accent-weak); color: var(--accent-deep); }
+.tag.t { background: #f1f0fd; color: #5145b8; }
+
+.pbar { height: 4px; border-radius: 4px; background: #e4e7ee; overflow: hidden; margin: 0 2px 16px; }
+.pbar i { display: block; height: 100%; background: var(--accent); border-radius: 4px; transition: width .25s; }
+
+.qcard { padding: 22px 22px 18px; }
+.qidx {
+  font-size: 11.5px; letter-spacing: 1.6px; color: var(--muted); font-weight: 600; margin-bottom: 8px;
+  font-variant-numeric: tabular-nums;
+}
+.stem { font-size: 18px; line-height: 1.78; letter-spacing: .2px; margin: 0; font-weight: 500; }
+
+.opts { margin-top: 18px; display: grid; gap: 10px; }
+.opt {
+  display: flex; align-items: flex-start; gap: 12px; text-align: left;
+  border: 1.5px solid var(--line); background: #fff; border-radius: 14px;
+  padding: 13px 14px; transition: .14s; position: relative;
+}
+.opt .letter {
+  flex: none; width: 26px; height: 26px; border-radius: 9px; display: grid; place-items: center;
+  background: #f1f2f6; color: #59606e; font-size: 13px; font-weight: 700; margin-top: 1px;
+}
+.opt .txt { font-size: 15.5px; line-height: 1.6; color: var(--ink-2); }
+.opt:active { transform: scale(.995); }
+.opt.sel { border-color: var(--accent); background: var(--accent-weak); }
+.opt.sel .letter { background: var(--accent); color: #fff; }
+.opt.sel .txt { color: var(--ink); }
+.opt.right { border-color: #79c9a4; background: var(--ok-bg); }
+.opt.right .letter { background: var(--ok); color: #fff; }
+.opt.right .txt { color: #135a3f; }
+.opt.wrong { border-color: #eba6a6; background: var(--bad-bg); }
+.opt.wrong .letter { background: var(--bad); color: #fff; }
+.opt.wrong .txt { color: #8a2b2b; }
+.opt.muted { opacity: .58; }
+.opt .mark {
+  position: absolute; right: 14px; top: 50%; transform: translateY(-50%);
+  font-size: 12px; font-weight: 700; letter-spacing: .5px;
+}
+
+/* judge */
+.judge { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; }
+.jbtn {
+  border: 1.5px solid var(--line); border-radius: 16px; background: #fff; padding: 22px 10px;
+  font-size: 20px; font-weight: 650; letter-spacing: 3px; color: var(--ink-2); transition: .14s;
+}
+.jbtn:active { transform: scale(.985); }
+.jbtn.sel { border-color: var(--accent); background: var(--accent-weak); color: var(--accent-deep); }
+.jbtn.right { border-color: #79c9a4; background: var(--ok-bg); color: #0f6f4c; }
+.jbtn.wrong { border-color: #eba6a6; background: var(--bad-bg); color: #962f2f; }
+
+/* feedback */
+.fb {
+  margin-top: 16px; border-radius: 14px; padding: 14px 16px; border: 1px solid var(--line);
+  background: #fafbfc; animation: rise .2s ease-out;
+}
+@keyframes rise { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.fb.ok { background: var(--ok-bg); border-color: #b8e6d1; }
+.fb.bad { background: var(--bad-bg); border-color: #f3c9c9; }
+.fb .f-head { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15px; }
+.fb.ok .f-head { color: #0b7a54; }
+.fb.bad .f-head { color: #b02f2f; }
+.fb .f-ans { margin-top: 6px; font-size: 13.5px; color: var(--ink-2); }
+.fb .f-ans b { font-size: 15px; letter-spacing: 1px; }
+.fb .f-note {
+  display: inline-block; margin-top: 8px; font-size: 11.5px; padding: 2px 8px; border-radius: 6px;
+  background: var(--warn-bg); color: var(--warn); border: 1px solid #f0dfb8;
+}
+.fb .f-expl { margin-top: 10px; padding-top: 10px; border-top: 1px dashed #d9dde5; font-size: 14px; line-height: 1.72; color: #3a404c; }
+.fb .f-expl b { color: var(--ink); }
+
+/* bottom bar */
+.bottombar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+  display: flex; gap: 10px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+  background: rgba(255, 255, 255, .92); backdrop-filter: blur(14px);
+  border-top: 1px solid var(--line);
+}
+.bottombar .inner { max-width: 820px; margin: 0 auto; display: flex; gap: 10px; width: 100%; }
+.btn {
+  border-radius: 13px; padding: 13px 18px; font-size: 15px; font-weight: 600; transition: .14s;
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+}
+.btn:active { transform: scale(.985); }
+.btn:disabled { opacity: .45; box-shadow: none; }
+.btn-primary { background: var(--accent); color: #fff; box-shadow: 0 6px 16px rgba(58, 91, 217, .24); }
+.btn-primary:disabled { background: #c9cee0; box-shadow: none; }
+.btn-ghost { background: #fff; border: 1px solid var(--line); color: var(--ink-2); }
+.btn-sm { padding: 9px 14px; font-size: 13.5px; border-radius: 11px; }
+.grow { flex: 1; }
+
+/* ---------- result ---------- */
+.ring-wrap { text-align: center; padding: 6px 0 2px; }
+.ring { position: relative; width: 168px; height: 168px; margin: 0 auto; }
+.ring svg { transform: rotate(-90deg); }
+.ring .rv {
+  position: absolute; inset: 0; display: grid; place-content: center; text-align: center;
+}
+.ring .rv b { font-size: 40px; font-weight: 700; letter-spacing: -1px; line-height: 1; font-variant-numeric: tabular-nums; }
+.ring .rv span { font-size: 11.5px; color: var(--muted); letter-spacing: 2px; margin-top: 4px; }
+.verdict { text-align: center; font-size: 15px; margin-top: 14px; color: var(--ink-2); }
+.verdict b { font-weight: 700; }
+
+.rgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 18px; }
+.rgrid .c { background: #fafbfc; border: 1px solid var(--line); border-radius: 12px; padding: 10px 6px; text-align: center; }
+.rgrid .n { font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.rgrid .l { font-size: 11px; color: var(--muted); }
+.rgrid .c.ok .n { color: var(--ok); }
+.rgrid .c.bad .n { color: var(--bad); }
+
+/* wrong rows */
+.wrow {
+  border: 1px solid var(--line); border-radius: 14px; background: #fff; padding: 14px 15px;
+  margin-top: 10px; text-align: left; width: 100%;
+}
+.wrow .w-meta { display: flex; gap: 8px; align-items: center; font-size: 11px; color: var(--muted); margin-bottom: 6px; }
+.wrow .w-q { font-size: 14.5px; line-height: 1.6; color: var(--ink); }
+.wrow .w-a { margin-top: 8px; font-size: 12.5px; display: flex; gap: 14px; flex-wrap: wrap; }
+.wrow .w-a .you { color: var(--bad); }
+.wrow .w-a .cor { color: var(--ok); font-weight: 600; }
+.wrow .w-more { margin-left: auto; color: var(--accent); font-size: 11.5px; letter-spacing: .5px; }
+.wrow .w-expl { margin-top: 10px; padding-top: 10px; border-top: 1px dashed #dde1e8; font-size: 13.5px; line-height: 1.7; color: #3d434f; display: none; }
+.wrow.open .w-expl { display: block; }
+.w-opts { display: grid; gap: 5px; margin-bottom: 9px; }
+.w-opts .wo { font-size: 13px; color: #6b7280; line-height: 1.5; }
+.w-opts .wo b { display: inline-block; width: 18px; color: #9aa1ae; font-weight: 700; }
+.w-opts .wo.ok { color: #135a3f; }
+.w-opts .wo.ok b { color: var(--ok); }
+
+/* answer sheet */
+.sheet {
+  position: fixed; inset: 0; z-index: 60; background: rgba(16, 20, 30, .38);
+  display: flex; align-items: flex-end; justify-content: center;
+}
+.sheet .panel {
+  background: #fff; width: 100%; max-width: 820px; border-radius: 22px 22px 0 0;
+  padding: 20px 20px calc(24px + env(safe-area-inset-bottom)); max-height: 76vh; overflow: auto;
+  animation: up .22s ease-out; position: relative;
+}
+.sheet .panel .sheet-x { position: absolute; right: 14px; top: 14px; font-size: 18px; color: var(--muted); }
+@keyframes up { from { transform: translateY(24px); opacity: .6; } to { transform: none; opacity: 1; } }
+.sheet h3 { margin: 0 0 4px; font-size: 16px; }
+.sheet .sub { color: var(--muted); font-size: 12.5px; margin-bottom: 14px; }
+.nums { display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 8px; }
+.nums button {
+  aspect-ratio: 1; border-radius: 10px; border: 1px solid var(--line); background: #fff;
+  font-size: 13px; font-weight: 600; color: var(--ink-2); font-variant-numeric: tabular-nums;
+}
+.nums button.done { background: var(--accent-weak); border-color: #c9d2fb; color: var(--accent-deep); }
+.nums button.cur { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* toast */
+.toast {
+  position: fixed; left: 50%; bottom: 92px; transform: translateX(-50%) translateY(8px);
+  background: #1d2330; color: #fff; font-size: 13px; padding: 10px 16px; border-radius: 999px;
+  opacity: 0; pointer-events: none; transition: .22s; z-index: 80; box-shadow: 0 8px 24px rgba(0,0,0,.18);
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* misc */
+.hint { font-size: 12.5px; color: var(--muted); line-height: 1.7; }
+.divider { height: 1px; background: var(--line); margin: 18px 0; }
+.empty { text-align: center; padding: 46px 10px; color: var(--muted); }
+.empty .e1 { font-size: 15px; color: var(--ink-2); margin-bottom: 6px; font-weight: 600; }
+.bars { display: grid; gap: 12px; margin-top: 4px; }
+.barrow .b-top { display: flex; justify-content: space-between; font-size: 12.5px; margin-bottom: 5px; }
+.barrow .b-top b { font-weight: 600; }
+.barrow .b-track { height: 7px; background: #eef0f4; border-radius: 6px; overflow: hidden; }
+.barrow .b-track i { display: block; height: 100%; border-radius: 6px; background: var(--accent); }
+.linkbtn { color: var(--accent); font-size: 13px; font-weight: 600; padding: 4px 0; }
+
+@media (max-width: 560px) {
+  .wrap { padding: 12px 14px 108px; }
+  .hero h1 { font-size: 27px; }
+  .qcard { padding: 18px 16px 14px; }
+  .stem { font-size: 17px; line-height: 1.76; }
+  .opt { padding: 12px 12px; }
+  .opt .txt { font-size: 15px; }
+  .chapters { grid-template-columns: 1fr 1fr; }
+  .modes { grid-template-columns: 1fr; }
+  .rgrid { grid-template-columns: repeat(2, 1fr); }
+  .bottombar { padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); }
+}
+
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script id="qb" type="application/json">{"chapters":["第一章 导论","第二章 货币与货币制度","第三章 信用与信用形式","第四章 利息和利率","第五章 金融中介体系","第六章 存款货币银行","第七章 中央银行","第八章 金融市场","第九章 现代货币的创造机制","第十章 货币需求、货币供给与货币均衡","第十一章 通货膨胀与通货紧缩","第十二章 货币政策"],"questions":[{"id":"1-j-1","ch":1,"chName":"第一章 导论","type":"j","stem":"金融就是指资金的融通。","answer":"F","expl":"资金融通解释了借贷和筹资，但广义金融还包括货币流通、支付结算、风险管理和货币政策。"},{"id":"1-j-2","ch":1,"chName":"第一章 导论","type":"j","stem":"就finance一词独立使用的情形来看，尽管不同场合不完全对应，但与中文的金融在总体上是一致的。","answer":"F","expl":"finance 可按语境译作金融、财政或财务。两种语言都有宽窄口径，部分范围相近，不能由此断定总体一致。"},{"id":"1-j-3","ch":1,"chName":"第一章 导论","type":"j","stem":"在以实物形态和铸币形态为形式的货币流通时代，货币范畴和信用范畴是各自独立发展的。","answer":"T","expl":"牲畜、金银等可直接充当货币，并不依靠贷款发行。借贷关系可以另外发生，当时两者尚未像现代信用货币那样结合。"},{"id":"1-j-4","ch":1,"chName":"第一章 导论","type":"j","stem":"从《货币银行学》到《金融学》的名称变化，反映出金融学科在内容上发生了脱胎换骨的变化。","answer":"F","expl":"学科名称的变化反映了研究范围扩展，例如增加证券市场与资产定价。货币、信用、银行等核心内容有连续性。"},{"id":"1-s-1","ch":1,"chName":"第一章 导论","type":"s","stem":"金融范畴在中国的最终形成较晚。到1935年，以下述改革为标志，完全排除了银元的正式流通。完成了金融范畴形成的最后一步的是","answer":"C","options":[{"k":"A","t":"废两改元"},{"k":"B","t":"金圆券"},{"k":"C","t":"法币改革"},{"k":"D","t":"船洋的使用"}],"expl":"1935 年法币改革以法币取代银本位，银元退出正式流通。废两改元解决的是银两与银元并行的问题。"},{"id":"1-s-2","ch":1,"chName":"第一章 导论","type":"s","stem":"“经济是肌体，金融是血脉”，这比喻强调了金融的什么作用？","answer":"B","options":[{"k":"A","t":"金融是独立于经济的系统"},{"k":"B","t":"金融发展必须以服务实体经济为宗旨"},{"k":"C","t":"经济发展依赖于金融的虚拟扩张"},{"k":"D","t":"金融的繁荣等同于经济的强健"}],"expl":"企业生产、投资和交易需要支付、融资与风险管理，这些服务把资金送到实体经济需要的地方。"},{"id":"1-m-1","ch":1,"chName":"第一章 导论","type":"m","stem":"在中文文献中，以下各项曾用来表达和说明金融一词的是","answer":"ABC","options":[{"k":"A","t":"银根"},{"k":"B","t":"金钱融通"},{"k":"C","t":"资金融通"},{"k":"D","t":"家计理财"}],"expl":"早期中文辞书把金融解释为金钱融通或资金融通，旧称银根。家计理财专指家庭收支管理。"},{"id":"1-m-2","ch":1,"chName":"第一章 导论","type":"m","stem":"西方对finance一词的诠释包括","answer":"BCD","options":[{"k":"A","t":"国际货币合作"},{"k":"B","t":"与资本市场有关的运作机制以及股票等有价证券的价格形成"},{"k":"C","t":"货币的流通、信用的授予、投资的运作、银行的服务等"},{"k":"D","t":"货币的事务、货币的管理、与金钱有关的财源等"}],"expl":"三项分别涉及资本市场与定价、货币信用活动、广义钱财管理。国际货币合作只是一个具体领域。"},{"id":"1-m-3","ch":1,"chName":"第一章 导论","type":"m","stem":"就FINANCE口径与中文“金融”的对应情况而言，以下的描述合适的是","answer":"ABC","options":[{"k":"A","t":"宽口径的finance不能使用中文“金融”一词来表达"},{"k":"B","t":"中口径的finance与宽口径的“金融”对应"},{"k":"C","t":"窄口径的finance与窄口径的“金融”对应"},{"k":"D","t":"宽口径的finance相当于中文“金融”与“财务”之和"}],"expl":"A 指单用“金融”不足以覆盖英文最宽含义。中、窄口径可分别与中文宽、窄口径大体对应。D 漏掉国家财政等含义。"},{"id":"2-j-1","ch":2,"chName":"第二章 货币与货币制度","type":"j","stem":"从货币发展的历史看，最早的货币形式是铸币。","answer":"F","expl":"最早使用的是牲畜、贝壳等实物货币。铸币要求金属加工及重量、成色标准，出现得更晚。"},{"id":"2-j-2","ch":2,"chName":"第二章 货币与货币制度","type":"j","stem":"货币作为交换手段不一定是现实的货币。","answer":"F","expl":"计价时可以只在观念中使用货币；完成交换则要实际交付现金或划转存款。电子转账也属于现实支付。"},{"id":"2-j-3","ch":2,"chName":"第二章 货币与货币制度","type":"j","stem":"格雷欣法则是在金银复本位制中的平行本位制条件下出现的现象。","answer":"F","expl":"双本位制以法定比价固定金银兑换关系，市场比价偏离时，实际价值较高的货币被收藏或输出。平行本位制的比价随市场变化。"},{"id":"2-j-4","ch":2,"chName":"第二章 货币与货币制度","type":"j","stem":"在不兑现的信用货币制度条件下，信用货币具有无限法偿的能力。","answer":"T","note":"指本位币","expl":"不兑现指不能要求按固定比价兑现贵金属。无限法偿指法定本位币按面额清偿债务的能力，不能概括所有存款或代币。"},{"id":"2-j-5","ch":2,"chName":"第二章 货币与货币制度","type":"j","stem":"金币本位制、金汇兑本位制和金块本位制下金币可以自由铸造，辅币限制铸造。","answer":"F","expl":"金币本位制允许自由铸造金币。金块本位制只按条件兑换金块，金汇兑本位制通过外汇间接联系黄金。"},{"id":"2-j-6","ch":2,"chName":"第二章 货币与货币制度","type":"j","stem":"外汇是一切外国的货币，所以它与本币的区别只在于币种不同。","answer":"F","expl":"外汇包括可用于国际清偿的外币支付手段和资产。例如外币银行存款也可属于外汇，光看货币名称不够。"},{"id":"2-j-7","ch":2,"chName":"第二章 货币与货币制度","type":"j","stem":"货币对内价值是不同货币能够相互兑换的基础，也是决定兑换比率的依据。因此，国内发生通货膨胀的货币一定存在对外贬值的压力。","answer":"F","note":"“一定”过强","expl":"购买力平价比较两国的相对物价。若本国通胀为 2%、外国为 5%，仅依此机制，本币反而有升值压力。外国物价不变时，题述贬值方向成立。"},{"id":"2-j-8","ch":2,"chName":"第二章 货币与货币制度","type":"j","stem":"存在本币对外升值的趋势下，投资者将力求持有以本币计值的各种金融资产，引发资本内流。又由于外汇纷纷转兑本币，外汇供过于求，会促使本币汇率进一步上升。","answer":"T","expl":"在其他条件不变时，预期本币升值会提高本币资产的预期外币回报，吸引资金流入；投资者卖外汇买本币，又增加本币需求。"},{"id":"2-s-1","ch":2,"chName":"第二章 货币与货币制度","type":"s","stem":"马克思关于货币起源的论述，是以如下哪种理论为依据的?","answer":"D","options":[{"k":"A","t":"货币价值论"},{"k":"B","t":"货币数量论"},{"k":"C","t":"国家政权决定论"},{"k":"D","t":"劳动价值论"}],"expl":"马克思从商品的劳动价值出发，用价值形式的演变解释一般等价物的产生。"},{"id":"2-s-2","ch":2,"chName":"第二章 货币与货币制度","type":"s","stem":"最初的货币所采取的形态是","answer":"B","options":[{"k":"A","t":"金币、银币"},{"k":"B","t":"牲畜、皮革、烟草"},{"k":"C","t":"纸币"},{"k":"D","t":"银行券"}],"expl":"牲畜、皮革等可以直接充当交换媒介，属于实物货币；铸币和纸币均在其后出现。"},{"id":"2-s-3","ch":2,"chName":"第二章 货币与货币制度","type":"s","stem":"货币支付手段职能最初是导源于","answer":"B","options":[{"k":"A","t":"支付工资"},{"k":"B","t":"商品赊销"},{"k":"C","t":"吸收存款"},{"k":"D","t":"发放贷款"}],"expl":"赊销把交货与付款分开，买方到期清偿债务时，货币执行支付手段职能。"},{"id":"2-s-4","ch":2,"chName":"第二章 货币与货币制度","type":"s","stem":"在价值形式的演进中，商品交换有质的变化的是","answer":"A","options":[{"k":"A","t":"扩大价值形式到一般价值形式"},{"k":"B","t":"一般价值形式到货币形式"},{"k":"C","t":"简单价值形式到货币形式"},{"k":"D","t":"货币价值形式"}],"expl":"扩大价值形式仍需寻找愿意交换的对象。进入一般价值形式后，众多商品开始用同一种等价物表现价值。"},{"id":"2-s-5","ch":2,"chName":"第二章 货币与货币制度","type":"s","stem":"信用货币制度不具有的性质是","answer":"D","options":[{"k":"A","t":"主币集中发行"},{"k":"B","t":"辅币集中发行"},{"k":"C","t":"信用货币在流通中使用"},{"k":"D","t":"流通中主币为金属铸币"}],"expl":"不兑现信用货币的面值无需等于金属价值。“主币为金属铸币”描述的是典型金属本位制。"},{"id":"2-s-6","ch":2,"chName":"第二章 货币与货币制度","type":"s","stem":"价值形式发展的最终结果是","answer":"A","options":[{"k":"A","t":"货币形式"},{"k":"B","t":"纸币"},{"k":"C","t":"扩大的价值形式"},{"k":"D","t":"一般价值形式"}],"expl":"简单形式→扩大形式→一般形式→货币形式。最后一步是一般等价物固定在特定商品上。"},{"id":"2-s-7","ch":2,"chName":"第二章 货币与货币制度","type":"s","stem":"货币执行支付手段职能的特点是","answer":"D","options":[{"k":"A","t":"货币是商品交换的媒介"},{"k":"B","t":"货币运动伴随商品运动"},{"k":"C","t":"货币是一般等价物"},{"k":"D","t":"货币作为价值的独立形式进行单方面转移"}],"expl":"偿还欠款时，商品早已交付，当下只有货币从债务人转给债权人。"},{"id":"2-s-8","ch":2,"chName":"第二章 货币与货币制度","type":"s","stem":"货币在（ ）时执行流通手段的职能。","answer":"A","options":[{"k":"A","t":"商品买卖"},{"k":"B","t":"缴纳税款"},{"k":"C","t":"支付工资"},{"k":"D","t":"表现商品价值"}],"expl":"按现货现款理解，商品与货币同时交换。缴税、付薪属于支付手段，标价属于价值尺度。"},{"id":"2-s-9","ch":2,"chName":"第二章 货币与货币制度","type":"s","stem":"当一国家的流动债权多于流动负债，即外汇应收多于外汇应付时，会有","answer":"B","options":[{"k":"A","t":"外汇供给大于外汇需求，外汇汇率上升"},{"k":"B","t":"外汇供给大于外汇需求，外汇汇率下跌"},{"k":"C","t":"外汇供给小于外汇需求，外汇汇率下跌"},{"k":"D","t":"外汇供给小于外汇需求，外汇汇率上升"}],"expl":"应收外汇多于应付，外汇供给相对充足。按直接标价法，一单位外币换到的本币减少，外汇汇率下跌。"},{"id":"2-s-10","ch":2,"chName":"第二章 货币与货币制度","type":"s","stem":"以下应视为典型的影响汇率短期波动的因素是","answer":"B","options":[{"k":"A","t":"相对劳动生产率"},{"k":"B","t":"相对利率水平"},{"k":"C","t":"进出口水平"},{"k":"D","t":"相对物价水平"}],"expl":"利差变化可以迅速触发跨境资金调整。劳动生产率和相对物价通常用来解释更长期的走势。"},{"id":"2-s-11","ch":2,"chName":"第二章 货币与货币制度","type":"s","stem":"在价格快速上涨过程中，货币的何种职能难以有效发挥？","answer":"D","options":[{"k":"A","t":"交易媒介"},{"k":"B","t":"支付手段"},{"k":"C","t":"价值尺度"},{"k":"D","t":"价值储藏"}],"expl":"今天存下的钱日后能买到的商品迅速减少，首先损害跨期保存购买力的能力。"},{"id":"2-s-12","ch":2,"chName":"第二章 货币与货币制度","type":"s","stem":"货币执行以下哪种职能时不需要现实的货币？","answer":"A","options":[{"k":"A","t":"价值尺度"},{"k":"B","t":"流通手段"},{"k":"C","t":"支付手段"},{"k":"D","t":"贮藏手段"}],"expl":"商店标出一件商品售价 100 元时，无须先拿出 100 元现金。"},{"id":"2-s-13","ch":2,"chName":"第二章 货币与货币制度","type":"s","stem":"货币是（ ）的必然产物。","answer":"B","options":[{"k":"A","t":"人类进化"},{"k":"B","t":"商品交换"},{"k":"C","t":"人口增长"},{"k":"D","t":"文明进步"}],"expl":"商品交换扩大后，对统一计价单位和共同交换媒介的需求推动了货币产生。"},{"id":"2-s-14","ch":2,"chName":"第二章 货币与货币制度","type":"s","stem":"格雷欣法则起作用是在（ ）条件之下。","answer":"B","options":[{"k":"A","t":"金汇兑本位制"},{"k":"B","t":"双本位制"},{"k":"C","t":"平行本位制"},{"k":"D","t":"跛行本位制"}],"expl":"法定金银比价偏离市场比价时，人们倾向花掉法定价值偏高的“劣币”，留下“良币”。"},{"id":"2-s-15","ch":2,"chName":"第二章 货币与货币制度","type":"s","stem":"中国最早的铸币金属是。","answer":"B","options":[{"k":"A","t":"银"},{"k":"B","t":"铜"},{"k":"C","t":"贝"},{"k":"D","t":"铁"}],"expl":"题目问铸币金属。天然贝更早用于交换，却不属于金属；早期金属铸币以铜为代表。"},{"id":"2-m-1","ch":2,"chName":"第二章 货币与货币制度","type":"m","stem":"属于物物的直接交换的价值形式包括","answer":"CD","options":[{"k":"A","t":"一般的价值形式"},{"k":"B","t":"特殊的价值形式"},{"k":"C","t":"简单的价值形式"},{"k":"D","t":"扩大的价值形式"}],"expl":"简单形式是一物与另一物直接交换，扩大形式是一物可与多种商品分别交换，两者都没有统一的一般等价物。"},{"id":"2-m-2","ch":2,"chName":"第二章 货币与货币制度","type":"m","stem":"作为流通手段职能的货币是","answer":"AB","options":[{"k":"A","t":"价值符号"},{"k":"B","t":"现实的货币"},{"k":"C","t":"信用货币"},{"k":"D","t":"观念上的货币"}],"note":"按常见考点","expl":"B 是必要条件，A 表明价值符号也能实际流通。若题意为“哪些货币可以执行该职能”，现代信用货币也可以，此时 C 同样成立。"},{"id":"2-m-3","ch":2,"chName":"第二章 货币与货币制度","type":"m","stem":"以下属于货币发挥支付手段职能的有","answer":"AC","options":[{"k":"A","t":"银行吸收存款"},{"k":"B","t":"汽车购买"},{"k":"C","t":"工资支付"},{"k":"D","t":"商品购买"}],"expl":"银行吸收存款形成对存户的债务，工资支付清偿已提供劳动的报酬。普通商品及汽车若是现购，体现流通手段。"},{"id":"2-m-4","ch":2,"chName":"第二章 货币与货币制度","type":"m","stem":"银行券可以自由兑换贵金属存在于（ ）条件下。","answer":"ABC","options":[{"k":"A","t":"银本位制"},{"k":"B","t":"金银复本位制"},{"k":"C","t":"金币本位制"},{"k":"D","t":"金汇兑本位制"},{"k":"E","t":"金块本位制"}],"expl":"银本位、金银复本位和金币本位下可依制度兑为本位金属。金块本位有最低数量等限制，金汇兑本位通常只能直接兑外汇。"},{"id":"2-m-5","ch":2,"chName":"第二章 货币与货币制度","type":"m","stem":"不兑现信用货币制度下，主币具有以下性质","answer":"ABD","options":[{"k":"A","t":"国家流通中的基本通货"},{"k":"B","t":"国家法定价格标准"},{"k":"C","t":"面值为货币单位的等份"},{"k":"D","t":"发行权集中于中央银行或指定发行银行"},{"k":"E","t":"足值货币"}],"expl":"主币是基本通货，以法定货币单位计价，由指定机构发行。C 中“货币单位的等份”是辅币特征；不兑现主币也不要求足值。"},{"id":"2-m-6","ch":2,"chName":"第二章 货币与货币制度","type":"m","stem":"发达市场经济国家的货币通常都是完全可兑换的，这大体是指","answer":"ABC","options":[{"k":"A","t":"本币可以自由进出境"},{"k":"B","t":"外汇可携入、汇入境内，并在境内兑换为本币"},{"k":"C","t":"无论居民还是非居民，均可在境内持有外汇；彼此之间可相互授受"},{"k":"D","t":"允许外汇在境内自由流通和支付"}],"expl":"一般可兑换涉及进出、兑换、持有及转移。可兑换与境内法偿资格不同，D 所说的外币境内自由流通并非必要条件。"},{"id":"2-m-7","ch":2,"chName":"第二章 货币与货币制度","type":"m","stem":"那些情况下会出现汇率的黑市","answer":"BC","options":[{"k":"A","t":"完全市场经济下"},{"k":"B","t":"严厉的外汇管制下"},{"k":"C","t":"转型经济中"},{"k":"D","t":"新兴工业化国家"}],"note":"C 有条件","expl":"严格管制下，官方渠道无法满足的外汇需求会转向黑市。转型经济若保留配给或双重汇率，也可能出现。是否属于新兴工业化国家本身不能决定。"},{"id":"2-m-8","ch":2,"chName":"第二章 货币与货币制度","type":"m","stem":"以下关于购买力平价理论的说法正确的有","answer":"AC","options":[{"k":"A","t":"论证不同货币之间为什么可以比较，它与铸币评价说同时存在过"},{"k":"B","t":"绝对购买力平价可解释汇率变动规律，相对购买力平价可解释汇率决定基础"},{"k":"C","t":"两国生产结构、消费结构和价格体系大体相仿，购买力平价的现实解释力较好"},{"k":"D","t":"是一种很长历史且影响深远的现代汇率决定理论"}],"note":"按传统题库","expl":"D 取决于分类 绝对平价解释汇率水平，相对平价解释汇率变动，B 将二者颠倒。两国消费篮子越相近，理论越有解释力。旧题将购买力平价列为传统理论，因此不取 D；若“现代”仅指今天仍使用，D 的历史与影响部分是成立的。"},{"id":"2-m-9","ch":2,"chName":"第二章 货币与货币制度","type":"m","stem":"纸币可以是","answer":"ABCE","options":[{"k":"A","t":"信用货币"},{"k":"B","t":"代用货币"},{"k":"C","t":"国家货币"},{"k":"D","t":"铸币"},{"k":"E","t":"基础货币"}],"expl":"可兑金属的纸券可作代用货币，不兑现纸钞可作信用货币。国家发行的纸币可为国家货币，流通纸钞也是基础货币的一部分。"},{"id":"2-m-10","ch":2,"chName":"第二章 货币与货币制度","type":"m","stem":"现代信用货币可以是（ ）等形式","answer":"ABDE","options":[{"k":"A","t":"钞票"},{"k":"B","t":"定期存款"},{"k":"C","t":"信用卡"},{"k":"D","t":"支票存款"},{"k":"E","t":"电子货币"}],"expl":"现金、活期及定期存款分别进入相应货币层次，符合货币定义的电子余额也可计入。信用卡是支付和授信工具，卡片本身不是货币。"},{"id":"2-m-11","ch":2,"chName":"第二章 货币与货币制度","type":"m","stem":"货币制度的内容包括。","answer":"ABCE","options":[{"k":"A","t":"确定本位货币和辅币的材料"},{"k":"B","t":"确定本位货币的单位"},{"k":"C","t":"确定不同种类的货币的铸造、发行和流通方法"},{"k":"D","t":"确定货币的价值"},{"k":"E","t":"确定本国货币的发行准备和对外关系"}],"expl":"货币制度规定币材、货币单位、铸造发行及准备和对外关系。制度可以规定面额，不能直接规定市场购买力。"},{"id":"2-m-12","ch":2,"chName":"第二章 货币与货币制度","type":"m","stem":"在金本位制时代，黄金流进，则会引起。","answer":"AC","options":[{"k":"A","t":"信用扩张、通货增加"},{"k":"B","t":"本位币汇价上升"},{"k":"C","t":"物价上涨"},{"k":"D","t":"贸易顺差"},{"k":"E","t":"外汇收入增加"}],"expl":"按金本位的价格—铸币流动机制，黄金流入扩大货币和信用，继而推高国内物价，贸易顺差因而趋于收窄。"},{"id":"3-j-1","ch":3,"chName":"第三章 信用与信用形式","type":"j","stem":"信用的形式特征是以收回为条件的付出，或以归还为义务的取得，而且贷者之所以贷出，是因为有权取得利息，借者之所以有可能借入，是因为承担了支付利息的义务。","answer":"T","note":"典型有息信用","expl":"严格字面有例外 借方先获得价值，须按约偿还，贷方取得求偿权。利息通常补偿资金占用。若断言一切借款都须付息，应判错：无息借款同样构成信用。"},{"id":"3-j-2","ch":3,"chName":"第三章 信用与信用形式","type":"j","stem":"高利贷者除了货币需要者的负担能力和抵抗能力以外，再也不知道别的限制。","answer":"T","note":"历史描述","expl":"题目描述传统高利贷缺乏充分竞争约束时，利息可能逼近借款人承受极限的情形，并非当代法律规则。"},{"id":"3-j-3","ch":3,"chName":"第三章 信用与信用形式","type":"j","stem":"银行券无非是向银行家开出的、持票人随时可以兑现的、由银行家来代替私人汇票的一种汇票。","answer":"T","note":"早期可兑现银行券","expl":"早期银行券以银行信用代替私人票据信用，持票人可依承诺要求兑付金属。现代不兑现纸币的制度已经不同。"},{"id":"3-j-4","ch":3,"chName":"第三章 信用与信用形式","type":"j","stem":"商业信用是工商企业之间提供的信用，它以借贷活动为基础。","answer":"F","expl":"商业信用以商品交易为基础，在交货与收款分离时形成。典型例子是供货商让买方一个月后付款。"},{"id":"3-j-5","ch":3,"chName":"第三章 信用与信用形式","type":"j","stem":"银行信用是以货币形态提供的信用，与商品买卖活动规模密切相关。","answer":"F","expl":"银行信用虽以货币提供，却可跨行业、跨交易调配资金。受特定商品买卖规模直接制约的是商业信用。"},{"id":"3-j-6","ch":3,"chName":"第三章 信用与信用形式","type":"j","stem":"消费信用对于扩大有效需求，促进商品销售是一种有效的手段，其规模越大越好。","answer":"F","expl":"提前消费有助于销售，也会增加未来偿债支出。债务超过收入承受能力，会抬高违约风险并挤压今后消费。"},{"id":"3-s-1","ch":3,"chName":"第三章 信用与信用形式","type":"s","stem":"信用活动中的货币发挥的职能是","answer":"B","options":[{"k":"A","t":"储藏手段"},{"k":"B","t":"支付手段"},{"k":"C","t":"流通手段"},{"k":"D","t":"价值尺度"}],"expl":"借款偿还、赊销款结清时，货币用来履行既有债务，执行支付手段职能。"},{"id":"3-s-2","ch":3,"chName":"第三章 信用与信用形式","type":"s","stem":"商业信用最典型的做法是","answer":"A","options":[{"k":"A","t":"赊销"},{"k":"B","t":"有借有还"},{"k":"C","t":"票据化"},{"k":"D","t":"挂账"}],"expl":"卖方先交货、买方延期付款，就是典型赊销。票据化只是记录或转让债权的方式。"},{"id":"3-s-3","ch":3,"chName":"第三章 信用与信用形式","type":"s","stem":"由债权人开出承诺到期付款的有价证券是","answer":"C","options":[{"k":"A","t":"商业票据"},{"k":"B","t":"支票"},{"k":"C","t":"商业汇票"},{"k":"D","t":"商业期票"}],"note":"按出票人线索","expl":"债权人签发、委托债务人到期付款，对应商业汇票。“承诺”用词有误。若是出票人自己承诺付款，应由债务人签发商业期票，对应 D。"},{"id":"3-s-4","ch":3,"chName":"第三章 信用与信用形式","type":"s","stem":"国家信用中的内债主要采取的形式是","answer":"A","options":[{"k":"A","t":"政府债券"},{"k":"B","t":"借贷"},{"k":"C","t":"企业票据"},{"k":"D","t":"票据"}],"expl":"发行国债使政府成为债务人，境内认购者成为债权人。"},{"id":"3-s-5","ch":3,"chName":"第三章 信用与信用形式","type":"s","stem":"商业信用是以商品形式提供的信用，提供信用的一方通常是","answer":"B","options":[{"k":"A","t":"买方"},{"k":"B","t":"卖方"},{"k":"C","t":"工商企业"},{"k":"D","t":"消费者"}],"expl":"赊销时卖方先交货、推迟收款，实际承担垫资；买方是信用接受者。"},{"id":"3-s-6","ch":3,"chName":"第三章 信用与信用形式","type":"s","stem":"以下对银行信用的描述不正确的是","answer":"B","options":[{"k":"A","t":"银行信用在商业信用的基础上产生"},{"k":"B","t":"银行信用不可以由商业信用转化而来"},{"k":"C","t":"银行信用是以货币形式提供的信用"},{"k":"D","t":"银行在银行信用活动中充当信用中介的角色"}],"expl":"银行贴现商业票据，便将企业间的商业信用转化为银行对企业的融资，因此 B 的否定错误。"},{"id":"3-s-7","ch":3,"chName":"第三章 信用与信用形式","type":"s","stem":"消费信用是企业或银行向 （ ） 提供的信用。","answer":"C","options":[{"k":"A","t":"本国政府"},{"k":"B","t":"社会团体"},{"k":"C","t":"消费者"},{"k":"D","t":"工商企业"}],"expl":"分类看最终借款人和用途。住户为消费取得的分期或贷款属于消费信用。"},{"id":"3-s-8","ch":3,"chName":"第三章 信用与信用形式","type":"s","stem":"以下属于信用活动的是","answer":"D","options":[{"k":"A","t":"财政拨款"},{"k":"B","t":"商品买卖"},{"k":"C","t":"救济"},{"k":"D","t":"赊销"}],"expl":"赊销使买方形成日后付款的义务。财政拨款、救济通常无须偿还，现货买卖不必形成跨期债务。"},{"id":"3-s-9","ch":3,"chName":"第三章 信用与信用形式","type":"s","stem":"在商业信用关系中，提供信用的方向一般是","answer":"A","options":[{"k":"A","t":"上游企业向下游企业"},{"k":"B","t":"下游企业向上游企业"},{"k":"C","t":"企业之间相互提供"},{"k":"D","t":"实力强的企业向实力弱的企业"}],"expl":"原材料或商品先从上游交给下游，下游延期支付货款。预付款情形可以反向，但题目问一般方向。"},{"id":"3-s-10","ch":3,"chName":"第三章 信用与信用形式","type":"s","stem":"在银行信用中，银行充当的角色是","answer":"C","options":[{"k":"A","t":"债权人"},{"k":"B","t":"债务人"},{"k":"C","t":"债权人兼债务人"},{"k":"D","t":"既非债权人也非债务人"}],"expl":"吸收存款时，银行欠存款人钱；发放贷款时，借款人欠银行钱。"},{"id":"3-s-11","ch":3,"chName":"第三章 信用与信用形式","type":"s","stem":"信用最本质的特征是","answer":"A","options":[{"k":"A","t":"偿还性"},{"k":"B","t":"期限性"},{"k":"C","t":"体现一定的生产关系"},{"k":"D","t":"价值运动的特殊形式"}],"expl":"区分信用与捐赠，最直接的检验是接受方是否负有偿还义务。期限与利息都依附于这层关系。"},{"id":"3-m-1","ch":3,"chName":"第三章 信用与信用形式","type":"m","stem":"信用的基本特征有","answer":"BCD","options":[{"k":"A","t":"所有权转移"},{"k":"B","t":"偿还性"},{"k":"C","t":"使用权转移"},{"k":"D","t":"付息性"}],"expl":"按经济学口径，资金使用权暂时让渡，到期偿还，典型有息信用还须付息。贷方保留债权；这里讨论经济权利，并非现金所有权的民法分类。"},{"id":"3-m-2","ch":3,"chName":"第三章 信用与信用形式","type":"m","stem":"消费信贷的基本类型有","answer":"AC","options":[{"k":"A","t":"银行信用"},{"k":"B","t":"合作信用"},{"k":"C","t":"商业信用"},{"k":"D","t":"国家信用"}],"expl":"商家赊销给消费者是商业信用形式，银行发放个人消费贷是银行信用形式。"},{"id":"3-m-3","ch":3,"chName":"第三章 信用与信用形式","type":"m","stem":"以下各项可以看出是对民间信用的正确理解的有","answer":"AC","options":[{"k":"A","t":"利息面议"},{"k":"B","t":"风险大"},{"k":"C","t":"个人信用"},{"k":"D","t":"利率高"}],"expl":"为核心；B、D 为常见情形 传统民间信用多以私人信用为基础，利息可协商。高风险、高利率是部分商业性民间借贷的特征；若按“可能的特点”出题可选 ABCD，亲友无息借款则不具备 B、D。"},{"id":"3-m-4","ch":3,"chName":"第三章 信用与信用形式","type":"m","stem":"属借贷范围的基本信用形式有","answer":"BCD","options":[{"k":"A","t":"信托信用"},{"k":"B","t":"银行信用"},{"k":"C","t":"商业信用"},{"k":"D","t":"国家信用"}],"expl":"银行贷款、商业赊销、政府借债都明确形成债权债务。信托的基本法律关系是受托管理，信托贷款才涉及另一个借贷关系。"},{"id":"3-m-5","ch":3,"chName":"第三章 信用与信用形式","type":"m","stem":"商业信用是现代信用的基本形式，它是指","answer":"ACD","options":[{"k":"A","t":"工商企业之间存在的信用"},{"k":"B","t":"以商品或货币形式提供的信用"},{"k":"C","t":"是买卖行为和借贷行为同时发生的信用"},{"k":"D","t":"是商品买卖双方可以相互提供的信用"},{"k":"E","t":"其规模大小取决于银行信用规模"}],"expl":"商业信用把商品买卖与延期给付结合，双方可通过赊销或预付相互提供信用。按企业间赊销、预付的广义定义，B 中预付款以货币交付亦可解释；按传统“以商品形式提供”定义不选 B。"},{"id":"3-m-6","ch":3,"chName":"第三章 信用与信用形式","type":"m","stem":"商业信用的局限性表现在","answer":"ABCE","options":[{"k":"A","t":"商业信用的规模受商品买卖的限制"},{"k":"B","t":"商业信用的方向受到限制"},{"k":"C","t":"商业信用的期限较短"},{"k":"D","t":"商业信用一定程度上限制了银行信用的发展"},{"k":"E","t":"企业的很多信用需要无法通过商业信用来满足"}],"expl":"供货人的资金实力、交易方向与商品周转期都限制赊销，跨行业及长期融资往往需要银行。它与银行信用可以相互促进。"},{"id":"3-m-7","ch":3,"chName":"第三章 信用与信用形式","type":"m","stem":"关于银行信用表述正确的是","answer":"ABE","options":[{"k":"A","t":"银行信用可以达到巨大规模"},{"k":"B","t":"银行信用是以货币形态提供的信用"},{"k":"C","t":"银行信用有一定的方向性"},{"k":"D","t":"银行是作为债务人的身份出现的"},{"k":"E","t":"银行信用具有相对灵活性，可以满足不同贷款人的需求"}],"expl":"银行汇集众多存款，以货币放款，规模大、用途和期限灵活。D 只说债务人，遗漏其放款时的债权人身份；E 的“贷款人”宜理解为资金需求者。"},{"id":"3-m-8","ch":3,"chName":"第三章 信用与信用形式","type":"m","stem":"银行信用与商业信用的关系表现为","answer":"ABCE","options":[{"k":"A","t":"商业信用是银行信用产生的基础"},{"k":"B","t":"银行信用推动商业信用的完善"},{"k":"C","t":"两者相互促进"},{"k":"D","t":"银行信用可以取代商业信用"},{"k":"E","t":"在一定条件下，商业信用可以转化为银行信用"}],"expl":"企业赊销产生票据，银行承兑或贴现能提高其流通性、缓解垫资压力。银行信用扩大后，企业之间仍可赊销。"},{"id":"3-m-9","ch":3,"chName":"第三章 信用与信用形式","type":"m","stem":"以下属于消费信用的是","answer":"CDE","options":[{"k":"A","t":"出口信贷"},{"k":"B","t":"国际金融租赁"},{"k":"C","t":"企业向消费者以延期付款的方式销售商品"},{"k":"D","t":"银行提供的助学贷款"},{"k":"E","t":"银行向消费者提供的住房贷款"}],"expl":"商品分期、助学贷款和个人购房贷款均面向个人或家庭的消费支出。出口信贷和国际金融租赁并不以个人消费为典型用途。"},{"id":"3-m-10","ch":3,"chName":"第三章 信用与信用形式","type":"m","stem":"消费信用的形式有","answer":"ABD","options":[{"k":"A","t":"企业以赊销方式对顾客提供信用"},{"k":"B","t":"银行和其他金融机构贷款给个人购买消费品"},{"k":"C","t":"银行和其他金融机构贷款给生产消费品的企业"},{"k":"D","t":"银行和其他金融机构对个人提供信用卡"},{"k":"E","t":"银行对个人办理支票业务"}],"expl":"商家赊销、个人消费贷款、信用卡透支都允许先消费后付款。给生产企业发放贷款支持的是生产，办理支票本身未必授信。"},{"id":"3-m-11","ch":3,"chName":"第三章 信用与信用形式","type":"m","stem":"信用是","answer":"BCD","options":[{"k":"A","t":"一种特殊的商品交换行为"},{"k":"B","t":"一种借贷行为"},{"k":"C","t":"一种债权债务关系"},{"k":"D","t":"一种特殊的价值运动形式"},{"k":"E","t":"一种等价交换行为"}],"expl":"信用使价值先让渡、后返还，形成债权债务。普通等价交换在当期完成，不能说明这种时间差。"},{"id":"3-m-12","ch":3,"chName":"第三章 信用与信用形式","type":"m","stem":"信用的基本要素包括","answer":"ABD","options":[{"k":"A","t":"债权债务关系"},{"k":"B","t":"时间间隔"},{"k":"C","t":"商品交易"},{"k":"D","t":"信用工具"},{"k":"E","t":"银行中介"}],"expl":"典型信用交易有债权人、债务人、借还之间的时间间隔，并可使用借据、票据等信用工具。银行和商品买卖均非必要。"},{"id":"3-m-13","ch":3,"chName":"第三章 信用与信用形式","type":"m","stem":"现代货币制度的基本特点主要包括","answer":"ABCD","options":[{"k":"A","t":"通货是中央银行发行的纸币"},{"k":"B","t":"货币是通过信用程序发行的"},{"k":"C","t":"纸币具有无限法偿能力"},{"k":"D","t":"纸币不与金银保持等价关系"}],"note":"传统表述","expl":"现代制度中现金由货币当局发行，货币经信用渠道投放，本位币具有法偿性，纸币不按固定比价兑金银。A 说的是主要通货形式，实际流通中也有硬币。"},{"id":"3-m-14","ch":3,"chName":"第三章 信用与信用形式","type":"m","stem":"商品价值形式的演变经历了（ ）等几种形式。","answer":"ABCD","options":[{"k":"A","t":"货币价值形式"},{"k":"B","t":"简单价值形式"},{"k":"C","t":"一般价值形式"},{"k":"D","t":"扩大价值形式"}],"expl":"依时间顺序为 B 简单、D 扩大、C 一般、A 货币价值形式。"},{"id":"3-m-15","ch":3,"chName":"第三章 信用与信用形式","type":"m","stem":"信用货币是","answer":"AC","options":[{"k":"A","t":"不可兑换成金属货币的货币"},{"k":"B","t":"金属货币"},{"k":"C","t":"债务型货币"},{"k":"D","t":"可兑换成金属货币的货币"}],"note":"现代不兑现口径","expl":"现代信用货币体现发行机构的负债，通常不能按固定金属重量兑现。历史上可兑金属的银行券也有信用属性，须区分时期。"},{"id":"3-m-16","ch":3,"chName":"第三章 信用与信用形式","type":"m","stem":"国家信用的作用有","answer":"ABD","options":[{"k":"A","t":"调节财政收支短期不平衡"},{"k":"B","t":"弥补财政赤字"},{"k":"C","t":"促进居民消费"},{"k":"D","t":"调节经济与货币供给"},{"k":"E","t":"缓解企业资金流动性不足"}],"expl":"政府发债可平滑收支季节差、弥补赤字，并配合宏观调控；国债对货币的影响还取决于购买者和央行操作。"},{"id":"4-j-1","ch":4,"chName":"第四章 利息和利率","type":"j","stem":"借贷过程中，从债权人方面说，要承担货币贬值的通货膨胀风险；而就债务人说，则会遭遇通货紧缩的风险。","answer":"T","expl":"固定名义金额的借贷中，意外通胀降低债权人收回款项的购买力；通缩提高债务人偿还同一金额的实际负担。"},{"id":"4-j-2","ch":4,"chName":"第四章 利息和利率","type":"j","stem":"实际利率，是指物价水平不变，从而货币购买力不变条件下的利息率。","answer":"T","expl":"实际利率用购买力衡量回报，可理解为以不变价格表示的利率。即使现实物价在变，仍可折算实际利率。"},{"id":"4-j-3","ch":4,"chName":"第四章 利息和利率","type":"j","stem":"中国的传统习惯，年率、月率、日拆利率都用“厘”作单位，“厘”指的是1%。","answer":"F","expl":"传统“厘”的含义取决于期限。年息一厘为 1%，月息一厘为 1‰，日息一厘为 0.1‰。"},{"id":"4-j-4","ch":4,"chName":"第四章 利息和利率","type":"j","stem":"行业利率反映了非市场的强制力量对利率形成的干预。","answer":"T","note":"行业自律意义","expl":"行业协会形成的公定利率对成员有约束，体现市场供求之外的影响。它的约束来自同业约定，官定利率的约束来自行政权力。"},{"id":"4-j-5","ch":4,"chName":"第四章 利息和利率","type":"j","stem":"凯恩斯的利率理论完全否定非货币因素在利率决定中的作用。","answer":"T","note":"指直接决定机制","expl":"凯恩斯把利率直接归结为货币需求与货币供给的均衡。若把“完全否定”理解为排除一切间接影响，则应判错，因为收入会影响交易性货币需求。"},{"id":"4-j-6","ch":4,"chName":"第四章 利息和利率","type":"j","stem":"马克思认为，利息的本质是利润的一部分。","answer":"T","expl":"在马克思的分析中，职能资本家使用借贷资本取得利润，再把一部分以利息支付给货币资本家。"},{"id":"4-j-7","ch":4,"chName":"第四章 利息和利率","type":"j","stem":"在物价上涨的条件下，名义利率不变，实际利率会下降。","answer":"T","expl":"给定名义利率，通胀率越高，债权人收回本息的实际购买力越低。此处“物价上涨”指相对原假设通胀加快。"},{"id":"4-j-8","ch":4,"chName":"第四章 利息和利率","type":"j","stem":"利率市场化是指通过市场和价值规律作用决定利率。","answer":"T","expl":"市场化强调金融机构与交易双方以资金供求、期限和风险定价。央行仍可用政策利率影响市场水平。"},{"id":"4-j-9","ch":4,"chName":"第四章 利息和利率","type":"j","stem":"未剔除通货膨胀影响的利率为名义利率。","answer":"T","expl":"名义利率按货币金额计算，实际利率还需剔除同期物价变动。"},{"id":"4-j-10","ch":4,"chName":"第四章 利息和利率","type":"j","stem":"长期债券的利率风险高于短期债券。","answer":"T","note":"其余条件相同","expl":"较远的现金流对折现率变化更敏感，期限更长的同类普通债券通常久期更长、价格波动更大。"},{"id":"4-j-11","ch":4,"chName":"第四章 利息和利率","type":"j","stem":"如果其他条件不变，货币供应量的上升将会导致利率降低。","answer":"T","expl":"短期内固定价格与流动性偏好，货币供给曲线右移，均衡利率下降。"},{"id":"4-j-12","ch":4,"chName":"第四章 利息和利率","type":"j","stem":"其他条件相同，债券的流动性越高，利率越低。","answer":"T","expl":"越容易以接近公允的价格快速卖出，投资者要求的流动性补偿越小，发行人可以用较低收益率融资。"},{"id":"4-j-13","ch":4,"chName":"第四章 利息和利率","type":"j","stem":"流动性偏好理论认为，如果其他条件不变而收入水平提高，那么将会导致货币需求曲线向左移动和利率降低。","answer":"F","expl":"收入上升增加交易用货币需求，曲线向右移。在货币供给不变时，利率趋于上升。"},{"id":"4-s-1","ch":4,"chName":"第四章 利息和利率","type":"s","stem":"利息率的变化范围是","answer":"D","options":[{"k":"A","t":"小于零"},{"k":"B","t":"大于零"},{"k":"C","t":"高于平均利润率"},{"k":"D","t":"大于零小于平均利润率"}],"expl":"按马克思关于利润分割的一般分析，正常情况下利息只占平均利润的一部分，故 0＜利率＜平均利润率。这不是每个时期的硬界限。"},{"id":"4-s-2","ch":4,"chName":"第四章 利息和利率","type":"s","stem":"在物价下跌的条件下，要保持实际利率不变，应把名义利率","answer":"D","options":[{"k":"A","t":"保持不变"},{"k":"B","t":"与实际利率对应"},{"k":"C","t":"调高"},{"k":"D","t":"调低"}],"expl":"费雪关系近似为实际利率＝名义利率－通胀率。若预期通胀率下降，名义利率也要调低，才能维持同一实际利率。"},{"id":"4-s-3","ch":4,"chName":"第四章 利息和利率","type":"s","stem":"我国现行存贷款利率属于","answer":"C","options":[{"k":"A","t":"官定利率"},{"k":"B","t":"公定利率"},{"k":"C","t":"市场利率"},{"k":"D","t":"实际利率"}],"note":"现行","expl":"A（旧题） 中国已放开一般存贷款利率的行政上下限，银行按市场化机制定价，仍受政策利率和行业自律影响。旧版管制时期的教材通常选 A。 查阅依据 中国人民银行关于利率市场化改革的说明"},{"id":"4-s-4","ch":4,"chName":"第四章 利息和利率","type":"s","stem":"由政府或金融管理部门或者中央银行确定的利率是","answer":"C","options":[{"k":"A","t":"公定利率"},{"k":"B","t":"一般利率"},{"k":"C","t":"官定利率"},{"k":"D","t":"实际利率"}],"expl":"政府或央行直接确定的是官定利率。同业组织商定的是公定利率。"},{"id":"4-s-5","ch":4,"chName":"第四章 利息和利率","type":"s","stem":"某公司获得银行贷款100万元，年利率6%，期限为三年，按年计息，单利计算，则到期后应偿还银行本息共为","answer":"C","options":[{"k":"A","t":"11.91万"},{"k":"B","t":"119.1万"},{"k":"C","t":"118万"},{"k":"D","t":"11.8万"}],"expl":"单利本息＝本金×（1＋年利率×年数）＝100×（1＋6%×3）＝118 万元，其中利息 18 万元。"},{"id":"4-s-6","ch":4,"chName":"第四章 利息和利率","type":"s","stem":"某公司获得银行贷款100万元，年利率6%，期限为三年，按年计息，复利计算，则到期后应偿还银行本息共为","answer":"B","options":[{"k":"A","t":"11.91万"},{"k":"B","t":"119.1万"},{"k":"C","t":"118万"},{"k":"D","t":"11.8万"}],"expl":"复利本息＝100×(1.06)³＝119.1016 万元，约 119.1 万元。第二年起，上一年利息也参与计息。"},{"id":"4-s-7","ch":4,"chName":"第四章 利息和利率","type":"s","stem":"某人期望在5年后取得一笔10万元的货币，若年利率为6%，按年计息，复利计算，则现在他应存入他的银行帐户的本金为","answer":"A","options":[{"k":"A","t":"74725.82元"},{"k":"B","t":"7472.58元"},{"k":"C","t":"76923元"},{"k":"D","t":"7692.3元"}],"expl":"现值＝未来金额÷(1＋年利率)⁵＝100,000÷1.06⁵≈74,725.82 元。这里是把五年后的钱折回今天。"},{"id":"4-s-8","ch":4,"chName":"第四章 利息和利率","type":"s","stem":"下列利率决定理论中，哪一个理论强调投资与储蓄对利率的决定作用？","answer":"C","options":[{"k":"A","t":"马克思利率决定理论"},{"k":"B","t":"可贷资金理论"},{"k":"C","t":"实际利率理论"},{"k":"D","t":"凯恩斯利率理论"}],"expl":"古典实际利率理论让储蓄供给与投资需求直接决定均衡利率。可贷资金理论还纳入银行信用等货币因素。"},{"id":"4-s-9","ch":4,"chName":"第四章 利息和利率","type":"s","stem":"我国习惯上将年息、月息、日息都以“厘”作单位，但实际含义却不同，若年息6厘，月息4厘，日息2厘，则分别是指","answer":"A","options":[{"k":"A","t":"年利率为6%，月利率为4‰，日利率为0.2‰"},{"k":"B","t":"年利率为6‰，月利率为4%，日利率为2‰"},{"k":"C","t":"年利率为6%，月利率为4‰，日利率为2‰"},{"k":"D","t":"年利率为6%，月利率为4‰，日利率为2%"}],"expl":"年息 6 厘＝6%，月息 4 厘＝4‰，日息 2 厘＝0.2‰。先识别年、月、日再换算。"},{"id":"4-s-10","ch":4,"chName":"第四章 利息和利率","type":"s","stem":"在多种利率并存的条件下起决定作用的利率是","answer":"A","options":[{"k":"A","t":"基准利率"},{"k":"B","t":"差别利率"},{"k":"C","t":"实际利率"},{"k":"D","t":"公定利率"}],"expl":"基准利率是其他利率定价的参照。具体交易再根据期限、风险等加入利差。"},{"id":"4-s-11","ch":4,"chName":"第四章 利息和利率","type":"s","stem":"名义利率为3%，预期通胀率为2%，则实际利率为","answer":"A","options":[{"k":"A","t":"1%"},{"k":"B","t":"2%"},{"k":"C","t":"3%"},{"k":"D","t":"5%"}],"expl":"近似值＝3%－2%＝1%。精确值＝1.03÷1.02－1≈0.98%，最接近 A。"},{"id":"4-s-12","ch":4,"chName":"第四章 利息和利率","type":"s","stem":"对债权人而言，下列哪种情况最有利？","answer":"B","options":[{"k":"A","t":"名义利率为6.12%，通货膨胀率为6.4%"},{"k":"B","t":"名义利率为5.22%，通货膨胀率为-0.8%"},{"k":"C","t":"名义利率为2.25%，通货膨胀率为0.4%"},{"k":"D","t":"名义利率为2.52%，通货膨胀率为2.0%"}],"expl":"用名义利率减通胀率估算，A 至 D 依次为 −0.28%、6.02%、1.85%、0.52%。B 的实际收益最高，负通胀使收回款项更值钱。"},{"id":"4-s-13","ch":4,"chName":"第四章 利息和利率","type":"s","stem":"有关现值的说法，错误的是","answer":"A","options":[{"k":"A","t":"利率越低，现值越小"},{"k":"B","t":"其他条件不变，现值和终值的变动方向始终一致"},{"k":"C","t":"未来支付的期限越短，现值越大"},{"k":"D","t":"终值越大，现值越大"}],"expl":"现值＝终值÷(1＋利率)ⁿ。终值和期限不变时，利率下降使分母变小，现值反而上升。"},{"id":"4-s-14","ch":4,"chName":"第四章 利息和利率","type":"s","stem":"根据利率期限结构的流动性偏好理论，平坦的收益率曲线意味着","answer":"D","options":[{"k":"A","t":"未来短期利率的预期值变动方向难以预测"},{"k":"B","t":"未来短期利率的预期值将会小幅上升"},{"k":"C","t":"未来短期利率的预期值将会保持不变"},{"k":"D","t":"未来短期利率的预期值将会小幅下降"}],"expl":"长期利率约等于预期短期利率的平均值加正的期限溢价。曲线平坦时，下降的预期短率抵消了溢价。"},{"id":"4-s-15","ch":4,"chName":"第四章 利息和利率","type":"s","stem":"在流动性偏好理论框架中，利率是由下列哪项的需求和供给决定的？","answer":"D","options":[{"k":"A","t":"债券"},{"k":"B","t":"股票"},{"k":"C","t":"产出"},{"k":"D","t":"货币"}],"expl":"凯恩斯认为，人们愿意持有的货币量与市场货币供给相等时，对应的利率就是均衡利率。"},{"id":"4-m-1","ch":4,"chName":"第四章 利息和利率","type":"m","stem":"到期收益率取决于","answer":"ABCD","options":[{"k":"A","t":"债券面额"},{"k":"B","t":"债券的市场价格"},{"k":"C","t":"票面利率"},{"k":"D","t":"债券期限"}],"expl":"到期收益率使债券未来本息的现值等于当前价格。面额和票面利率决定票息，期限决定折现次数。"},{"id":"4-m-2","ch":4,"chName":"第四章 利息和利率","type":"m","stem":"利率风险的补偿，即风险溢价可以分解为多个项目，其中包括","answer":"ABCD","options":[{"k":"A","t":"需要予以补偿的通货膨胀风险"},{"k":"B","t":"需要予以补偿的违约风险"},{"k":"C","t":"需要予以补偿的流动性风险"},{"k":"D","t":"需要予以补偿的偿还期风险"}],"note":"按教材分解","expl":"名义必要收益率包含通胀、违约、流动性和期限等补偿。严格定价时，预期通胀补偿还可与通胀不确定性的风险溢价分别列示。"},{"id":"4-m-3","ch":4,"chName":"第四章 利息和利率","type":"m","stem":"在下面各种因素中，能够对利息率水平产生决定或影响作用的有","answer":"BCDE","options":[{"k":"A","t":"最高利润水平"},{"k":"B","t":"平均利润率水平"},{"k":"C","t":"物价水平"},{"k":"D","t":"借贷资本的供求"},{"k":"E","t":"国际利率水平"}],"expl":"平均利润率、借贷资金供求、物价和国际资金价格都会影响利率；个别行业的最高利润不能充当普遍决定标准。"},{"id":"4-m-4","ch":4,"chName":"第四章 利息和利率","type":"m","stem":"根据名义利率与实际利率的比较，实际利率出现三种情况","answer":"ACE","options":[{"k":"A","t":"名义利率高于通货膨胀率时，实际利率为正利率"},{"k":"B","t":"名义利率高于通货膨胀率时，实际利率为负利率"},{"k":"C","t":"名义利率等于通货膨胀率时，实际利率为零"},{"k":"D","t":"名义利率低于通货膨胀率时，实际利率为正利率"},{"k":"E","t":"名义利率低于通货膨胀率时，实际利率为负利率"}],"expl":"实际利率正、零、负分别对应名义利率高于、等于、低于通胀率。"},{"id":"4-m-5","ch":4,"chName":"第四章 利息和利率","type":"m","stem":"下面关于利率的分类的描述，正确的是","answer":"ACE","options":[{"k":"A","t":"按利率是否在借贷期内调整可分为固定利率和浮动利率"},{"k":"B","t":"按利率是否在借贷期内调整可分为固定利率和市场利率"},{"k":"C","t":"按利率是否随市场规律自由变动可分为市场利率和官定利率"},{"k":"D","t":"按利率是否随市场规律自由变动可分为市场利率和固定利率"},{"k":"E","t":"按利率是否考虑通货膨胀可分为名义利率和实际利率"}],"expl":"能否重定价区分固定与浮动；形成机制区分市场与官定（还可细分公定）；是否扣除物价变化区分名义与实际。"},{"id":"4-m-6","ch":4,"chName":"第四章 利息和利率","type":"m","stem":"利息的计算方式，可以分为","answer":"DE","options":[{"k":"A","t":"现值计息"},{"k":"B","t":"终值计息"},{"k":"C","t":"远期计息"},{"k":"D","t":"单利计息"},{"k":"E","t":"复利计息"}],"expl":"单利只对本金计息，复利把已产生的利息计入下一期本金。现值和终值表示金额所在的时点。"},{"id":"4-m-7","ch":4,"chName":"第四章 利息和利率","type":"m","stem":"利率风险结构的影响因素主要包括","answer":"ABC","options":[{"k":"A","t":"流动性"},{"k":"B","t":"违约风险"},{"k":"C","t":"所得税政策"},{"k":"D","t":"到期期限"},{"k":"E","t":"投资偏好"}],"expl":"比较同期限债券的利率差，应看违约概率、流动性和税后回报。到期期限属于另一种结构。"},{"id":"4-m-8","ch":4,"chName":"第四章 利息和利率","type":"m","stem":"根据利率风险结构和期限结构理论，债券利率受下列哪些因素影响？","answer":"ABCE","options":[{"k":"A","t":"违约风险"},{"k":"B","t":"流动性"},{"k":"C","t":"税收因素"},{"k":"D","t":"债券面值"},{"k":"E","t":"债券期限"}],"expl":"前三项解释同期限利率差，期限本身解释收益率曲线。单纯改面值而按比例调整现金流与价格，不改变收益率。"},{"id":"5-j-1","ch":5,"chName":"第五章 金融中介体系","type":"j","stem":"投资银行是专门对工商企业办理各项存贷款及结算业务的银行。","answer":"F","expl":"吸收企业存款、发放贷款并办理结算，属于商业银行。投资银行的传统业务是证券承销。"},{"id":"5-j-2","ch":5,"chName":"第五章 金融中介体系","type":"j","stem":"我国的财务公司是由大经济集团组建并主要从事集团内部融资。","answer":"T","expl":"企业集团财务公司服务集团成员，集中管理资金、调剂成员间资金余缺。"},{"id":"5-j-3","ch":5,"chName":"第五章 金融中介体系","type":"j","stem":"西方金融公司的资金主要靠发行商业票据、股票、债券来筹集。","answer":"T","expl":"典型西方金融公司依靠商业票据、债券等市场融资，也可通过股东出资筹资，其资金来源与吸收公众存款的银行不同。"},{"id":"5-j-4","ch":5,"chName":"第五章 金融中介体系","type":"j","stem":"中国人民银行专门负责对银行的监督管理。","answer":"F","expl":"中国人民银行承担货币政策、金融稳定等职能。银行业机构的监管还涉及国家金融监督管理总局等部门。"},{"id":"5-j-5","ch":5,"chName":"第五章 金融中介体系","type":"j","stem":"外资金融机构在华代表处可以开展直接营利的业务。","answer":"F","expl":"代表处从事联络、咨询、市场调查等非经营性活动，不能以代表处名义直接经营吸存放贷等业务。"},{"id":"5-j-6","ch":5,"chName":"第五章 金融中介体系","type":"j","stem":"投资银行或证券公司是以证券业务为本源，主要发挥间接融资功能的金融机构，是金融市场的最重要的组成部分之一。","answer":"F","expl":"投资银行帮助企业发行证券，投资者直接持有企业股票或债券，属于直接融资。"},{"id":"5-j-7","ch":5,"chName":"第五章 金融中介体系","type":"j","stem":"投资银行最基本的传统业务是证券投资。","answer":"F","expl":"投资银行最具代表性的传统业务是承销证券，以发行服务帮助企业筹资。用自有资金买证券是另一项业务。"},{"id":"5-j-8","ch":5,"chName":"第五章 金融中介体系","type":"j","stem":"社会经济生活中的所有风险都可以通过保险方式来转移。","answer":"F","expl":"保险要求风险可识别、可计量、可分散，并符合承保条件。必然发生的损失或部分投机性风险通常无法按普通保险承保。"},{"id":"5-s-1","ch":5,"chName":"第五章 金融中介体系","type":"s","stem":"间接融资领域中的金融中介有","answer":"A","options":[{"k":"A","t":"存款货币银行"},{"k":"B","t":"投资银行"},{"k":"C","t":"证券公司"},{"k":"D","t":"证券经纪人"}],"expl":"商业银行向存款人负债，再持有借款人的债权，使最终出资人与借款人之间隔着银行资产负债表。"},{"id":"5-s-2","ch":5,"chName":"第五章 金融中介体系","type":"s","stem":"以经营工商业存、放款为主要业务，并为顾客提供多种服务的银行是","answer":"B","options":[{"k":"A","t":"中央银行"},{"k":"B","t":"存款货币银行"},{"k":"C","t":"投资银行"},{"k":"D","t":"储蓄银行"}],"expl":"存款货币银行即以吸存、放贷、办理结算为核心的商业银行。"},{"id":"5-s-3","ch":5,"chName":"第五章 金融中介体系","type":"s","stem":"一般是由政府设立，以贯彻国家产业政策、区域发展政策等为目标，盈利目标居次要地位的金融机构是","answer":"D","options":[{"k":"A","t":"中央银行"},{"k":"B","t":"存款货币银行"},{"k":"C","t":"投资银行"},{"k":"D","t":"政策性银行"}],"expl":"政策性银行依国家发展政策提供融资支持，首先追求政策目标，同时需要维持财务可持续。"},{"id":"5-s-4","ch":5,"chName":"第五章 金融中介体系","type":"s","stem":"以下哪一类金融机构的资金来源不是通过吸收公众存款？","answer":"D","options":[{"k":"A","t":"村镇银行"},{"k":"B","t":"农村信用社"},{"k":"C","t":"城市商业银行"},{"k":"D","t":"投资银行"}],"expl":"投资银行通过资本市场筹资并经营证券服务；前三项都属于能依法吸收存款的机构。"},{"id":"5-s-5","ch":5,"chName":"第五章 金融中介体系","type":"s","stem":"投资银行的业务不包括","answer":"D","options":[{"k":"A","t":"证券承销与证券交易"},{"k":"B","t":"项目融资"},{"k":"C","t":"企业兼并与收购管理"},{"k":"D","t":"吸收公众存款"}],"expl":"承销、项目融资和并购顾问是典型投行业务。吸收公众存款属于存款类机构的业务。"},{"id":"5-s-6","ch":5,"chName":"第五章 金融中介体系","type":"s","stem":"保险公司的业务分哪两类？","answer":"B","options":[{"k":"A","t":"财产保险业务和责任保险业务"},{"k":"B","t":"人身保险业务和财产保险业务"},{"k":"C","t":"健康保险业务和信用保险业务"},{"k":"D","t":"人身保险业务和保证保险业务"}],"expl":"保险按保障对象主要分为人身保险和财产保险。健康险、责任险属于更细的险种。"},{"id":"5-s-7","ch":5,"chName":"第五章 金融中介体系","type":"s","stem":"由大型企业集团内部成员单位出资组建并为各成员单位提供金融服务的非银行金融机构是","answer":"A","options":[{"k":"A","t":"财务公司"},{"k":"B","t":"投资公司"},{"k":"C","t":"资产管理公司"},{"k":"D","t":"基金公司"}],"expl":"企业集团财务公司由集团成员出资，向集团内部提供资金归集、结算和融资等服务。"},{"id":"5-m-1","ch":5,"chName":"第五章 金融中介体系","type":"m","stem":"直接融资领域中的金融中介有","answer":"BCD","options":[{"k":"A","t":"商业银行"},{"k":"B","t":"投资银行"},{"k":"C","t":"证券公司"},{"k":"D","t":"证券交易所"}],"expl":"投资银行和证券公司提供承销、经纪服务，交易所提供交易场所。此处按“直接融资服务机构”的宽口径分类。"},{"id":"5-m-2","ch":5,"chName":"第五章 金融中介体系","type":"m","stem":"投资银行资金来源的筹集主要依靠","answer":"AB","options":[{"k":"A","t":"发行股票"},{"k":"B","t":"发行债券"},{"k":"C","t":"吸收活期存款"},{"k":"D","t":"吸收定期存款"}],"expl":"发行股票形成权益资金，发债形成债务资金。普通投资银行通常不以吸收公众活期、定期存款筹资。"},{"id":"5-m-3","ch":5,"chName":"第五章 金融中介体系","type":"m","stem":"中国人民银行，作为国务院组成部分，其主要职责是","answer":"AC","options":[{"k":"A","t":"制定和执行货币政策"},{"k":"B","t":"吸收居民储蓄存款"},{"k":"C","t":"维护金融稳定"},{"k":"D","t":"对企业发放贷款"}],"expl":"人民银行制定、执行货币政策并维护金融稳定。个人储蓄和普通企业贷款是商业银行业务。"},{"id":"5-m-4","ch":5,"chName":"第五章 金融中介体系","type":"m","stem":"我国的政策性银行是","answer":"CD","options":[{"k":"A","t":"中国银行"},{"k":"B","t":"国家开发银行"},{"k":"C","t":"中国进出口银行"},{"k":"D","t":"中国农业发展银行"}],"note":"现行","expl":"BCD（历史） 现行机构分类将国家开发银行单列为开发性金融机构。1994 年设立的三家机构在旧教材中常合称政策性银行。 查阅依据 金融监管总局银行业金融机构法人名单"},{"id":"5-m-5","ch":5,"chName":"第五章 金融中介体系","type":"m","stem":"我国政策性银行的资金来源的主要渠道是","answer":"ABD","options":[{"k":"A","t":"财政拨付"},{"k":"B","t":"由原来的各专业银行划出的资本金"},{"k":"C","t":"发行票据"},{"k":"D","t":"发行金融债券"}],"expl":"按组建时期口径，财政拨款和原专业银行划转可形成资本金，发行金融债券是经营资金的重要来源。应区分一次性资本金与持续筹资。"},{"id":"5-m-6","ch":5,"chName":"第五章 金融中介体系","type":"m","stem":"处于我国金融中介体系中主体地位的国有商业银行有","answer":"AC","options":[{"k":"A","t":"中国工商银行"},{"k":"B","t":"中国民生银行"},{"k":"C","t":"中国农业银行"},{"k":"D","t":"中国光大银行"}],"expl":"题目沿用传统大型国有商业银行分组，工行、农行在列。光大银行属于全国性股份制银行，具有国资背景并不等同于此题的分类。"},{"id":"5-m-7","ch":5,"chName":"第五章 金融中介体系","type":"m","stem":"我国组建金融资产管理公司的目的在于","answer":"ABC","options":[{"k":"A","t":"改善四家国有独资商业银行的资产负债状况"},{"k":"B","t":"实现不良贷款价值回收最大化"},{"k":"C","t":"对符合条件的企业实施债权转股权"},{"k":"D","t":"为居民提供最优金融服务"}],"expl":"早期金融资产管理公司承接国有银行不良资产，通过处置、重组、债转股等方式提高回收价值。"},{"id":"5-m-8","ch":5,"chName":"第五章 金融中介体系","type":"m","stem":"目前我国信托投资公司可以经营的本外币业务主要有","answer":"ABCD","options":[{"k":"A","t":"资金信托业务"},{"k":"B","t":"动产、不动产及其他财产的信托业务"},{"k":"C","t":"投资基金业务"},{"k":"D","t":"企业资产的重组、购并及项目融资业务"}],"note":"原题历史范围","expl":"旧制度列举资金及财产信托、合规基金业务和重组融资等服务。现行《信托公司管理办法》按资产服务、资产管理、公益慈善等信托分类，具体事项须在许可范围内经营。 查阅依据 《信托公司管理办法》2026 年起施行"},{"id":"5-m-9","ch":5,"chName":"第五章 金融中介体系","type":"m","stem":"我国证券投资基金的发展有助于","answer":"ABC","options":[{"k":"A","t":"改善投资者结构"},{"k":"B","t":"推进证券市场管理的市场化"},{"k":"C","t":"信息披露的规范化"},{"k":"D","t":"弥补财政赤字"}],"expl":"基金汇集分散资金，扩大机构投资者比重，推动专业管理、市场约束和信息披露。弥补财政赤字是政府融资问题。"},{"id":"5-m-10","ch":5,"chName":"第五章 金融中介体系","type":"m","stem":"国际金融公司的主要任务是","answer":"ABD","options":[{"k":"A","t":"对属于发展中国家会员国中私人企业的新建、改建和扩建等提供资金"},{"k":"B","t":"促进外国私人资本在发展中国家的投资"},{"k":"C","t":"向各国政府提供长期优惠贷款"},{"k":"D","t":"促进发展中国家资本市场的发展"}],"expl":"国际金融公司（IFC）面向发展中成员的私营部门，提供资金、动员私人投资并促进资本市场发展。长期优惠主权融资主要对应国际开发协会等机构。"},{"id":"5-m-11","ch":5,"chName":"第五章 金融中介体系","type":"m","stem":"根据保险的基本业务划分，以下属于人身保险业务有","answer":"ACD","options":[{"k":"A","t":"人寿保险"},{"k":"B","t":"财产损失保险"},{"k":"C","t":"健康保险"},{"k":"D","t":"意外伤害保险"},{"k":"E","t":"责任保险"}],"expl":"寿险、健康险和意外伤害险都以人的寿命或身体为保障对象。财产损失与责任险归入财产保险业务。"},{"id":"6-j-1","ch":6,"chName":"第六章 存款货币银行","type":"j","stem":"通过改造钱庄、银号和票号等古老的银钱业，中国建立了现代的存款货币银行。","answer":"F","expl":"中国近代银行主要通过引入近代银行制度、另行创设等路径形成，如中国通商银行。钱庄、票号与新式银行曾长期并存。"},{"id":"6-j-2","ch":6,"chName":"第六章 存款货币银行","type":"j","stem":"开立活期存款账户的目的是为了通过银行进行各种支付结算。","answer":"T","expl":"活期存款可随时支取或转账，开立这类账户的主要用途之一就是付款和结算。"},{"id":"6-j-3","ch":6,"chName":"第六章 存款货币银行","type":"j","stem":"贴现业务是对票据的买卖，并不是一项信用业务。","answer":"F","expl":"银行扣除贴现利息、提前向持票人付现，实质是对未到期票据提供短期融资。"},{"id":"6-j-4","ch":6,"chName":"第六章 存款货币银行","type":"j","stem":"分业经营限制了商业银行的业务经营活力，不利于提高资金的配置与使用效率。","answer":"T","note":"就效率影响而言","expl":"分业限制银行可开展的业务与协同机会，可能降低配置效率；设置业务边界也有隔离风险的目的。"},{"id":"6-j-5","ch":6,"chName":"第六章 存款货币银行","type":"j","stem":"美国商业银行创造可转让支付命令账户（NOW）的目的是规避储蓄账户不得使用支票的规定。","answer":"T","note":"从业务形式看","expl":"NOW 用可转让支付命令让计息储蓄账户能像支票账户一样付款。从制度动因看，它也绕开了美国当时活期存款不得付息的限制。"},{"id":"6-j-6","ch":6,"chName":"第六章 存款货币银行","type":"j","stem":"存款保险制度会削弱市场规则在抑制银行风险方面的积极作用。","answer":"T","expl":"有保险保护后，存款人监督银行风险的动力可能减弱，银行也可能更敢冒险，这称为道德风险。"},{"id":"6-j-7","ch":6,"chName":"第六章 存款货币银行","type":"j","stem":"一般来说，流动性较强的资产盈利性也比较好。","answer":"F","expl":"可立即使用的准备金通常收益较低。期限较长、变现较难的贷款通常需要提供更高收益作为补偿。"},{"id":"6-j-8","ch":6,"chName":"第六章 存款货币银行","type":"j","stem":"资产理论是现代商业银行的经营管理理论。","answer":"F","note":"按理论演进分期","expl":"资产管理是较早出现的经营管理理论，其后发展出负债管理、资产负债综合管理。若泛指银行管理学，资产理论当然仍属其内容。"},{"id":"6-j-9","ch":6,"chName":"第六章 存款货币银行","type":"j","stem":"商业银行的资产业务是其资金来源的业务。","answer":"F","expl":"资产记录资金投向，如贷款和证券投资；负债记录资金来源，如客户存款和银行借款。"},{"id":"6-j-10","ch":6,"chName":"第六章 存款货币银行","type":"j","stem":"商业银行的表外业务是指那些会为其创造收益，但不会导致任何风险和损失的业务。","answer":"F","expl":"担保和贷款承诺能带来手续费，也可能因客户违约或提款而变成实际资金支出。"},{"id":"6-s-1","ch":6,"chName":"第六章 存款货币银行","type":"s","stem":"我国现在普遍发展的“借记卡”属于","answer":"C","options":[{"k":"A","t":"信用卡"},{"k":"B","t":"支票卡"},{"k":"C","t":"记账卡"},{"k":"D","t":"智能卡"}],"expl":"按本题旧称是记账卡，刷卡直接扣减持卡人存款余额。信用卡则可依授信额度先消费、后还款。"},{"id":"6-s-2","ch":6,"chName":"第六章 存款货币银行","type":"s","stem":"如果借款人的还款能力出现了明显的问题，依靠其正常经营收入已经无法保证足额偿还本息，那么这笔贷款属于五级分类法中的","answer":"B","options":[{"k":"A","t":"关注"},{"k":"B","t":"次级"},{"k":"C","t":"可疑"},{"k":"D","t":"损失"}],"expl":"正常经营收入已不能保证足额偿付，是次级贷款的典型界限。即使执行担保仍肯定有较大损失时更接近可疑类。"},{"id":"6-s-3","ch":6,"chName":"第六章 存款货币银行","type":"s","stem":"商业银行与其他金融机构区别之一在于其能接受。","answer":"C","options":[{"k":"A","t":"原始存款"},{"k":"B","t":"定期存款"},{"k":"C","t":"活期存款"},{"k":"D","t":"储蓄存款"}],"expl":"可用于支票支付和转账的活期存款是存款货币银行的典型负债，并支持支付结算和存款创造。"},{"id":"6-s-4","ch":6,"chName":"第六章 存款货币银行","type":"s","stem":"存在商业银行使用支票可随时提取的活期存款称为。","answer":"C","options":[{"k":"A","t":"派生存款"},{"k":"B","t":"储蓄存款"},{"k":"C","t":"支票存款"},{"k":"D","t":"原始存款"}],"expl":"题干限定可以用支票随时提取，对应支票存款；原始或派生按存款形成方式分类。"},{"id":"6-s-5","ch":6,"chName":"第六章 存款货币银行","type":"s","stem":"目前，各国商业银行普遍采用的组织形式是。","answer":"A","options":[{"k":"A","t":"总分行制"},{"k":"B","t":"单一银行制"},{"k":"C","t":"持股公司制"},{"k":"D","t":"连锁银行制"}],"expl":"总行统一管理多个分支机构，可以跨地区组织存贷款和支付，是常见的外部组织形式。"},{"id":"6-s-6","ch":6,"chName":"第六章 存款货币银行","type":"s","stem":"商业银行最主要的负债业务是","answer":"A","options":[{"k":"A","t":"存款"},{"k":"B","t":"贷款"},{"k":"C","t":"贴现"},{"k":"D","t":"借入资金"}],"expl":"客户存款是银行最主要的传统负债。贷款和贴现是资产，借入资金是另一类负债。"},{"id":"6-s-7","ch":6,"chName":"第六章 存款货币银行","type":"s","stem":"在我国，以下选项中属于银行业存款性金融机构的是？","answer":"B","options":[{"k":"A","t":"信托公司"},{"k":"B","t":"信用合作社"},{"k":"C","t":"财产保险公司"},{"k":"D","t":"证券投资基金管理公司"}],"expl":"信用合作社可吸收符合规定的存款并发放贷款。信托、保险和基金管理机构的核心负债或受托关系不同。"},{"id":"6-s-8","ch":6,"chName":"第六章 存款货币银行","type":"s","stem":"商业银行的资产负债表中，流动性最强的资产是","answer":"B","options":[{"k":"A","t":"工商企业贷款"},{"k":"B","t":"准备金"},{"k":"C","t":"金融债券"},{"k":"D","t":"消费贷款"}],"expl":"准备金包含库存现金与央行准备金存款，可立即用于取现或清算；贷款通常要等到期或转让。"},{"id":"6-s-9","ch":6,"chName":"第六章 存款货币银行","type":"s","stem":"以下不属于商业银行资产业务的是","answer":"C","options":[{"k":"A","t":"贴现业务"},{"k":"B","t":"贷款业"},{"k":"C","t":"信用证业务"},{"k":"D","t":"证券投资业务"}],"expl":"信用证开立通常先形成银行的有条件付款承诺。放贷、贴现和购入证券均直接运用资金形成资产。"},{"id":"6-s-10","ch":6,"chName":"第六章 存款货币银行","type":"s","stem":"以下哪种银行资产的流动性最高？","answer":"D","options":[{"k":"A","t":"消费者贷款"},{"k":"B","t":"政府债券"},{"k":"C","t":"托收中款项"},{"k":"D","t":"存款准备金"}],"expl":"准备金比政府债券、托收中款项和消费贷款更容易立即用于满足支付。"},{"id":"6-m-1","ch":6,"chName":"第六章 存款货币银行","type":"m","stem":"属于存款货币银行负债业务的是","answer":"ACD","options":[{"k":"A","t":"存款"},{"k":"B","t":"贷款"},{"k":"C","t":"从中央银行借款"},{"k":"D","t":"银行同业拆借"}],"expl":"吸收存款、向央行借款、同业拆入都增加银行对外负债。D 在拆出时则属于资产，题目取拆入方向。"},{"id":"6-m-2","ch":6,"chName":"第六章 存款货币银行","type":"m","stem":"属于存款货币银行资产业务的是","answer":"ABC","options":[{"k":"A","t":"贴现"},{"k":"B","t":"贷款"},{"k":"C","t":"证券投资"},{"k":"D","t":"发行金融债券"}],"expl":"贴现、放贷和证券投资均形成银行持有的债权或证券；银行自己发行的金融债券是负债。"},{"id":"6-m-3","ch":6,"chName":"第六章 存款货币银行","type":"m","stem":"禁止或限制银行对股票进行投资的原因是","answer":"ACD","options":[{"k":"A","t":"保持银行业的稳定"},{"k":"B","t":"防止股市波动"},{"k":"C","t":"防止对特定企业提供数额过大的融资支持"},{"k":"D","t":"防止垄断"}],"note":"严格按选项字面","expl":"限制银行持股可减少股价波动给银行带来的损失、避免融资过度集中并防止垄断。若 B 是教材所说“防止股市波动带来的银行风险”的简写，则按命题意图可选 ABCD。"},{"id":"6-m-4","ch":6,"chName":"第六章 存款货币银行","type":"m","stem":"属于存款货币银行中间业务的是","answer":"AB","options":[{"k":"A","t":"汇兑"},{"k":"B","t":"代收"},{"k":"C","t":"互换"},{"k":"D","t":"期权"}],"expl":"汇兑与代收属于代理结算服务。互换与期权是衍生品交易，教材在此另行分类。"},{"id":"6-m-5","ch":6,"chName":"第六章 存款货币银行","type":"m","stem":"存款货币银行据以获取收益的业务种类是","answer":"BCD","options":[{"k":"A","t":"负债业务"},{"k":"B","t":"资产业务"},{"k":"C","t":"中间业务"},{"k":"D","t":"表外业务"}],"expl":"贷款或投资取得利息等收入，中间服务赚手续费，担保等表外业务可赚承诺费。负债业务主要负责筹资。"},{"id":"6-m-6","ch":6,"chName":"第六章 存款货币银行","type":"m","stem":"属于资产管理理论的是","answer":"ABC","options":[{"k":"A","t":"商业贷款理论"},{"k":"B","t":"可转换性理论"},{"k":"C","t":"预期收入理论"},{"k":"D","t":"资产负债比例管理理论"}],"expl":"三种理论分别关注短期商业贷款的自偿性、资产的可转让性和借款人未来收入。D 属于资产负债综合管理。"},{"id":"6-m-7","ch":6,"chName":"第六章 存款货币银行","type":"m","stem":"商业银行的外部组织形式主要有","answer":"ABCD","options":[{"k":"A","t":"总分行制"},{"k":"B","t":"单一银行制"},{"k":"C","t":"持股公司制"},{"k":"D","t":"连锁银行制"}],"expl":"外部组织可分为总分行、单一银行、持股公司及连锁银行等制度。"},{"id":"6-m-8","ch":6,"chName":"第六章 存款货币银行","type":"m","stem":"商业银行的业务主要分为三类","answer":"ABC","options":[{"k":"A","t":"负债业务"},{"k":"B","t":"资产业务"},{"k":"C","t":"中间业务"},{"k":"D","t":"信用业务"}],"expl":"负债业务解释钱从哪里来，资产业务说明投向哪里，中间业务是结算、代理等服务。信用业务与前两类有交叉。"},{"id":"6-m-9","ch":6,"chName":"第六章 存款货币银行","type":"m","stem":"商业银行基本的职能是","answer":"ABCD","options":[{"k":"A","t":"支付中介"},{"k":"B","t":"信用中介"},{"k":"C","t":"创造信用流通工具"},{"k":"D","t":"将社会各阶层的货币收入和积累转化为资本"}],"expl":"银行衔接储户与借款人，提供转账结算，创造可用于支付的存款，并把分散结余转化为可投入生产的资金。"},{"id":"6-m-10","ch":6,"chName":"第六章 存款货币银行","type":"m","stem":"下列属于商业银行表外业务的有","answer":"ABD","options":[{"k":"A","t":"贷款承诺"},{"k":"B","t":"贷款出售"},{"k":"C","t":"银行发放贷款"},{"k":"D","t":"金融衍生产品交易"},{"k":"E","t":"银行发行金融债券"}],"expl":"教材把贷款承诺、符合出表条件的贷款出售及衍生品交易列作典型表外活动。现代会计要求确认衍生品公允价值；贷款出售也须满足终止确认条件。"},{"id":"6-m-11","ch":6,"chName":"第六章 存款货币银行","type":"m","stem":"商业银行的\"三性\"原则指的是","answer":"ACD","options":[{"k":"A","t":"安全性"},{"k":"B","t":"稳定性"},{"k":"C","t":"流动性"},{"k":"D","t":"盈利性"},{"k":"E","t":"规律性"}],"expl":"安全性关心能否收回资产，流动性关心能否按时付款，盈利性关心收入能否覆盖成本并取得回报。"},{"id":"6-m-12","ch":6,"chName":"第六章 存款货币银行","type":"m","stem":"根据贷款风险五级分类管理的规定，以下哪几种贷款属于不良贷款","answer":"BDE","options":[{"k":"A","t":"正常"},{"k":"B","t":"次级"},{"k":"C","t":"关注"},{"k":"D","t":"可疑"},{"k":"E","t":"损失"}],"expl":"次级、可疑、损失合称不良贷款。关注类已出现不利因素，但尚未进入不良三类。"},{"id":"7-j-1","ch":7,"chName":"第七章 中央银行","type":"j","stem":"目前世界上绝大多数中央银行制度的类型为单一的中央银行制度。","answer":"T","expl":"多数国家设立专门央行，实行单一中央银行制度。这里的“单一”指央行职能由专门体系承担，体系内部也可分层。"},{"id":"7-j-2","ch":7,"chName":"第七章 中央银行","type":"j","stem":"中央银行是整个宏观调控体系中的一个组成部门，因此，其行为目标自始至终与政府目标是一致的。","answer":"F","expl":"央行与政府的长期目标往往一致，但短期稳物价与刺激经济、财政融资等诉求可能发生冲突。"},{"id":"7-j-3","ch":7,"chName":"第七章 中央银行","type":"j","stem":"中央银行的业务对象除金融机构外，还包括一般企业和个人。","answer":"F","expl":"中央银行通常面向政府和金融机构开展核心业务，一般不为普通企业、个人办理商业性存贷款。"},{"id":"7-j-4","ch":7,"chName":"第七章 中央银行","type":"j","stem":"目前世界各国中央银行以复合的中央银行最为流行。","answer":"F","expl":"最常见的是专设央行的单一中央银行制度。复合制指一家银行兼办中央银行与商业银行业务。"},{"id":"7-j-5","ch":7,"chName":"第七章 中央银行","type":"j","stem":"中央银行代表国家制定和贯彻执行全国统一的货币信用政策，并促进这一政策的全面实施。","answer":"T","expl":"制定、执行货币政策并通过各项工具调控货币信用条件，是中央银行的核心职责。"},{"id":"7-j-6","ch":7,"chName":"第七章 中央银行","type":"j","stem":"美国的联邦储备体系就是典型的单一中央银行制度。","answer":"T","expl":"美国在单一中央银行制度之下采用二元组织结构，联储理事会与地区联储银行构成同一中央银行体系。"},{"id":"7-j-7","ch":7,"chName":"第七章 中央银行","type":"j","stem":"中央银行的货币发行在资产负债表中列在资产一方。","answer":"F","expl":"流通中的央行货币位于央行负债方。央行用来投放货币的贷款与所持证券通常位于资产方。"},{"id":"7-j-8","ch":7,"chName":"第七章 中央银行","type":"j","stem":"中央银行充当最后贷款人是作为国家的银行的表现。","answer":"F","expl":"向遇到流动性困难的金融机构提供最终支持，体现“银行的银行”职能。"},{"id":"7-j-9","ch":7,"chName":"第七章 中央银行","type":"j","stem":"中国的中央银行是中国人民银行，自1984年起专门行使中央银行职能。","answer":"T","expl":"中国人民银行自 1984 年起专门履行中央银行职能，此前曾兼办工商信贷等业务。"},{"id":"7-j-10","ch":7,"chName":"第七章 中央银行","type":"j","stem":"历史上最早从商业银行中分化出来的中央银行是英格兰银行。","answer":"T","note":"从商业银行演化的典型","expl":"英格兰银行从商业性银行逐步取得集中的发行权和最后贷款人职能。若问现存历史最久的中央银行，通常答瑞典央行，考点不同。"},{"id":"7-j-11","ch":7,"chName":"第七章 中央银行","type":"j","stem":"中国人民银行在履行中央银行的一般性职能之外，还需要发挥调整经济结构、维护金融稳定、统筹金融开放和安全的特殊职能。","answer":"T","expl":"结合中国的制度安排，央行在传统职能之外还运用结构性政策工具、维护金融稳定，并参与统筹金融开放与安全。"},{"id":"7-s-1","ch":7,"chName":"第七章 中央银行","type":"s","stem":"中央银行是发行的银行，拥有（ ）发行的权利。","answer":"A","options":[{"k":"A","t":"银行券"},{"k":"B","t":"信用流通工具"},{"k":"C","t":"金属铸币"},{"k":"D","t":"债券"}],"expl":"发行的银行指集中行使银行券等法定通货的发行权。债券、商业票据等还有其他发行主体。"},{"id":"7-s-2","ch":7,"chName":"第七章 中央银行","type":"s","stem":"中央银行负责制定执行国家的","answer":"C","options":[{"k":"A","t":"经济政策"},{"k":"B","t":"产业政策"},{"k":"C","t":"货币政策"},{"k":"D","t":"外贸政策"}],"expl":"央行负责货币政策。产业、贸易和整个经济政策的决定涉及其他政府部门。"},{"id":"7-s-3","ch":7,"chName":"第七章 中央银行","type":"s","stem":"中央银行是“银行的银行”它集中管理商业银行的","answer":"B","options":[{"k":"A","t":"库存现金"},{"k":"B","t":"存款准备金"},{"k":"C","t":"股票"},{"k":"D","t":"债券"}],"expl":"集中存款准备金使银行能通过央行账户进行最终清算，也为调节流动性提供基础。"},{"id":"7-s-4","ch":7,"chName":"第七章 中央银行","type":"s","stem":"垄断货币发行权，是央行作为（ ）的职能的体现。","answer":"D","options":[{"k":"A","t":"银行的银行"},{"k":"B","t":"国家的银行"},{"k":"C","t":"监管的银行"},{"k":"D","t":"发行的银行"}],"expl":"垄断或集中法定货币发行，直接对应“发行的银行”。"},{"id":"7-s-5","ch":7,"chName":"第七章 中央银行","type":"s","stem":"我国目前实行的中央银行体制属于","answer":"A","options":[{"k":"A","t":"单一中央银行制"},{"k":"B","t":"复合中央银行制"},{"k":"C","t":"跨国中央银行制"},{"k":"D","t":"准中央银行制"}],"expl":"我国设有专门的中央银行——中国人民银行，属于单一中央银行制。"},{"id":"7-s-6","ch":7,"chName":"第七章 中央银行","type":"s","stem":"下列属于中央银行资产项目的有","answer":"C","options":[{"k":"A","t":"流通中的货币"},{"k":"B","t":"政府和公共机构存款"},{"k":"C","t":"政府债券"},{"k":"D","t":"商业银行等金融机构存款"}],"expl":"央行持有的政府债券是对政府的债权。现金发行、政府存款、银行准备金存款均为央行负债。"},{"id":"7-s-7","ch":7,"chName":"第七章 中央银行","type":"s","stem":"当前，在中国人民银行的资产负债表中，最主要的资产项目为","answer":"B","options":[{"k":"A","t":"政府存款"},{"k":"B","t":"国外净资产"},{"k":"C","t":"对存款货币银行债权"},{"k":"D","t":"对政府债权"}],"note":"按题列选项","expl":"2026 年 10 月末，国外资产约 23.20 万亿元，扣除国外负债约 0.18 万亿元后净额仍高于对其他存款性公司债权约 22.43 万亿元。资产表列示的是国外资产，“净资产”为扣减后的口径。 查阅依据 货币当局资产负债表月度数据"},{"id":"7-s-8","ch":7,"chName":"第七章 中央银行","type":"s","stem":"1998年7月正式成立的欧洲中央银行属于","answer":"C","options":[{"k":"A","t":"一元式中央银行"},{"k":"B","t":"二元是中央银行"},{"k":"C","t":"跨国中央银行"},{"k":"D","t":"准中央银行"}],"expl":"欧洲中央银行为多个欧元区成员国承担统一货币政策职能，按服务地域属于跨国中央银行。题中 7 月有误，正式成立于 1998 年 6 月 1 日。 查阅依据 欧洲央行关于成立日期的说明"},{"id":"7-s-9","ch":7,"chName":"第七章 中央银行","type":"s","stem":"中国的中央银行是","answer":"B","options":[{"k":"A","t":"国家金融监督管理总局"},{"k":"B","t":"中国人民银行"},{"k":"C","t":"中国证监会"},{"k":"D","t":"国务院金融稳定发展委员会"}],"expl":"中国人民银行承担中央银行职能；金融监管总局和证监会各自承担监管职责。"},{"id":"7-s-10","ch":7,"chName":"第七章 中央银行","type":"s","stem":"下列哪项不属于建立中央银行的必要性?","answer":"A","options":[{"k":"A","t":"中央集权的需要"},{"k":"B","t":"统一货币发行的需要"},{"k":"C","t":"最后贷款人的需要"},{"k":"D","t":"票据交换与清算的需要"}],"expl":"统一发行、组织清算与最后贷款人支持，都解决了银行分散经营难以处理的问题。“中央集权”本身不是此处的经济必要性。"},{"id":"7-s-11","ch":7,"chName":"第七章 中央银行","type":"s","stem":"下列哪项业务既不属于中央银行的资产业务也不属于其负债业务?","answer":"D","options":[{"k":"A","t":"货币发行业务"},{"k":"B","t":"存款业务"},{"k":"C","t":"再贴现业务"},{"k":"D","t":"支付清算业务"}],"expl":"货币发行和吸收存款形成负债，再贴现形成资产，代办支付清算本身属于服务性业务。"},{"id":"7-s-12","ch":7,"chName":"第七章 中央银行","type":"s","stem":"以下哪一项不属于中央银行的负债业务?","answer":"D","options":[{"k":"A","t":"货币发行"},{"k":"B","t":"代理国库"},{"k":"C","t":"集中存款准备金"},{"k":"D","t":"票据交换"}],"note":"最明确","expl":"票据交换是清算服务。B“代理国库”也是一种职能，只有由此形成的国库存款才列作负债。若严格按业务性质，B 也不能直接等同于负债，题干区分不严。"},{"id":"7-s-13","ch":7,"chName":"第七章 中央银行","type":"s","stem":"以下哪一项不属于中央银行的资产?","answer":"B","options":[{"k":"A","t":"贴现贷款"},{"k":"B","t":"流通中通货"},{"k":"C","t":"黄金、外汇储备"},{"k":"D","t":"证券"}],"expl":"流通中通货是央行发行的负债。贷款、金汇储备和持有证券均是央行运用资金所形成的资产。"},{"id":"7-s-14","ch":7,"chName":"第七章 中央银行","type":"s","stem":"中央银行的独立性是指","answer":"C","options":[{"k":"A","t":"制定实施货币政策的相对自主性"},{"k":"B","t":"调控监管一国金融时的相对自主性"},{"k":"C","t":"制定实施货币政策、调控监管一国金融时具有的相对自主性"},{"k":"D","t":"调控货币供给的相对自主性"}],"expl":"独立性既涉及货币政策的制定执行，也涉及履职中的相对自主。它以法律授权和问责为边界。"},{"id":"7-m-1","ch":7,"chName":"第七章 中央银行","type":"m","stem":"中央银行作为“银行的银行”，其职能具体表现在","answer":"ABD","options":[{"k":"A","t":"集中存款准备"},{"k":"B","t":"最终的贷款人"},{"k":"C","t":"购买国家公债"},{"k":"D","t":"组织全国的清算"}],"expl":"对商业银行，央行集中准备金、组织清算并充当最后贷款人。买国债通常是货币政策操作。"},{"id":"7-m-2","ch":7,"chName":"第七章 中央银行","type":"m","stem":"通常法律规定，商业银行及其有关金融机构必须向中央银行存入一部分存款准备金，目的在于","answer":"AD","options":[{"k":"A","t":"保证存款机构的清偿能力"},{"k":"B","t":"保证存款机构的盈利性"},{"k":"C","t":"保证国家的财政收入"},{"k":"D","t":"有利于中央银行调节信用规模和货币供应量"}],"expl":"准备金提供支付清算缓冲，也让央行影响信用条件和货币供应。它不保证银行盈利或财政收入。"},{"id":"7-m-3","ch":7,"chName":"第七章 中央银行","type":"m","stem":"下列属于中央银行负债的有","answer":"BCD","options":[{"k":"A","t":"外汇、黄金储备"},{"k":"B","t":"流通中通货"},{"k":"C","t":"商业银行等金融机构存款"},{"k":"D","t":"国库及公共机构存款"}],"expl":"银行、政府在央行的存款以及流通中通货都是央行负债，金汇储备为资产。"},{"id":"7-m-4","ch":7,"chName":"第七章 中央银行","type":"m","stem":"中央银行作为“国家的银行”体现在","answer":"ABCDE","options":[{"k":"A","t":"代理国库"},{"k":"B","t":"代理发行政府债券"},{"k":"C","t":"为政府筹集资金"},{"k":"D","t":"制定和执行货币政策"},{"k":"E","t":"代表政府参加国际金融组织和各种国际金融活动"}],"note":"一般理论","expl":"代理国库、代发国债、协助政府筹资、执行货币政策和国际金融代表职能都体现其国家银行地位。C 指协助筹资，我国法律对财政透支、直接认购政府债券有明确限制。 查阅依据 《中国人民银行法》第二十九条"},{"id":"7-m-5","ch":7,"chName":"第七章 中央银行","type":"m","stem":"中央银行的职能有","answer":"ABD","options":[{"k":"A","t":"发行的银行"},{"k":"B","t":"银行的银行"},{"k":"C","t":"企业的银行"},{"k":"D","t":"国家的银行"}],"expl":"三项传统表述分别为发行的银行、银行的银行、国家的银行。普通企业的商业性账户主要由商业银行服务。"},{"id":"7-m-6","ch":7,"chName":"第七章 中央银行","type":"m","stem":"实行一元制中央银行体制的国家有。","answer":"ADE","options":[{"k":"A","t":"中国"},{"k":"B","t":"美国"},{"k":"C","t":"德国"},{"k":"D","t":"英国"},{"k":"E","t":"日本"}],"expl":"中国、英国、日本通常作为一元式例子。美国是单一制下的二元组织；德国在传统教材中按历史上的联邦银行体系分类。"},{"id":"7-m-7","ch":7,"chName":"第七章 中央银行","type":"m","stem":"中央银行的活动特点是","answer":"ABD","options":[{"k":"A","t":"不以盈利为目的"},{"k":"B","t":"不经营普通银行业务"},{"k":"C","t":"制定货币政策"},{"k":"D","t":"享有国家赋予的一些特权"},{"k":"E","t":"所有活动以政府利益为出发点"}],"expl":"央行业务以公共政策为目标，原则上不经营普通商业银行业务，依法享有发行等特权。C 是职责；E 把公共利益缩小为政府利益。"},{"id":"7-m-8","ch":7,"chName":"第七章 中央银行","type":"m","stem":"中央银行产生的客观经济基础包括","answer":"ABCDE","options":[{"k":"A","t":"货币发行问题"},{"k":"B","t":"票据交换与清算问题"},{"k":"C","t":"最后贷款人问题"},{"k":"D","t":"政府融资问题"},{"k":"E","t":"金融监督管理问题"}],"expl":"统一发行、跨行清算、最后贷款人、政府金融服务以及监督银行体系，都是各国央行形成与发展的历史需求。"},{"id":"7-m-9","ch":7,"chName":"第七章 中央银行","type":"m","stem":"现代中央银行制度是（ ）的总和。","answer":"ABCDE","options":[{"k":"A","t":"现代货币政策框架"},{"k":"B","t":"金融基础设施服务体系"},{"k":"C","t":"最后贷款人制度"},{"k":"D","t":"系统性金融风险防控体系"},{"k":"E","t":"国际金融协调合作治理机制"}],"expl":"货币政策负责宏观调控，基础设施保障支付清算，最后贷款人及风险防控机制维护稳定，国际协调应对跨境外溢。"},{"id":"7-m-10","ch":7,"chName":"第七章 中央银行","type":"m","stem":"现代货币政策框架包括","answer":"ABC","options":[{"k":"A","t":"优化的货币政策目标体系"},{"k":"B","t":"创新的货币政策工具体系"},{"k":"C","t":"畅通的货币政策传导机制"},{"k":"D","t":"便捷性、连通性、安全性的金融基础设施服务"},{"k":"E","t":"系统性金融风险防控体系"}],"expl":"目标、工具和传导机制组成货币政策框架。D、E 也属于现代央行制度，但分别对应金融基础设施和稳定职能。"},{"id":"7-m-11","ch":7,"chName":"第七章 中央银行","type":"m","stem":"与普通金融机构相比，作为特殊的金融机构，中央银行的特殊性表现在","answer":"BCD","options":[{"k":"A","t":"其业务对象是一般的工商企业和居民个人"},{"k":"B","t":"资产具有较强的流动性"},{"k":"C","t":"其业务活动不以盈利为目的"},{"k":"D","t":"其业务对象是一国政府和金融机构"},{"k":"E","t":"其业务活动以盈利为目的"}],"expl":"央行业务主要面向政府和金融机构，以政策目标为先，通常要求资产具备较高安全性与流动性。"},{"id":"8-j-1","ch":8,"chName":"第八章 金融市场","type":"j","stem":"可转让大额存单使客户能够以实际上的短期存款取得按长期存款利率计算的利息收入。","answer":"T","note":"指可提前变现","expl":"大额定期存单可在到期前转让，使持有人兼有定期利率与变现渠道。实际持有期收益取决于转售价和持有时间，卖出不保证取得整个期限的利息。"},{"id":"8-j-2","ch":8,"chName":"第八章 金融市场","type":"j","stem":"银行间拆借市场即可拆借短期资金，又可以进行长期资金的贷放。","answer":"F","expl":"同业拆借用来调剂短期头寸，典型是隔夜或其他短期限；长期贷款不属于该市场的基本业务。"},{"id":"8-j-3","ch":8,"chName":"第八章 金融市场","type":"j","stem":"二级市场是有价证券在发行人与投资人之间流通的市场。","answer":"F","expl":"发行人出售新证券属于一级市场。二级市场主要在投资者之间转让已经发行的证券。"},{"id":"8-j-4","ch":8,"chName":"第八章 金融市场","type":"j","stem":"金融市场的参与者，既是货币资金的需求者，也是供给者。","answer":"T","note":"就角色可转换而言","expl":"个人、企业或金融机构可在不同时点或不同市场供给和需求资金；并非每个参与者在每笔交易中同时扮演两种角色。"},{"id":"8-j-5","ch":8,"chName":"第八章 金融市场","type":"j","stem":"贴现是指客户将到期票据向商业银行兑取现款的融资行为。","answer":"F","expl":"贴现的对象是未到期票据。已经到期应提示付款，不必以扣除到期前利息的方式融资。"},{"id":"8-j-6","ch":8,"chName":"第八章 金融市场","type":"j","stem":"回购是指资金供应者从资金需求者手中购入证券，并承诺在约定的期限以约定的价格返还证券。","answer":"T","note":"买断式、从逆回购方看","expl":"资金提供者先买证券、到期按约卖还；资金需求者先卖后买回。质押式回购是质押后解押，不发生同样的所有权转移。"},{"id":"8-j-7","ch":8,"chName":"第八章 金融市场","type":"j","stem":"金融市场是统一市场体系的一个重要组成部分，属于产品市场。","answer":"F","expl":"金融市场交易资金和金融权利，按市场体系分类更接近要素市场，普通商品和服务在产品市场交易。"},{"id":"8-j-8","ch":8,"chName":"第八章 金融市场","type":"j","stem":"资本市场的金融工具主要包括回购协议、债券、基金、股票等。","answer":"F","expl":"回购协议典型地用于短期融资，属于货币市场工具；股票和中长期债券是资本市场工具。"},{"id":"8-j-9","ch":8,"chName":"第八章 金融市场","type":"j","stem":"短期国债属于资本市场工具。","answer":"F","expl":"短期国债通常期限不超过一年，属于货币市场。"},{"id":"8-j-10","ch":8,"chName":"第八章 金融市场","type":"j","stem":"回购协议属于资本市场工具。","answer":"F","expl":"回购以证券为依托，一般满足短期资金周转，属于货币市场。"},{"id":"8-j-11","ch":8,"chName":"第八章 金融市场","type":"j","stem":"同业拆借市场、回购协议市场、票据市场、短期国债市场、大额可转让定期存单市场、外汇市场、短期债券市场、货币基金市场都属于货币市场。","answer":"F","note":"按通常分类","expl":"拆借、回购、短票及短债都可归入货币市场；外汇市场按交易对象划分，含即期、远期等交易，不能整体归作短期资金融通市场。"},{"id":"8-j-12","ch":8,"chName":"第八章 金融市场","type":"j","stem":"目前我国债券回购市场由银行间债券回购市场和证券交易所市场组成。","answer":"T","note":"主要市场","expl":"我国债券回购主要在银行间市场及证券交易所市场开展，交易安排可有差异。"},{"id":"8-s-1","ch":8,"chName":"第八章 金融市场","type":"s","stem":"金融机构之间发生的短期临时性借贷活动是","answer":"C","options":[{"k":"A","t":"贷款业务"},{"k":"B","t":"票据业务"},{"k":"C","t":"同业拆借"},{"k":"D","t":"再贴现"}],"expl":"金融机构之间为补足短期流动性缺口而借款称同业拆借。再贴现的对手方则是央行。"},{"id":"8-s-2","ch":8,"chName":"第八章 金融市场","type":"s","stem":"下列属于短期金融交易市场的是","answer":"A","options":[{"k":"A","t":"票据市场"},{"k":"B","t":"债券市场"},{"k":"C","t":"股票市场"},{"k":"D","t":"资本市场"}],"expl":"票据的期限一般较短，票据贴现为企业提供到期前的短期资金。"},{"id":"8-s-3","ch":8,"chName":"第八章 金融市场","type":"s","stem":"下列各项中不属于可转让大额定期存单的是。","answer":"B","options":[{"k":"A","t":"不记名"},{"k":"B","t":"利率固定"},{"k":"C","t":"允许买卖转让"},{"k":"D","t":"金额固定，面额大"}],"expl":"典型可转让大额存单面额大、可交易，利率既可固定也可浮动。“不记名”是传统市场的常见描述，并非各国现行规则。"},{"id":"8-s-4","ch":8,"chName":"第八章 金融市场","type":"s","stem":"有价证券的二级市场是指。","answer":"D","options":[{"k":"A","t":"货币市场"},{"k":"B","t":"证券发行市场"},{"k":"C","t":"资本市场"},{"k":"D","t":"证券转让市场"}],"expl":"二级市场买卖既有证券，给投资者提供退出渠道。"},{"id":"8-s-5","ch":8,"chName":"第八章 金融市场","type":"s","stem":"商业银行将贴现收进的未到期票向其他商业银行进行贴现融资行为叫。","answer":"B","options":[{"k":"A","t":"贴现"},{"k":"B","t":"转贴现"},{"k":"C","t":"再贴现"},{"k":"D","t":"不贴现"}],"expl":"企业将票据交银行是贴现，银行转给另一商业银行是转贴现，银行交给央行是再贴现。"},{"id":"8-s-6","ch":8,"chName":"第八章 金融市场","type":"s","stem":"股票市场属于","answer":"B","options":[{"k":"A","t":"货币市场"},{"k":"B","t":"资本市场"},{"k":"C","t":"外汇市场"},{"k":"D","t":"黄金市场"}],"expl":"股票代表长期、无固定到期日的权益融资，归资本市场。"},{"id":"8-s-7","ch":8,"chName":"第八章 金融市场","type":"s","stem":"资本市场的金融工具主要是","answer":"A","options":[{"k":"A","t":"股票和债券"},{"k":"B","t":"外汇和黄金"},{"k":"C","t":"短期债券"},{"k":"D","t":"大额可转让存单"}],"expl":"股票与中长期债券对应企业或政府的长期资金需求。选 A 时，“债券”取中长期债券之意。"},{"id":"8-s-8","ch":8,"chName":"第八章 金融市场","type":"s","stem":"短期金融市场又称为","answer":"B","options":[{"k":"A","t":"初级市场"},{"k":"B","t":"货币市场"},{"k":"C","t":"资本市场"},{"k":"D","t":"次级市场"}],"expl":"短期资金融通市场又称货币市场，通常以一年以内（含一年）为期限边界。"},{"id":"8-s-9","ch":8,"chName":"第八章 金融市场","type":"s","stem":"长期金融市场又称为","answer":"C","options":[{"k":"A","t":"初级市场"},{"k":"B","t":"货币市场"},{"k":"C","t":"资本市场"},{"k":"D","t":"次级市场"}],"expl":"长期资金和权益融资主要由资本市场承接。"},{"id":"8-s-10","ch":8,"chName":"第八章 金融市场","type":"s","stem":"从本质上说，回购协议是一种（ ）协议。","answer":"D","options":[{"k":"A","t":"担保贷款"},{"k":"B","t":"信用贷款"},{"k":"C","t":"抵押贷款"},{"k":"D","t":"质押贷款"}],"note":"质押式口径","expl":"回购的经济实质是以证券保障偿付的融资。质押式回购对应 D；若不指定交易形式，A“担保贷款”是涵盖买断式等情形的宽泛类比。"},{"id":"8-s-11","ch":8,"chName":"第八章 金融市场","type":"s","stem":"以下不属于金融市场作用的是","answer":"A","options":[{"k":"A","t":"支付结算"},{"k":"B","t":"信息生产传递"},{"k":"C","t":"金融风险分担"},{"k":"D","t":"资源优化配置"}],"expl":"按本章四项功能分类，金融市场提供信息、风险分担、配置和宏观调节。支付结算主要由支付体系和银行承担。"},{"id":"8-s-12","ch":8,"chName":"第八章 金融市场","type":"s","stem":"以下哪一项不属于金融市场是金融体系实现金融资源优化配置的重要机制的表现？","answer":"D","options":[{"k":"A","t":"储蓄投资转化机制"},{"k":"B","t":"监督和激励机制"},{"k":"C","t":"价格机制"},{"k":"D","t":"信息生产传递"}],"expl":"储蓄转投资、价格引导资金流向、监督激励资金使用者，是配置资源的三种机制。信息生产传递在该题中单独列为市场功能。"},{"id":"8-s-13","ch":8,"chName":"第八章 金融市场","type":"s","stem":"投资银行是在下列哪种市场上为证券发行提供便利的？","answer":"C","options":[{"k":"A","t":"股票交易所"},{"k":"B","t":"场外交易市场"},{"k":"C","t":"一级市场"},{"k":"D","t":"二级市场"}],"expl":"新股和新债在一级市场发行；投资银行承销、定价和组织配售。"},{"id":"8-s-14","ch":8,"chName":"第八章 金融市场","type":"s","stem":"同业拆借市场是指金融机构之间为（ ）而相互融通的市场。","answer":"A","options":[{"k":"A","t":"调剂短期资金余缺"},{"k":"B","t":"减少风险"},{"k":"C","t":"增加收益"},{"k":"D","t":"减弱流动性"}],"expl":"拆借通常为了补充准备金、弥补当日支付或短期资金缺口。"},{"id":"8-s-15","ch":8,"chName":"第八章 金融市场","type":"s","stem":"我国SHIBOR市场是。","answer":"D","options":[{"k":"A","t":"政府融通资金的市场"},{"k":"B","t":"央行向商业银行提供贷款的市场"},{"k":"C","t":"再贴现和再贷款的市场"},{"k":"D","t":"商业银行间拆借资金的市场"}],"expl":"Shibor 即上海银行间同业拆放利率，以银行间人民币无担保批发资金利率报价为基础。"},{"id":"8-s-16","ch":8,"chName":"第八章 金融市场","type":"s","stem":"不属于我国股票发行制度经历的阶段是。","answer":"A","options":[{"k":"A","t":"信息披露制"},{"k":"B","t":"审批制"},{"k":"C","t":"核准制"},{"k":"D","t":"注册制"}],"expl":"按题中分类，我国股票发行经历审批制、核准制、注册制。信息披露是注册制核心要求，未单列为一阶段。"},{"id":"8-s-17","ch":8,"chName":"第八章 金融市场","type":"s","stem":"以下哪项不属于股指期货的功能？","answer":"C","options":[{"k":"A","t":"风险规避功能"},{"k":"B","t":"价格发现功能"},{"k":"C","t":"宏观经济调节功能"},{"k":"D","t":"资产配置功能"}],"expl":"股指期货能对冲股票组合的系统性风险、传递预期价格、调整市场敞口。宏观调控不是其专属功能。"},{"id":"8-m-1","ch":8,"chName":"第八章 金融市场","type":"m","stem":"货币市场有许多子市场，下面哪些属于货币市场","answer":"ABD","options":[{"k":"A","t":"票据与贴现市场"},{"k":"B","t":"银行间拆借市场"},{"k":"C","t":"长期债券市场"},{"k":"D","t":"回购市场"}],"expl":"票据贴现、同业拆借、回购一般期限短。长期债券交易属资本市场。"},{"id":"8-m-2","ch":8,"chName":"第八章 金融市场","type":"m","stem":"构成金融市场的要素主要有","answer":"ABCD","options":[{"k":"A","t":"参与者"},{"k":"B","t":"金融工具"},{"k":"C","t":"组织形式"},{"k":"D","t":"交易价格"}],"expl":"市场要有交易主体、交易对象、组织交易的方式，以及反映资金或资产价值的价格。"},{"id":"8-m-3","ch":8,"chName":"第八章 金融市场","type":"m","stem":"金融市场包括","answer":"ABCD","options":[{"k":"A","t":"货币市场"},{"k":"B","t":"资本市场"},{"k":"C","t":"外汇市场"},{"k":"D","t":"黄金市场"}],"expl":"按期限可分货币和资本市场，按交易对象还可区分外汇与黄金市场。这些分类维度可以交叉。"},{"id":"8-m-4","ch":8,"chName":"第八章 金融市场","type":"m","stem":"属于货币市场的信用工具有","answer":"ABC","options":[{"k":"A","t":"国库券"},{"k":"B","t":"可转让大额定期存单"},{"k":"C","t":"商业票据"},{"k":"D","t":"债券"},{"k":"E","t":"股票"}],"expl":"短期国库券、大额可转让定期存单、商业票据是典型短期工具。D 未限定为短期债券，题中按一般债券处理。"},{"id":"8-m-5","ch":8,"chName":"第八章 金融市场","type":"m","stem":"金融工具的基本特征有","answer":"ABCD","options":[{"k":"A","t":"偿还性"},{"k":"B","t":"风险性"},{"k":"C","t":"流动性"},{"k":"D","t":"收益性"}],"expl":"分别看能否及何时收回本金、损失可能性、变现难易和预期回报。股票没有约定还本日，属于偿还性特征的特殊情形。"},{"id":"8-m-6","ch":8,"chName":"第八章 金融市场","type":"m","stem":"可转让大额定期存单的特点是","answer":"ABC","options":[{"k":"A","t":"不记名"},{"k":"B","t":"面额大"},{"k":"C","t":"允许买卖"},{"k":"D","t":"金额不固定"}],"expl":"本题沿用传统不记名、面额大且可转让的存单设计，面额在发行时确定。现代存单也可实名登记。"},{"id":"8-m-7","ch":8,"chName":"第八章 金融市场","type":"m","stem":"属于资本市场子市场的是","answer":"ABC","options":[{"k":"A","t":"银行中长期信贷市场"},{"k":"B","t":"债券市场"},{"k":"C","t":"股票市场"},{"k":"D","t":"回购协议市场"}],"expl":"中长期信贷、中长期债券和股票服务于长期融资；回购主要服务短期周转。"},{"id":"8-m-8","ch":8,"chName":"第八章 金融市场","type":"m","stem":"金融市场的参与者有","answer":"ABCDE","options":[{"k":"A","t":"居民个人"},{"k":"B","t":"商业性金融机构"},{"k":"C","t":"政府"},{"k":"D","t":"企业"},{"k":"E","t":"中央银行"}],"expl":"家庭、企业、政府、金融机构可投资或筹资，央行也可通过公开市场操作参与交易。"},{"id":"8-m-9","ch":8,"chName":"第八章 金融市场","type":"m","stem":"下列描述属于资本市场特点的是","answer":"ABCE","options":[{"k":"A","t":"金融工具期限长"},{"k":"B","t":"为解决长期投资性资金的供求需要"},{"k":"C","t":"资金借贷量大"},{"k":"D","t":"流动性强"},{"k":"E","t":"交易工具有一定的风险性和投机性"}],"expl":"融资期限长、规模可大且承担价格波动，服务长期投资。个别股票交易活跃，不能据此把强流动性当作全部资本市场工具的共同特征。"},{"id":"8-m-10","ch":8,"chName":"第八章 金融市场","type":"m","stem":"下列描述属于货币市场特点的有","answer":"ABDE","options":[{"k":"A","t":"交易期限短"},{"k":"B","t":"资金借贷量大"},{"k":"C","t":"交易工具收益较高而流动性差"},{"k":"D","t":"风险相对较低"},{"k":"E","t":"流动性强"}],"expl":"批发市场单笔金额可较大，期限短、风险相对低，通常易变现。低收益、高流动性比 C 更符合典型工具。"},{"id":"8-m-11","ch":8,"chName":"第八章 金融市场","type":"m","stem":"金融市场的作用包括","answer":"ABCD","options":[{"k":"A","t":"宏观经济调节"},{"k":"B","t":"信息生产传递"},{"k":"C","t":"金融风险分担"},{"k":"D","t":"资源优化配置"}],"expl":"交易可产生价格信息、帮助投资者分散或转移风险、将资金配置到项目，并为宏观调控提供传导渠道。"},{"id":"8-m-12","ch":8,"chName":"第八章 金融市场","type":"m","stem":"下面关于我国回购协议(市场)的说法正确的是","answer":"ACD","options":[{"k":"A","t":"正回购是拆入资金的行为"},{"k":"B","t":"逆回购是拆入资金的行为"},{"k":"C","t":"央行在公开市场加大逆回购力度，这是央行在投放流动性"},{"k":"D","t":"回购协议市场交易的金融资产一般是有价证券"},{"k":"E","t":"回购协议市场属于资本市场"}],"expl":"正回购方融入资金，逆回购方融出资金。央行加大逆回购即向市场投放流动性；回购常以债券等有价证券为标的。"},{"id":"8-m-13","ch":8,"chName":"第八章 金融市场","type":"m","stem":"我国债券市场的组成部分包括","answer":"CDE","options":[{"k":"A","t":"新三板市场"},{"k":"B","t":"同业拆借市场"},{"k":"C","t":"银行间债券市场"},{"k":"D","t":"交易所债券市场"},{"k":"E","t":"银行柜台债券市场"}],"expl":"按题目对交易渠道的划分，包括银行间、交易所和银行柜台债券市场；银行柜台也可理解为银行间市场向投资者的延伸。"},{"id":"8-m-14","ch":8,"chName":"第八章 金融市场","type":"m","stem":"经过30多年的发展，我国多层次资本市场逐渐形成了由（ ）组成的金字塔型市场格局。","answer":"ABDE","options":[{"k":"A","t":"主板市场"},{"k":"B","t":"创业板市场"},{"k":"C","t":"银行间交易市场"},{"k":"D","t":"新三板市场"},{"k":"E","t":"四板市场"}],"expl":"主板、创业板、新三板和区域性股权市场属于多层次股权市场。选项未列科创板、北交所；银行间市场不是该股权市场层次。"},{"id":"8-m-15","ch":8,"chName":"第八章 金融市场","type":"m","stem":"股指期货的主要功能包括","answer":"ABE","options":[{"k":"A","t":"风险规避功能"},{"k":"B","t":"价格发现功能"},{"k":"C","t":"转移支付功能"},{"k":"D","t":"宏观经济调节功能"},{"k":"E","t":"资产配置功能"}],"expl":"套期保值用来规避风险，连续交易发现价格，调整期货头寸可改变投资组合的股票敞口。"},{"id":"9-j-1","ch":9,"chName":"第九章 现代货币的创造机制","type":"j","stem":"在现代经济生活中，作为辅币的金属货币也属于信用货币的范围。","answer":"T","expl":"现代辅币按法定面值流通，购买力不取决于铸造金属的熔化价值，仍属于信用货币体系。"},{"id":"9-j-2","ch":9,"chName":"第九章 现代货币的创造机制","type":"j","stem":"国际货币基金组织所界定的存款货币仅包括活期存款，而不包括定期存款与储蓄存款。","answer":"T","note":"教材中的狭义存款货币","expl":"这里指可直接转账支付的活期或其他可转让存款。普通定期储蓄虽通常归入准货币，仍属广义货币；能否直接支付比账户名称更重要。"},{"id":"9-j-3","ch":9,"chName":"第九章 现代货币的创造机制","type":"j","stem":"在其他条件不变的情况下，定期存款的利率下调将使货币乘数减小。","answer":"F","note":"狭义乘数","expl":"定期利率下调通常使定期相对活期的比率下降。按本章狭义乘数公式，定期准备占用减少，狭义乘数反而增大；若改用广义口径需另算。"},{"id":"9-j-4","ch":9,"chName":"第九章 现代货币的创造机制","type":"j","stem":"现金的增发是以存款准备不断得到补充得以实现的。","answer":"T","note":"银行提现渠道","expl":"商业银行从央行领取钞票时，央行借记其准备金存款。银行若要持续增加现金供给，就需持续取得可用准备。"},{"id":"9-j-5","ch":9,"chName":"第九章 现代货币的创造机制","type":"j","stem":"向中央银行出售自己持有的外汇，可以增加商业银行的存款准备。","answer":"T","expl":"央行买入外汇，并将人民币记入商业银行在央行的账户，银行准备金增加。"},{"id":"9-j-6","ch":9,"chName":"第九章 现代货币的创造机制","type":"j","stem":"中央银行扩大了资产业务，也就相应形成了存款货币银行的准备存款。","answer":"T","note":"典型未对冲操作","expl":"央行向银行放款或向其购买证券，资产增加，负债端通常同步贷记银行准备金。若对手方、结算账户不同或另有对冲，就不能一概而论。"},{"id":"9-j-7","ch":9,"chName":"第九章 现代货币的创造机制","type":"j","stem":"基础货币直接表现为中央银行的资产。","answer":"F","expl":"流通中现金和银行持有的准备金是央行的负债，构成基础货币。"},{"id":"9-j-8","ch":9,"chName":"第九章 现代货币的创造机制","type":"j","stem":"通货作为基础货币的一部分，其自身也会随着存款货币的派生过程多倍增加。","answer":"F","expl":"公众现金由央行发行，不因商业银行贷款自动倍增；在简单模型中，能多轮派生的是存款。"},{"id":"9-j-9","ch":9,"chName":"第九章 现代货币的创造机制","type":"j","stem":"货币供应量是完全由中央银行决定的。","answer":"F","expl":"央行影响基础货币和资金价格，商业银行决定放贷和超额准备，公众决定借款、持现与存款结构。"},{"id":"9-j-10","ch":9,"chName":"第九章 现代货币的创造机制","type":"j","stem":"根据货币乘数公式可知，法定存款准备金率的降低，将导致货币乘数的减少。","answer":"F","expl":"法定准备率下降使每单位存款所需准备减少，在其他比率不变时乘数增大。"},{"id":"9-j-11","ch":9,"chName":"第九章 现代货币的创造机制","type":"j","stem":"现金比率的变动主要取决于中央银行的行为。","answer":"F","expl":"现金比率衡量公众持有现金相对于存款的偏好，受支付习惯、收入和信心等影响。"},{"id":"9-j-12","ch":9,"chName":"第九章 现代货币的创造机制","type":"j","stem":"基础货币具有一定的稳定性，不论存款转化为现金，还是现金转化为存款，基础货币都保持不变。","answer":"T","note":"单纯现金存取","expl":"基础货币 B＝公众现金 C＋银行准备金 R。公众提取 100 元，C 增 100、R 减 100，二者之和不变。"},{"id":"9-s-1","ch":9,"chName":"第九章 现代货币的创造机制","type":"s","stem":"整个商业银行体系存款准备总额增加是来自于","answer":"A","options":[{"k":"A","t":"中央银行"},{"k":"B","t":"商业银行自身"},{"k":"C","t":"存款人"},{"k":"D","t":"其他金融机构"}],"note":"净投放来源","expl":"央行放贷、购债等能向银行体系净投放准备金。同业调拨只改变银行间分布；公众把既有现金存进银行也能使准备增加，但只是基础货币形式转换。"},{"id":"9-s-2","ch":9,"chName":"第九章 现代货币的创造机制","type":"s","stem":"现金漏损率越高，则存款货币创造乘数","answer":"B","options":[{"k":"A","t":"越大"},{"k":"B","t":"越小"},{"k":"C","t":"不变"},{"k":"D","t":"不一定"}],"expl":"提现使资金退出银行间的存款派生循环，剩余可支持存款扩张的准备较少。"},{"id":"9-s-3","ch":9,"chName":"第九章 现代货币的创造机制","type":"s","stem":"存款货币银行派生存款的能力","answer":"B","options":[{"k":"A","t":"与原始存款成正比，与法定存款准备金率成正比"},{"k":"B","t":"与原始存款成正比，与法定存款准备金率成反比"},{"k":"C","t":"与原始存款成反比，与法定存款准备金率成正比"},{"k":"D","t":"与原始存款成反比，与法定存款准备金率成反比"}],"expl":"简化模型中存款总增量＝新增原始存款÷准备率。其他条件相同，原始存款越大、准备率越低，可扩张的存款越多。"},{"id":"9-s-4","ch":9,"chName":"第九章 现代货币的创造机制","type":"s","stem":"在基础货币一定的条件下，货币乘数越大，则货币供应量","answer":"A","options":[{"k":"A","t":"越多"},{"k":"B","t":"越少"},{"k":"C","t":"不变"},{"k":"D","t":"不确定"}],"expl":"货币供给量 M＝基础货币 B×货币乘数 m。给定 B，m 越大，M 越多。"},{"id":"9-s-5","ch":9,"chName":"第九章 现代货币的创造机制","type":"s","stem":"在其他条件不变的情况下，如果提高了定期存款利率，则货币创造乘数","answer":"C","options":[{"k":"A","t":"不变"},{"k":"B","t":"增大"},{"k":"C","t":"减小"},{"k":"D","t":"不确定"}],"note":"狭义口径","expl":"定期利率提高使定期与活期比率 t 上升，狭义乘数 m₁＝(1＋c)/(r_d＋e＋c＋r_t×t) 下降。广义乘数的分子还包含 t，不能直接照搬结论。"},{"id":"9-s-6","ch":9,"chName":"第九章 现代货币的创造机制","type":"s","stem":"存款货币银行影响派生存款能力的因素有","answer":"D","options":[{"k":"A","t":"财政性存款"},{"k":"B","t":"原始存款"},{"k":"C","t":"法定存款准备金率"},{"k":"D","t":"超额准备金率"}],"note":"若问银行自主行为","expl":"商业银行能自主改变超额准备率。若泛问“哪些因素影响派生存款”，B 决定扩张基数、C 决定法定约束，B、C、D 都有影响，原题缺少“由银行自主决定”的限定。"},{"id":"9-s-7","ch":9,"chName":"第九章 现代货币的创造机制","type":"s","stem":"下列哪一个指标不属于存款派生的制约因素","answer":"B","options":[{"k":"A","t":"超额准备率"},{"k":"B","t":"贴现率"},{"k":"C","t":"提现率"},{"k":"D","t":"法定存款准备金率"}],"expl":"超额准备率、提现率、法定准备率直接进入简单派生公式。贴现率可间接影响融资和准备偏好。"},{"id":"9-s-8","ch":9,"chName":"第九章 现代货币的创造机制","type":"s","stem":"在整个货币供给过程中，（ ）居于核心地位。","answer":"B","options":[{"k":"A","t":"中央政府"},{"k":"B","t":"中央银行"},{"k":"C","t":"商业银行"},{"k":"D","t":"非银行金融机构"}],"expl":"央行发行基础货币、设定政策条件，是供给过程的核心。商业银行和公众共同决定最后形成的货币量。"},{"id":"9-s-9","ch":9,"chName":"第九章 现代货币的创造机制","type":"s","stem":"下列项目中不属于货币供给过程的参与者的是","answer":"D","options":[{"k":"A","t":"商业银行"},{"k":"B","t":"中央银行"},{"k":"C","t":"存款者"},{"k":"D","t":"财政部"}],"expl":"经典三方模型列央行、商业银行和非银行公众（含存款者、借款者）。财政活动会间接影响货币，但财政部不在这三方之列。"},{"id":"9-s-10","ch":9,"chName":"第九章 现代货币的创造机制","type":"s","stem":"如果中央银行向商业银行发放1亿元的贴现贷款，则","answer":"A","options":[{"k":"A","t":"基础货币增加1亿元"},{"k":"B","t":"基础货币减少1亿元"},{"k":"C","t":"流通中的现金增加1亿元"},{"k":"D","t":"流通中的现金减少1亿元"}],"expl":"央行资产端贴现贷款增加 1 亿元，同时给银行准备金账户增加 1 亿元。基础货币增加，公众现金无须立即变化。"},{"id":"9-s-11","ch":9,"chName":"第九章 现代货币的创造机制","type":"s","stem":"商业银行库存现金与其在中央银行的存款之和，减去超额存款准备金，等于","answer":"C","options":[{"k":"A","t":"基础货币"},{"k":"B","t":"存款准备金"},{"k":"C","t":"法定存款准备金"},{"k":"D","t":"流通中的现金"}],"expl":"库存现金＋央行存款＝银行全部准备金；全部准备金－超额准备金＝法定准备金。"},{"id":"9-s-12","ch":9,"chName":"第九章 现代货币的创造机制","type":"s","stem":"商业银行库存现金与其在中央银行的存款之和，加上流通中的现金，等于","answer":"A","options":[{"k":"A","t":"基础货币"},{"k":"B","t":"存款准备金"},{"k":"C","t":"法定存款准备金"},{"k":"D","t":"超额存款准备金"}],"expl":"银行全部准备金加银行体系以外的流通现金，正好等于基础货币。"},{"id":"9-s-13","ch":9,"chName":"第九章 现代货币的创造机制","type":"s","stem":"下列项目中，属于多倍存款创造前提条件的是","answer":"A","options":[{"k":"A","t":"部分准备金制度"},{"k":"B","t":"全额准备金制度"},{"k":"C","t":"存款保险制度"},{"k":"D","t":"现金结算"}],"expl":"部分准备金制度允许银行只保留一部分准备，其余可用于支持信贷与存款扩张。"},{"id":"9-s-14","ch":9,"chName":"第九章 现代货币的创造机制","type":"s","stem":"若社会公众将大量现金存入银行，则货币乘数会","answer":"A","options":[{"k":"A","t":"增大"},{"k":"B","t":"减小"},{"k":"C","t":"不变"},{"k":"D","t":"先增后减"}],"note":"完成后续扩张时","expl":"公众持现偏好下降，银行获得准备，简化模型中的均衡乘数上升。存入的瞬间，现金只转成活期存款，M 和 B 未立即改变。"},{"id":"9-m-1","ch":9,"chName":"第九章 现代货币的创造机制","type":"m","stem":"商业银行可以通过下列哪些途径增加自己的存款准备","answer":"ABCD","options":[{"k":"A","t":"向中央银行再贴现"},{"k":"B","t":"向中央银行再贷款"},{"k":"C","t":"向中央银行出售自己持有的外汇"},{"k":"D","t":"向中央银行出售自己持有的债券"}],"expl":"再贴现、再贷款使央行增加对银行债权；出售外汇、债券使央行取得相应资产。四种交易都可贷记银行准备金账户。"},{"id":"9-m-2","ch":9,"chName":"第九章 现代货币的创造机制","type":"m","stem":"存款货币银行的存款准备包括","answer":"AB","options":[{"k":"A","t":"准备存款"},{"k":"B","t":"库存现金"},{"k":"C","t":"流通于银行体系之外的现金"},{"k":"D","t":"贷款"}],"expl":"准备金＝商业银行在央行的准备金存款＋库存现金。银行体系外现金属于公众持有部分。"},{"id":"9-m-3","ch":9,"chName":"第九章 现代货币的创造机制","type":"m","stem":"决定货币乘数大小的因素有","answer":"ACDE","options":[{"k":"A","t":"提现率"},{"k":"B","t":"国外净资产"},{"k":"C","t":"超额准备金率"},{"k":"D","t":"法定存款准备金率"},{"k":"E","t":"定期与活期存款之间的比率"}],"expl":"公众提现偏好与定活比、央行规定的准备率、银行自留的超额准备率均会改变乘数。国外净资产更多关联基础货币的投放。"},{"id":"9-m-4","ch":9,"chName":"第九章 现代货币的创造机制","type":"m","stem":"商业银行创造存款货币的前提条件是","answer":"BC","options":[{"k":"A","t":"全额准备金制度"},{"k":"B","t":"部分准备金制度"},{"k":"C","t":"转账结算"},{"k":"D","t":"现金结算"},{"k":"E","t":"存款保险"}],"expl":"部分准备提供扩张空间，转账结算让贷款支出继续以银行存款形式留下。若所有款项立即取现，连续派生会受阻。"},{"id":"9-m-5","ch":9,"chName":"第九章 现代货币的创造机制","type":"m","stem":"商业银行创造存款货币要受哪些因素的限制？","answer":"ABD","options":[{"k":"A","t":"法定存款准备金率"},{"k":"B","t":"超额存款准备金率"},{"k":"C","t":"货币流通速度"},{"k":"D","t":"现金漏损率"}],"expl":"法定准备、主动超额准备、公众取现均使可继续支持存贷款扩张的资金减少。"},{"id":"9-m-6","ch":9,"chName":"第九章 现代货币的创造机制","type":"m","stem":"基础货币是下述哪几项之和？","answer":"DE","options":[{"k":"A","t":"原始存款"},{"k":"B","t":"派生存款"},{"k":"C","t":"银行库存现金"},{"k":"D","t":"存款准备金"},{"k":"E","t":"流通中的现金"}],"note":"D 为全部准备金","expl":"基础货币＝公众手中流通现金＋银行全部准备金，而全部准备金已含库存现金。若教材把 D 专指“在央行的准备金存款”，则须选 CDE。按本章第 11、12 道单选的定义，选 DE 可避免重复。"},{"id":"9-m-7","ch":9,"chName":"第九章 现代货币的创造机制","type":"m","stem":"货币供应量的大小由哪些部门共同决定","answer":"ABE","options":[{"k":"A","t":"中央银行"},{"k":"B","t":"商业银行"},{"k":"C","t":"税务部门"},{"k":"D","t":"司法部门"},{"k":"E","t":"社会公众"}],"expl":"三方分别决定基础货币、放贷与超额准备、持现及存款偏好。税务与司法部门不属于该模型的直接决定者。"},{"id":"10-j-1","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"j","stem":"费雪方程式强调了微观主体动机对货币需求的影响。","answer":"F","expl":"费雪从全社会交易总额与货币周转出发，强调宏观交易流量；剑桥学派才从个人愿持有的现金余额入手。"},{"id":"10-j-2","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"j","stem":"投机性货币需求同利率存在着正相关关系。","answer":"F","expl":"市场利率越高，持有无息货币的机会成本越高，投机性货币需求通常越低。"},{"id":"10-j-3","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"j","stem":"弗雪方程式与剑桥方程式都是从微观角度来说明货币需求的。","answer":"F","expl":"费雪强调宏观交易，剑桥强调微观持币选择。两者虽能写出相似公式，分析起点不同。"},{"id":"10-j-4","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"j","stem":"凯恩斯认为，预防性货币需求与利率水平正相关。","answer":"F","expl":"在凯恩斯基本模型中，预防动机主要受收入和意外支付需要影响，并没有与利率正相关的一般结论。"},{"id":"10-j-5","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"j","stem":"法定准备金政策主要是通过利率机制间接地起作用，作用温和。","answer":"F","expl":"法定准备率直接改变银行需持有的准备及存款扩张空间，传统教材把它视为作用较强、调节较粗的工具。"},{"id":"10-j-6","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"j","stem":"货币供给由中央银行和商业银行的行为所决定。","answer":"F","expl":"公众在现金、活期与定期存款间的选择以及贷款需求都会影响货币供给，不能漏掉公众。"},{"id":"10-j-7","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"j","stem":"中央银行可以通过公开市场业务增加或减少基础货币。","answer":"T","expl":"央行在市场买入债券通常贷记准备金，卖出债券通常扣减准备金，从而改变基础货币。"},{"id":"10-j-8","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"j","stem":"贴现政策是通过增减商业银行资本金来调控货币供应量的。","answer":"F","expl":"贴现政策影响向央行借款的成本和银行准备金，并不直接增减商业银行股东的资本金。"},{"id":"10-j-9","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"j","stem":"货币均衡并不必然意味着市场均衡。","answer":"T","expl":"货币供给等于愿持有余额，只说明货币市场达成均衡。商品可能仍滞销，劳动力市场也可能存在失业。"},{"id":"10-j-10","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"j","stem":"现实流通的货币与现实不流通的货币之间是难以转化的。","answer":"F","expl":"储蓄可提取并用于消费，流通中的收入也可被留存。利率、收入预期和支付需求都会改变二者分配。"},{"id":"10-j-11","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"j","stem":"现金比率的变动主要取决于中央银行的行为。","answer":"F","expl":"是否保留现金主要是公众的资产选择。央行政策可以间接影响这一选择。"},{"id":"10-j-12","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"j","stem":"在其他条件不变时，中央银行在公开市场买入国债，会导致借入准备金的增加。","answer":"F","expl":"央行买国债增加非借入准备金。借入准备金来自银行对央行的借款或贴现贷款。"},{"id":"10-j-13","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"j","stem":"凯恩斯的流动性偏好理论将货币需求分为三种动机，其中投机动机最受利率影响。","answer":"T","expl":"交易和预防需求主要随收入变动。投机需求涉及货币与债券的选择，对利率和未来债券价格预期更敏感。"},{"id":"10-j-14","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"j","stem":"弗里德曼的货币需求函数与凯恩斯理论的主要区别在于，弗里德曼引入了恒久性收入的概念。","answer":"T","note":"重要区别之一","expl":"弗里德曼以相对平稳的恒久性收入代表财富水平；此外，他还把多种资产的相对收益纳入选择，并强调货币需求函数相对稳定。"},{"id":"10-s-1","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"s","stem":"费雪认为商品价格水平P取决于","answer":"C","options":[{"k":"A","t":"金融资产价格q的变化"},{"k":"B","t":"货币流通速度V的变化"},{"k":"C","t":"货币数量M的变化"},{"k":"D","t":"商品交易数量T的变化"}],"expl":"交换方程 MV＝PT。在 V、T 短期给定时，P＝MV/T，数量论强调 M 变化对 P 的影响。"},{"id":"10-s-2","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"s","stem":"剑桥方程式重视的是货币的","answer":"B","options":[{"k":"A","t":"交易功能"},{"k":"B","t":"资产功能"},{"k":"C","t":"避险功能"},{"k":"D","t":"价格发现功能"}],"expl":"剑桥方程强调财富或收入中愿以货币持有的份额，体现货币作为资产、购买力暂存手段的功能。"},{"id":"10-s-3","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"s","stem":"凯恩斯的货币需求函数非常重视","answer":"C","options":[{"k":"A","t":"恒久收入的作用"},{"k":"B","t":"货币供应量的作用"},{"k":"C","t":"利率的作用"},{"k":"D","t":"汇率的作用"}],"expl":"凯恩斯以利率解释投机性货币需求；利率改变了持币与持债的相对吸引力。"},{"id":"10-s-4","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"s","stem":"弗里德曼的货币需求函数强调的是。","answer":"A","options":[{"k":"A","t":"恒久收入的影响"},{"k":"B","t":"人力资本的影响"},{"k":"C","t":"利率的主导作用"},{"k":"D","t":"汇率的主导作用"}],"expl":"弗里德曼用恒久性收入近似衡量长期财富，临时收入变化对持币的影响相对较小。"},{"id":"10-s-5","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"s","stem":"在我国，狭义货币是指","answer":"B","options":[{"k":"A","t":"M0"},{"k":"B","t":"M1"},{"k":"C","t":"M2"},{"k":"D","t":"储蓄存款"}],"expl":"狭义货币用 M1 表示，M0 是流通中货币，M2 是广义货币。2025 年我国修订 M1 组成，但符号未变。"},{"id":"10-s-6","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"s","stem":"流动性最强的金融资产是","answer":"D","options":[{"k":"A","t":"银行活期存款"},{"k":"B","t":"居民储蓄存款"},{"k":"C","t":"银行定期存款"},{"k":"D","t":"现金"}],"expl":"现金可以直接交付，无须先出售资产或办理提款，名义金额也不因即时变现而打折。"},{"id":"10-s-7","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"s","stem":"下列货币政策操作中，引起货币供应量增加的是","answer":"C","options":[{"k":"A","t":"提高法定存款准备金率"},{"k":"B","t":"提高再贴现率"},{"k":"C","t":"降低再贴现率"},{"k":"D","t":"中央银行卖出债券"}],"expl":"降低再贴现率使银行从央行获得资金的成本降低，有利于增加准备、扩大信用。其余选项通常趋向紧缩。"},{"id":"10-s-8","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"s","stem":"中央银行降低法定存款准备金率时，则商业银行","answer":"B","options":[{"k":"A","t":"可贷资金量减少"},{"k":"B","t":"可贷资金量增加"},{"k":"C","t":"可贷资金量不受影响"},{"k":"D","t":"可贷资金量不确定"}],"expl":"给定存款和实际准备，法定准备率下降会释放原先按规定留存的准备，增加潜在放贷空间。"},{"id":"10-s-9","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"s","stem":"一般来说，中央银行提高再贴现率时，会使商业银行","answer":"A","options":[{"k":"A","t":"提高贷款利率"},{"k":"B","t":"降低贷款利率"},{"k":"C","t":"贷款利率升降不确定"},{"k":"D","t":"贷款利率不受影响"}],"expl":"央行再贴现变贵，银行的边际融资成本可能上升，一般倾向提高贷款利率。"},{"id":"10-s-10","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"s","stem":"能够形成市场需求的是","answer":"C","options":[{"k":"A","t":"企业定期存款"},{"k":"B","t":"居民定期存款"},{"k":"C","t":"现实流通的货币"},{"k":"D","t":"现实不流通的货币"}],"expl":"能立刻转化成当期购买支出的是现实流通的货币。定期存款即使构成财富，也须先转换或动用。"},{"id":"10-s-11","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"s","stem":"下列项目中不属于货币供给过程的参与者的是","answer":"D","options":[{"k":"A","t":"商业银行"},{"k":"B","t":"中央银行"},{"k":"C","t":"存款者"},{"k":"D","t":"财政部"}],"expl":"央行、商业银行与存款者等公众是经典供给模型的参与者。财政部是财政政策主体。"},{"id":"10-s-12","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"s","stem":"基础货币直接表现为中央银行的。","answer":"B","options":[{"k":"A","t":"资产"},{"k":"B","t":"负债"},{"k":"C","t":"流动性"},{"k":"D","t":"自有资金"}],"expl":"基础货币由央行货币发行及银行准备金构成，直接体现在央行资产负债表的负债端。"},{"id":"10-s-13","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"s","stem":"剑桥学派的货币需求方程式Md=kPY中，k代表什么?","answer":"C","options":[{"k":"A","t":"货币流通速度"},{"k":"B","t":"货币需求对收入的弹性"},{"k":"C","t":"居民和企业愿意持有货币的比例"},{"k":"D","t":"存款准备金率"}],"expl":"k＝货币需求÷名义收入，表示居民和企业愿将相当于多少比例的名义收入保留为货币余额。"},{"id":"10-s-14","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"s","stem":"下列哪项不是影响货币需求的主要因素?","answer":"D","options":[{"k":"A","t":"收入水平"},{"k":"B","t":"利率水平"},{"k":"C","t":"资产的预期收益率"},{"k":"D","t":"政府预算赤字"}],"expl":"收入决定交易规模，利率和其他资产收益率决定持币成本。预算赤字可通过这些变量间接影响货币需求。"},{"id":"10-m-1","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"m","stem":"马克思认为，决定流通中货币量的因素是","answer":"ABD","options":[{"k":"A","t":"商品价格的水平"},{"k":"B","t":"进入流通的商品数量"},{"k":"C","t":"金融资产的价格"},{"k":"D","t":"货币的流通速度"}],"expl":"流通所需货币量≈待售商品价格总额÷流通速度。价格、商品数量提高会增加所需货币，同一货币周转加快则会减少所需货币。"},{"id":"10-m-2","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"m","stem":"剑桥学派认为，决定人们持有货币多少的因素有","answer":"BCD","options":[{"k":"A","t":"恒久性收入"},{"k":"B","t":"持有货币可能拥有的便利"},{"k":"C","t":"个人的财富水平"},{"k":"D","t":"利率变动"}],"expl":"剑桥学派从持币便利、个人财富和放弃利息的成本解释现金余额。恒久性收入是弗里德曼理论的标志。"},{"id":"10-m-3","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"m","stem":"对于货币需求的决定因素，目前一般认为有","answer":"ABCD","options":[{"k":"A","t":"收入和财富"},{"k":"B","t":"利率变动"},{"k":"C","t":"物价变动率"},{"k":"D","t":"制度因素"}],"expl":"收入财富影响交易与资产规模，利率和通胀影响持币成本，支付制度和技术决定持币便利性。"},{"id":"10-m-4","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"m","stem":"凯恩斯认为，人们持有货币的动机有","answer":"CDE","options":[{"k":"A","t":"投资动机"},{"k":"B","t":"消费动机"},{"k":"C","t":"交易动机"},{"k":"D","t":"预防动机"},{"k":"E","t":"投机动机"}],"expl":"交易动机用于日常开支，预防动机应付意外，投机动机用于在现金与债券间调整头寸。"},{"id":"10-m-5","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"m","stem":"弗里德曼货币需求函数中的机会成本变量有","answer":"BCD","options":[{"k":"A","t":"恒久收入"},{"k":"B","t":"预期物价变动率"},{"k":"C","t":"固定收益的债券利率"},{"k":"D","t":"非固定收益的债券利率"},{"k":"E","t":"非人力财富占总财富的比重"}],"expl":"预期物价变动反映持有实物相对货币的回报，债券和权益等替代资产的收益也是持币成本。D 的教材原意通常是“非固定收益证券”的预期收益。"},{"id":"10-m-6","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"m","stem":"国际货币基金组织采用的货币统计口径为","answer":"ABD","options":[{"k":"A","t":"通货"},{"k":"B","t":"货币"},{"k":"C","t":"活期存款"},{"k":"D","t":"准货币"}],"note":"传统分层","expl":"传统教学按通货、货币、准货币区分；活期存款是狭义货币的组成项。现代 IMF 统计还要结合各国工具的流动性与可转让性。"},{"id":"10-m-7","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"m","stem":"目前我国的广义货币量包括","answer":"ABCD","options":[{"k":"A","t":"M1"},{"k":"B","t":"证券公司客户保证金"},{"k":"C","t":"定期存款"},{"k":"D","t":"储蓄存款"}],"expl":"M2 含 M1，也覆盖符合口径的定期、储蓄存款及证券公司客户保证金等。各选项存在包含关系，不能把四项机械相加。"},{"id":"10-m-8","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"m","stem":"广义货币供给量一定，当M1/M2的值趋于减小，则表明","answer":"ABC","options":[{"k":"A","t":"广义货币供给量中的准货币比重上升"},{"k":"B","t":"货币供给的流动性减弱"},{"k":"C","t":"狭义货币供给量的比重下降"},{"k":"D","t":"货币流通速度下降"}],"expl":"M2 给定而 M1/M2 下降，说明准货币比重提高、整体流动性下降。流通速度还取决于名义交易或收入，不能单由构成推出。"},{"id":"10-m-9","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"m","stem":"货币当局可以调控基础货币的工具是","answer":"BD","options":[{"k":"A","t":"法定准备率"},{"k":"B","t":"贴现政策"},{"k":"C","t":"通货比率"},{"k":"D","t":"公开市场业务"}],"expl":"再贴现可改变向银行投放的基础货币，公开市场买卖可直接改变准备金。法定准备率主要改变准备需求和乘数。"},{"id":"10-m-10","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"m","stem":"通过公开市场业务可以增加或减少","answer":"CD","options":[{"k":"A","t":"商业银行资本金"},{"k":"B","t":"商业银行借款成本"},{"k":"C","t":"商业银行准备金"},{"k":"D","t":"流通中现金"},{"k":"E","t":"流通中商业票据"}],"note":"视交易对手与结算方式","expl":"与银行交易通常直接改变 C；若向公众买卖并以现金收付，或公众随后提款，D 也会改变。银行资本金不是操作对象。"},{"id":"10-m-11","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"m","stem":"如果企业与个人有过多的货币积累，不形成当期的需求，而又没有提供相应的补充货币供给，相对则会形成","answer":"BC","options":[{"k":"A","t":"总供给不足"},{"k":"B","t":"总供给过多"},{"k":"C","t":"总需求不足"},{"k":"D","t":"总需求过多"}],"expl":"货币被持有而未形成支出，有效总需求相对不足，已可供销售的产出相对过多。两项描述的是同一个缺口。"},{"id":"10-m-12","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"m","stem":"我国20世纪50年代中期提出的“三平”理论是指在安排经济发展计划时，必须保证","answer":"ABD","options":[{"k":"A","t":"财政收支平衡"},{"k":"B","t":"信贷收支平衡"},{"k":"C","t":"外汇收支平衡"},{"k":"D","t":"物资供求平衡"}],"expl":"“三平”指财政收支、信贷收支、物资供求三方面的平衡。加入外汇收支是更宽的综合平衡表述。"},{"id":"10-m-13","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"m","stem":"商业银行创造存款货币的前提条件是","answer":"BC","options":[{"k":"A","t":"全额准备金制度"},{"k":"B","t":"部分准备金制度"},{"k":"C","t":"转账结算"},{"k":"D","t":"现金结算"},{"k":"E","t":"存款保险"}],"expl":"部分准备金制度提供扩张空间，转账结算让资金留在银行体系。全额准备会阻断传统多倍存款派生。"},{"id":"10-m-14","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"m","stem":"根据货币供给理论，下列哪些因素是货币乘数的直接决定因素？","answer":"BCE","options":[{"k":"A","t":"中央银行设定的官方利率"},{"k":"B","t":"商业银行持有的超额准备金率"},{"k":"C","t":"非银行公众持有的现金与存款的比率，即现金漏损率"},{"k":"D","t":"中央银行的公开市场操作规模"},{"k":"E","t":"法定存款准备金率"}],"expl":"超额准备率、公众现金与存款之比、法定准备率直接进入简单乘数公式。公开市场操作主要改变基础货币。"},{"id":"10-m-15","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"m","stem":"凯恩斯提出的三种货币需求动机，可以看作是货币的哪些职能的体现?","answer":"BCD","options":[{"k":"A","t":"价值尺度"},{"k":"B","t":"交易媒介"},{"k":"C","t":"贮藏手段"},{"k":"D","t":"支付手段"},{"k":"E","t":"世界货币"}],"expl":"应付当期或意外支出体现交易媒介和支付职能，留存购买力、等待更好投资时机体现贮藏职能。"},{"id":"10-m-16","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"m","stem":"弗里德曼认为，货币需求函数是稳定的，其主要依据包括?","answer":"BC","options":[{"k":"A","t":"货币是效用稳定的资产"},{"k":"B","t":"影响货币需求的变量是有限且稳定的"},{"k":"C","t":"恒久性收入代替了现期收入"},{"k":"D","t":"货币流通速度是恒定的"},{"k":"E","t":"利率对货币需求的影响很小"}],"note":"重点","expl":"E 为常见补充 核心是实际货币需求与少数变量之间有相对稳定的关系，且恒久性收入比现期收入平稳。若按与凯恩斯的传统对比，可加 E，指对利率的敏感度相对小。稳定不等于流通速度恒定，A 的“效用稳定”也不是单独的充分依据。"},{"id":"10-m-17","ch":10,"chName":"第十章 货币需求、货币供给与货币均衡","type":"m","stem":"以下关于货币供给量层次的表述中，正确的是？","answer":"ACE","options":[{"k":"A","t":"M0通常指的是流通中现金"},{"k":"B","t":"M1的流动性小于M2"},{"k":"C","t":"支票存款通常被纳入M1的统计范围"},{"k":"D","t":"储蓄存款通常被纳入M1的统计范围"},{"k":"E","t":"M2包含了M1以及一些流动性较强的准货币"}],"expl":"M0 是流通中现金，可直接开支票的存款通常属 M1，M2 包含 M1 及准货币。M1 流动性更强。我国个人活期存款已纳入 M1，但不能把包括定期在内的储蓄存款一概计入。 查阅依据 中国人民银行公告〔2024〕第17号"},{"id":"11-j-1","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"j","stem":"当出现价格水平上涨现象时，就意味着出现了通货膨胀。","answer":"F","expl":"通胀要求总体价格水平持续上涨。某种商品因季节因素涨价，或一次性调价，都不足以判断通胀。"},{"id":"11-j-2","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"j","stem":"在高通货膨胀的情况下，人们持有货币的机会成本很低。","answer":"F","expl":"通胀越高，未计息或收益较低的货币购买力损失越快，持币的机会成本通常越高。"},{"id":"11-j-3","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"j","stem":"通货膨胀具有的资产结构调整效应使得债权人受损而使债务人受益。","answer":"T","note":"未预期通胀、固定名义债务","expl":"同样金额的还款能购买的商品减少，财富从债权人向债务人转移。若合同按物价指数调整，效应会减弱。"},{"id":"11-j-4","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"j","stem":"在现代经济生活中，采取赤字财政政策的政府在通货膨胀发生时会受到损失。","answer":"F","expl":"政府常是名义固定利率债务的净债务人，意外通胀可能减轻旧债实际负担。新债利率和财政支出也可能上升，不能断言一定受损。"},{"id":"11-j-5","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"j","stem":"需求拉上说认为当总需求与总供给的对比处于供不应求的状态时，过多的需求就会拉动价格水平上涨。","answer":"T","expl":"总需求相对现有产能扩张、供给来不及响应时，购买者竞争有限产出会推高物价。"},{"id":"11-j-6","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"j","stem":"成本推进说是一种侧重从供给或者成本方面分析通货膨胀形成机理的假说。","answer":"T","expl":"工资、原材料或单位产品加成上升，会使企业在原价格下减少供给，推动价格上涨。"},{"id":"11-j-7","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"j","stem":"通货紧缩使投资的预期收益下降，投资倾向降低，不利于经济增长。","answer":"T","note":"需求不足型通缩","expl":"产品预期售价和利润下降，实际债务负担加重，企业更可能推迟投资，拖累增长。"},{"id":"11-j-8","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"j","stem":"在通货紧缩的情况下，价格效应倾向于使消费者缩减消费，而收入效应则使它们缩减支出。","answer":"F","expl":"单看商品变便宜且名义收入不变，购买力提高，价格效应有利于消费。收入下降、预期继续降价则可能抑制支出。"},{"id":"11-j-9","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"j","stem":"通货紧缩使投资的预期收益下降、投资倾向降低，不利于经济增长。","answer":"T","expl":"与第 7 题同一机制：需求疲弱使预期销售额下降，企业减少新增设备和扩产支出。"},{"id":"11-j-10","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"j","stem":"在通货紧缩中，价格效应倾向于使消费者增加消费，而收入效应则使其缩减支出。","answer":"T","note":"题设分解","expl":"现有收入下，较低价格有利于增加购买量；若通缩伴随工资或就业下降，收入效应压低支出。总效果取决于二者及预期。"},{"id":"11-j-11","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"j","stem":"通货膨胀率越高，货币的购买力越低。","answer":"T","note":"同一起点、同一期间","expl":"期末单位货币购买力与价格水平成反比。通胀率更高，购买力下降得更快；若起始价格不同，不能仅凭通胀率比较购买力水平。"},{"id":"11-j-12","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"j","stem":"温和的（爬行式）通货膨胀不会对经济造成任何负面影响。","answer":"F","expl":"即使涨幅温和，也可能损害固定收入者或引起重新定价、现金管理等成本，“不会有任何”过于绝对。"},{"id":"11-j-13","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"j","stem":"在通货膨胀中，依靠固定货币收入生活者（如养老金领取者）的实际收入会下降。","answer":"T","expl":"名义收入不变，物价上涨，实际收入＝名义收入÷价格指数，因而下降。"},{"id":"11-j-14","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"j","stem":"菲利普斯曲线反映通货膨胀率与失业率之间呈反向变动关系。","answer":"T","note":"短期、预期等给定","expl":"短期总需求增强时，失业可能下降而通胀上升。长期或遭遇供给冲击时，这一负相关并不稳定。"},{"id":"11-j-15","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"j","stem":"在恶性通货膨胀下，货币会丧失价值贮藏职能。","answer":"T","note":"实际功能严重失效","expl":"货币购买力迅速缩水，人们倾向收到钱就换成商品或较稳定资产，难以用其保存价值。"},{"id":"11-s-1","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"s","stem":"工资的增长率超过劳动生产率所引起的物价水平上涨，属于","answer":"B","options":[{"k":"A","t":"需求拉上型通货膨胀"},{"k":"B","t":"成本推进型通货膨胀"},{"k":"C","t":"结构型通货膨胀"},{"k":"D","t":"混合型通货膨胀"}],"expl":"工资涨得比劳动生产率快，每单位产品的工资成本提高，企业可能提高售价。"},{"id":"11-s-2","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"s","stem":"下列说法正确的有","answer":"D","options":[{"k":"A","t":"只有恶性通货膨胀才会对经济造成伤害"},{"k":"B","t":"通货膨胀总是与经济增长并存"},{"k":"C","t":"通货膨胀总是与经济衰退并存"},{"k":"D","t":"通货膨胀成因不同治理措施也就不同"}],"expl":"需求过热、成本冲击与结构失衡的传导路径不同，应分别采用需求管理、供给改善或结构政策。"},{"id":"11-s-3","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"s","stem":"下列说法错误的有","answer":"D","options":[{"k":"A","t":"通货紧缩发生时，工资刚性会阻止价格进一步下降"},{"k":"B","t":"由于生产力提高和技术进步所产生的价格走低，并不会妨碍经济增长"},{"k":"C","t":"在通货紧缩时期，实际利率高于名义利率"},{"k":"D","t":"通货紧缩使得实际利率下降，从而降低社会投资的实际成本"}],"expl":"实际利率约等于名义利率减通胀率。若通胀率为负，在名义利率不变时实际利率会上升。"},{"id":"11-s-4","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"s","stem":"通货膨胀的根本原因是","answer":"C","options":[{"k":"A","t":"财政赤字"},{"k":"B","t":"物价上涨"},{"k":"C","t":"货币供应量超过货币需要量"},{"k":"D","t":"投资规模扩张"}],"expl":"按教材的货币解释，流通货币相对实际交易和持币需要持续过多，表现为货币贬值和物价上涨。"},{"id":"11-s-5","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"s","stem":"在总需求不变的情况下，由需求结构的变动导致的通货膨胀为","answer":"C","options":[{"k":"A","t":"需求拉上型"},{"k":"B","t":"成本推动型"},{"k":"C","t":"结构失调型"},{"k":"D","t":"投资扩张型"}],"expl":"总需求总量给定而部门间需求转移，若涨价部门涨得快、其他部门价格难降，就会带动总体价格上升。"},{"id":"11-s-6","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"s","stem":"下列关于通货膨胀的表述中，不正确的是","answer":"D","options":[{"k":"A","t":"通货膨胀是物价持续上涨"},{"k":"B","t":"通货膨胀是物价总水平的上涨"},{"k":"C","t":"通货膨胀是纸币流通所特有的经济现象"},{"k":"D","t":"通货膨胀是指物价的上涨"}],"note":"命题意图","expl":"C 亦不严谨 D 漏掉“总体”和“持续”。按现代定义，金属货币时期也可能出现一般价格持续上升，因此 C 的“纸币流通所特有”同样不能作为普遍命题。"},{"id":"11-s-7","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"s","stem":"成本推动说解释通货膨胀时的前提是。","answer":"A","options":[{"k":"A","t":"总需求给定"},{"k":"B","t":"总供给给定"},{"k":"C","t":"货币需求给定"},{"k":"D","t":"货币供给给定"}],"expl":"固定总需求，观察总供给因成本上升而向左移动，就能单独识别成本推动效应。"},{"id":"11-s-8","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"s","stem":"对于需求拉上型通货膨胀，调节和控制（ ）是个关键。","answer":"A","options":[{"k":"A","t":"社会总需求"},{"k":"B","t":"收入分配"},{"k":"C","t":"财政收支"},{"k":"D","t":"经济结构"}],"expl":"需求拉上以支出超过供给能力为起点，抑制过快增长的总需求是直接对策。"},{"id":"11-s-9","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"s","stem":"下列说法错误的是","answer":"D","options":[{"k":"A","t":"通货紧缩发生时，工资刚性会阻止价格进一步下降"},{"k":"B","t":"因技术进步产生的价格走低并不妨碍经济增长"},{"k":"C","t":"在通货紧缩时期，实际利率高于名义利率"},{"k":"D","t":"通货紧缩使实际利率下降，从而降低社会投资的实际成本"}],"expl":"例如名义利率 2%、通胀率 −1%，近似实际利率为 3%。通缩会提高实际借款成本，D 方向相反。"},{"id":"11-s-10","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"s","stem":"下列关于通货膨胀的表述，不正确的是","answer":"D","options":[{"k":"A","t":"通货膨胀是物价持续上涨"},{"k":"B","t":"通货膨胀是物价总水平的上涨"},{"k":"C","t":"通货膨胀是纸币流通所特有的经济现象"},{"k":"D","t":"通货膨胀是指物价的上涨"}],"note":"命题意图","expl":"C 亦有争议 物价上涨必须具有总体性和持续性才能称为通胀。把通胀限于纸币时代属于历史教材的狭义解释。"},{"id":"11-s-11","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"s","stem":"下列属于治理通货膨胀的紧缩性财政政策措施的是","answer":"B","options":[{"k":"A","t":"减少货币供应"},{"k":"B","t":"削减政府支出"},{"k":"C","t":"降低税率"},{"k":"D","t":"降低法定准备金率"}],"expl":"削减政府支出直接减少财政需求。削减货币供应属于货币政策，降低税率则通常刺激需求。"},{"id":"11-s-12","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"s","stem":"引起通货紧缩的重要原因之一是","answer":"A","options":[{"k":"A","t":"有效需求不足"},{"k":"B","t":"货币供应过度"},{"k":"C","t":"工资成本上升"},{"k":"D","t":"投资过热"}],"expl":"有效需求不足会使企业库存积压，为促销而持续降价，并压缩生产。"},{"id":"11-s-13","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"s","stem":"在通货膨胀的再分配效应中，受益人主要是","answer":"A","options":[{"k":"A","t":"债务人"},{"k":"B","t":"债权人"},{"k":"C","t":"固定货币收入者"},{"k":"D","t":"以储蓄形式持有货币者"}],"expl":"在未预期通胀、固定名义债务条件下，债务人可用购买力更低的货币偿债。"},{"id":"11-m-1","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"m","stem":"在治理通货膨胀过程中，属于紧缩性财政政策措施的有","answer":"ACD","options":[{"k":"A","t":"消减财政支出"},{"k":"B","t":"减少货币供给"},{"k":"C","t":"增发国债"},{"k":"D","t":"增加税收"}],"note":"C 有条件","expl":"削减支出、加税直接压低总需求。传统题库也选增发国债，前提是向公众吸收购买力且不以新增支出抵消。单纯改变融资方式不必然紧缩。"},{"id":"11-m-2","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"m","stem":"通货紧缩主要有以下表现形式","answer":"ABD","options":[{"k":"A","t":"有效需求不足"},{"k":"B","t":"货币购买力增加"},{"k":"C","t":"股票价格下降"},{"k":"D","t":"失业增加"}],"expl":"典型需求不足型通缩中，需求弱、单位货币购买力上升、就业可能恶化。股票价格并非判定通缩的必要指标。"},{"id":"11-m-3","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"m","stem":"治理通货紧缩的措施包括","answer":"AC","options":[{"k":"A","t":"减税"},{"k":"B","t":"中央银行在公开市场上卖出有价证券"},{"k":"C","t":"增加政府支出"},{"k":"D","t":"减少消费信贷"}],"expl":"减税提高可支配收入，增加政府支出直接支撑总需求；央行卖证券和收缩消费信贷则趋于紧缩。"},{"id":"11-m-4","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"m","stem":"通货膨胀是在纸币流通条件下，货币流通量过多超过货币必要量所引起的（ ）经济现象。","answer":"CD","options":[{"k":"A","t":"生产过剩"},{"k":"B","t":"需求不足"},{"k":"C","t":"货币贬值"},{"k":"D","t":"物价上涨"}],"expl":"供给货币持续超过需求时，单位货币购买力下降，表现为一般物价持续上涨。"},{"id":"11-m-5","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"m","stem":"由供给因素变动形成的通货膨胀可以归结为两个原因","answer":"AC","options":[{"k":"A","t":"工资推进"},{"k":"B","t":"价格推进"},{"k":"C","t":"利润推进"},{"k":"D","t":"结构调整"},{"k":"E","t":"生产效率"}],"expl":"传统成本推动说以工资推进和利润加成推进为典型。若进一步按投入来源划分，还可讨论进口成本冲击。"},{"id":"11-m-6","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"m","stem":"治理通货膨胀的可采取紧缩的货币政策，主要手段包括","answer":"BCD","options":[{"k":"A","t":"通过公开市场购买政府债券"},{"k":"B","t":"提高再贴现率"},{"k":"C","t":"通过公开市场出售政府债券"},{"k":"D","t":"提高法定准备金率"},{"k":"E","t":"降低再贴现率"}],"expl":"提高再贴现率抬高融资成本，央行卖债回笼资金，提高法定准备率收紧银行扩张空间。"},{"id":"11-m-7","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"m","stem":"成本推进型通货膨胀的主要成因包括","answer":"ABC","options":[{"k":"A","t":"工资推进"},{"k":"B","t":"利润推进"},{"k":"C","t":"进口原材料价格上涨推进"},{"k":"D","t":"技术进步使成本下降"}],"expl":"工资、利润加成和进口原材料价格上升均可推高售价；技术进步降低单位成本的方向相反。"},{"id":"11-m-8","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"m","stem":"收入政策（工资—价格管制）的主要手段包括","answer":"AB","options":[{"k":"A","t":"工资管制"},{"k":"B","t":"价格管制"},{"k":"C","t":"收入指数化"},{"k":"D","t":"提高利率"}],"note":"严格按管制","expl":"工资标准与价格上限直接限制工资—价格螺旋。若教材把“收入政策”扩展到收入指数化，可列 ABC；指数化主要补偿通胀损失，不等同于压制涨价。"},{"id":"11-m-9","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"m","stem":"通货紧缩的社会经济效应包括","answer":"ABCD","options":[{"k":"A","t":"投资预期收益下降、投资减少"},{"k":"B","t":"消费者推迟消费"},{"k":"C","t":"债务人实际负担加重"},{"k":"D","t":"经济增长减速"}],"expl":"售价与利润预期下滑会减少投资，预期降价可延迟购买，固定名义债务的实际负担上升，需求型通缩可能使产出放缓。"},{"id":"11-m-10","ch":11,"chName":"第十一章 通货膨胀与通货紧缩","type":"m","stem":"治理通货紧缩的扩张性货币政策手段包括","answer":"ABC","options":[{"k":"A","t":"降低法定存款准备金率"},{"k":"B","t":"降低再贴现率"},{"k":"C","t":"公开市场买进政府债券"},{"k":"D","t":"提高利率"}],"expl":"降准、降低再贴现率、公开市场购债都可放宽流动性或融资条件。加息方向相反。"},{"id":"12-j-1","ch":12,"chName":"第十二章 货币政策","type":"j","stem":"在经济疲软、萧条的形势下，要想通过扩张的宏观经济政策克服需求不足，以促使经济转热，财政政策不如货币政策。","answer":"F","expl":"经济萧条时即使降息，企业也可能不愿借款投资；政府支出可直接创造需求。哪种政策更强取决于具体约束。"},{"id":"12-j-2","ch":12,"chName":"第十二章 货币政策","type":"j","stem":"由于货币政策操作必然影响资本市场的价格，并通过资本市场影响到其他微观经济行为，所以多数货币当局对资本市场的运行负有干预责任。","answer":"F","expl":"资本市场价格是政策传导渠道，央行也关注系统性风险，但不能由此推出多数央行普遍负有直接干预资产价格的职责。"},{"id":"12-j-3","ch":12,"chName":"第十二章 货币政策","type":"j","stem":"货币政策决策维持必要的透明度，即可取得公众的信任，使得公众的推测常常符合货币当局决策的意向，从而成为贯彻货币政策的积极的助力。","answer":"F","note":"按“即可”的字面","expl":"透明沟通有助于公众形成预期，公信力还取决于政策一致性、执行能力和以往记录。若考的是“提高透明度有助稳定预期”，该方向正确。"},{"id":"12-j-4","ch":12,"chName":"第十二章 货币政策","type":"j","stem":"货币政策诸目标更多地表现为目标间的一致性。","answer":"F","expl":"增长与就业往往同向，但短期稳物价与稳就业等目标可能矛盾，现实政策需要权衡。"},{"id":"12-j-5","ch":12,"chName":"第十二章 货币政策","type":"j","stem":"提高再贴现率是一种扩张性的货币政策。","answer":"F","expl":"提高再贴现率使银行向央行融资更贵，属于紧缩方向。"},{"id":"12-j-6","ch":12,"chName":"第十二章 货币政策","type":"j","stem":"我国货币政策目标是“保持货币的币值稳定，并以此促进经济增长”，其中经济增长是主要的，放在首位。","answer":"F","expl":"法定表述首先是保持货币币值稳定，再以此促进经济增长。把增长放首位颠倒了表述顺序。"},{"id":"12-j-7","ch":12,"chName":"第十二章 货币政策","type":"j","stem":"内部时滞是指中央银行从认识到制订实施货币政策的必要性，到研究政策措施和采取行动经过的时间，中央银行对其很难控制。","answer":"F","expl":"内部时滞包括识别和决策、实施阶段，央行能通过数据和程序改善部分环节；政策实施后传导到经济的外部时滞通常更难控制。"},{"id":"12-j-8","ch":12,"chName":"第十二章 货币政策","type":"j","stem":"选择性的货币政策工具通常可在不影响货币供应总量的条件下，影响银行体系的资金投向和不同贷款的利率。","answer":"T","expl":"选择性工具针对特定部门或信用用途，可以调整信贷结构和相对融资成本而不必改变货币总量；实际仍可能有总量外溢。"},{"id":"12-j-9","ch":12,"chName":"第十二章 货币政策","type":"j","stem":"货币政策是一种宏观经济政策，主要调整社会总需求。","answer":"T","expl":"利率、信贷和资产价格变化主要通过消费、投资等影响总需求，并进一步影响产出、就业和价格。"},{"id":"12-j-10","ch":12,"chName":"第十二章 货币政策","type":"j","stem":"量化宽松政策是常规货币政策工具之一。","answer":"F","expl":"量化宽松指央行大规模购入资产等非常规操作，常在常规政策利率受限时使用。"},{"id":"12-j-11","ch":12,"chName":"第十二章 货币政策","type":"j","stem":"法定存款准备金率小幅变动可以引起社会货币供应总量的急剧变动。","answer":"T","note":"简单乘数模型","expl":"法定准备率改变银行整体所需准备，可能放大为存款规模较大变化。若银行超额准备充裕或缺乏贷款需求，实际反应会较弱。"},{"id":"12-s-1","ch":12,"chName":"第十二章 货币政策","type":"s","stem":"关于货币政策的传导机制，凯恩斯主义者和货币主义者分别重视哪些中介指标的作用","answer":"A","options":[{"k":"A","t":"利率和货币供应量"},{"k":"B","t":"货币供应量和利率"},{"k":"C","t":"价格水平和货币需求"},{"k":"D","t":"货币需求和价格水平"}],"expl":"凯恩斯主义强调利率对投资再到总需求的影响；货币主义着重货币供应对资产组合和名义支出的影响。"},{"id":"12-s-2","ch":12,"chName":"第十二章 货币政策","type":"s","stem":"无论各国货币当局对货币政策目标如何表述，其首要目标通常是","answer":"C","options":[{"k":"A","t":"充分就业"},{"k":"B","t":"经济增长"},{"k":"C","t":"稳定物价"},{"k":"D","t":"国际收支平衡"}],"expl":"物价或币值稳定通常是央行首要或核心目标。各国使命不同，也可能并列就业等目标。"},{"id":"12-s-3","ch":12,"chName":"第十二章 货币政策","type":"s","stem":"货币政策诸目标间呈一致性关系的是","answer":"A","options":[{"k":"A","t":"经济增长与充分就业"},{"k":"B","t":"充分就业与国际收支平衡"},{"k":"C","t":"物价稳定与经济增长"},{"k":"D","t":"物价稳定与充分就业"}],"expl":"需求和产出增长通常带来更多用工，因此经济增长与充分就业较易同向。"},{"id":"12-s-4","ch":12,"chName":"第十二章 货币政策","type":"s","stem":"下列属于货币政策的中间目标的是","answer":"A","options":[{"k":"A","t":"基础货币"},{"k":"B","t":"经济增长"},{"k":"C","t":"充分就业"},{"k":"D","t":"物价稳定"}],"note":"按广义中介层次","expl":"四项中只有基础货币位于工具与最终目标之间。若严格区分操作目标和中间目标，基础货币通常属操作目标，B、C、D 属最终目标，此题没有严格合适的选项。"},{"id":"12-m-1","ch":12,"chName":"第十二章 货币政策","type":"m","stem":"以下属于货币政策远期中介指标的有","answer":"AB","options":[{"k":"A","t":"货币供给量"},{"k":"B","t":"利率"},{"k":"C","t":"基础货币"},{"k":"D","t":"超额准备金"}],"expl":"货币总量和适当期限的市场利率可作为中期或远期中介指标。基础货币和超额准备更接近央行直接操作层。"},{"id":"12-m-2","ch":12,"chName":"第十二章 货币政策","type":"m","stem":"以下采用过通货膨胀目标制货币政策的国家有","answer":"CD","options":[{"k":"A","t":"中国"},{"k":"B","t":"美国"},{"k":"C","t":"新西兰"},{"k":"D","t":"英国"}],"note":"经典案例","expl":"新西兰、英国是典型的通胀目标制国家。美国明确公布长期通胀目标，同时承担就业和物价双重使命；若按广义“弹性通胀目标框架”分类，也可把 B 纳入。 查阅依据 美联储关于长期目标与货币政策策略的声明"},{"id":"12-m-3","ch":12,"chName":"第十二章 货币政策","type":"m","stem":"货币政策时滞以中央银行为界限可分为","answer":"AB","options":[{"k":"A","t":"内部时滞"},{"k":"B","t":"外部时滞"},{"k":"C","t":"认识时滞"},{"k":"D","t":"行动时滞"}],"expl":"以政策行动时点为界，行动前是内部时滞，行动后到效果显现是外部时滞。认识、行动是内部阶段的细分。"},{"id":"12-m-4","ch":12,"chName":"第十二章 货币政策","type":"m","stem":"货币政策终极目标一般指","answer":"BCDE","options":[{"k":"A","t":"稳定货币"},{"k":"B","t":"稳定物价"},{"k":"C","t":"充分就业"},{"k":"D","t":"经济稳长"},{"k":"E","t":"平衡国际收支"}],"expl":"传统四大目标是稳定物价、充分就业、经济增长、国际收支平衡。A 如指稳定币值，与 B 部分重合，本题按标准四项表述取 B。"},{"id":"12-m-5","ch":12,"chName":"第十二章 货币政策","type":"m","stem":"下列各项中，属于货币政策近期指标的是","answer":"BD","options":[{"k":"A","t":"货币供应量"},{"k":"B","t":"基础货币"},{"k":"C","t":"利率"},{"k":"D","t":"超额准备金"},{"k":"E","t":"税率"}],"expl":"基础货币和超额准备金靠近央行操作端。C“利率”未写期限，隔夜利率也可作操作目标；旧题一般把笼统利率列入远期指标。"},{"id":"12-m-6","ch":12,"chName":"第十二章 货币政策","type":"m","stem":"“紧”的货币政策是指","answer":"AD","options":[{"k":"A","t":"提高利率"},{"k":"B","t":"降低利率"},{"k":"C","t":"放松信贷"},{"k":"D","t":"收紧信贷"},{"k":"E","t":"增加货币供应量"}],"expl":"提高利率增加借款成本，收紧信贷直接降低融资可得性，两者都体现紧缩。"},{"id":"12-m-7","ch":12,"chName":"第十二章 货币政策","type":"m","stem":"在货币政策诸目标之间， 更多表现为矛盾与冲突的有","answer":"BCD","options":[{"k":"A","t":"充分就业与经济增长"},{"k":"B","t":"充分就业与物价稳定"},{"k":"C","t":"稳定物价与经济增长"},{"k":"D","t":"经济增长与国际收支平衡"},{"k":"E","t":"物价稳定与国际收支平衡"}],"expl":"短期稳就业或促增长可能与抑制通胀冲突；一国需求与投资扩张也可能拉大外部缺口。增长与就业通常较一致。"},{"id":"12-m-8","ch":12,"chName":"第十二章 货币政策","type":"m","stem":"下列属于选择性政策工具的有","answer":"ABE","options":[{"k":"A","t":"消费信用控制"},{"k":"B","t":"证券市场信用控制"},{"k":"C","t":"窗口指导"},{"k":"D","t":"道义劝告"},{"k":"E","t":"优惠利率"}],"expl":"消费信用控制、证券信用控制和优惠利率针对特定信用用途。窗口指导与道义劝告通常另归间接信用指导。"},{"id":"12-m-9","ch":12,"chName":"第十二章 货币政策","type":"m","stem":"以下哪些是公开市场操作的优点?","answer":"ABC","options":[{"k":"A","t":"中央银行能完全控制交易量"},{"k":"B","t":"可以进行灵活、精确的交易"},{"k":"C","t":"可以迅速执行"},{"k":"D","t":"主动权在商业银行"}],"expl":"央行主动决定操作方向和拟交易规模，可小步调节、逆向操作并迅速执行。A 是教材中对操作主动性的概括，实际成交仍受对手和市场约束。"},{"id":"12-m-10","ch":12,"chName":"第十二章 货币政策","type":"m","stem":"贴现政策的缺点有哪些?","answer":"ABC","options":[{"k":"A","t":"中央银行不能完全控制贴现贷款的数量变动"},{"k":"B","t":"市场利率的变动可能导致货币供给量波动"},{"k":"C","t":"中央银行的政策意图可能被市场误解"},{"k":"D","t":"缺乏\"宣示效应\""}],"expl":"银行是否申请贴现由其决定，市场与贴现利率的利差也会改变借款量；调整贴现率发出的信号可能被误读。它本身具有宣示效应。"},{"id":"12-m-11","ch":12,"chName":"第十二章 货币政策","type":"m","stem":"法定存款准备金政策的缺点有哪些?","answer":"AB","options":[{"k":"A","t":"对货币供给量的作用过于猛烈且缺乏弹性"},{"k":"B","t":"政策预期效果在很大程度上受制于银行体系的超额存款准备金数额"},{"k":"C","t":"主动权在商业银行"},{"k":"D","t":"不会给社会经济带来冲击"}],"expl":"调整准备率往往波及所有受约束银行，难以精细调节。若银行原有超额准备很多，加准可被缓冲，预期效果会打折。"}]}</script>
+<script>
+(function () {
+  'use strict';
+
+  /* ---------------- data ---------------- */
+  var DATA = JSON.parse(document.getElementById('qb').textContent);
+  var Q = DATA.questions.map(function (q) {
+    return {
+      id: q.id, ch: q.ch, cn: q.chName, t: q.type, q: q.stem,
+      o: (q.options || []).map(function (x) { return [x.k, x.t]; }),
+      a: q.answer, note: q.note || '', e: q.expl
+    };
+  });
+  var byId = {};
+  Q.forEach(function (q) { byId[q.id] = q; });
+
+  var CH = [];
+  DATA.chapters.forEach(function (full, idx) {
+    var m = full.match(/^第(.+?)章\s*(.*)$/);
+    CH.push({ no: idx + 1, full: full, num: m ? '第' + m[1] + '章' : full, name: m ? m[2] : '' });
+  });
+
+  var TNAME = { j: '判断题', s: '单选题', m: '多选题' };
+  var TSHORT = { j: '判断', s: '单选', m: '多选' };
+  var CH_COUNT = {};
+  CH.forEach(function (c) { CH_COUNT[c.no] = { j: 0, s: 0, m: 0, all: 0 }; });
+  Q.forEach(function (q) { CH_COUNT[q.ch][q.t]++; CH_COUNT[q.ch].all++; });
+
+  var TYPE_IDS = { j: [], s: [], m: [], all: [] };
+  Q.forEach(function (q) { TYPE_IDS[q.t].push(q.id); TYPE_IDS.all.push(q.id); });
+
+  /* ---------------- store ---------------- */
+  var KEY = 'fin-quiz-v1';
+  var S = { rec: {}, sess: null, set: { mode: 'practice' } };
+  try {
+    var raw = localStorage.getItem(KEY);
+    if (raw) {
+      var o = JSON.parse(raw);
+      S.rec = o.rec || {};
+      S.sess = o.sess || null;
+      S.set = Object.assign({ mode: 'practice' }, o.set || {});
+    }
+  } catch (e) { /* ignore corrupt state */ }
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { }
+  }
+
+  /* ---------------- helpers ---------------- */
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function pct(n, d) { return d ? Math.round(n * 100 / d) : 0; }
+  function fmtMs(ms) {
+    var s = Math.max(0, Math.floor(ms / 1000));
+    var h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), ss = s % 60;
+    function p(x) { return (x < 10 ? '0' : '') + x; }
+    return (h ? p(h) + ':' : '') + p(m) + ':' + p(ss);
+  }
+  function sortSel(a) { return String(a || '').split('').sort().join(''); }
+  function grade(q, sel) {
+    if (!sel) return null;
+    if (q.t === 'j') return sel === q.a;
+    return sortSel(sel) === sortSel(q.a);
+  }
+  function ansText(q, a) {
+    if (!a) return '—';
+    if (q.t === 'j') return a === 'T' ? '对' : '错';
+    return String(a).split('').join(' ');
+  }
+  function answeredCount() {
+    var n = 0; Q.forEach(function (q) { if (S.rec[q.id]) n++; }); return n;
+  }
+  function correctCount() {
+    var n = 0; Q.forEach(function (q) { if (S.rec[q.id] && S.rec[q.id].ok) n++; }); return n;
+  }
+  function wrongIds() {
+    return Q.filter(function (q) { return S.rec[q.id] && !S.rec[q.id].ok; }).map(function (q) { return q.id; });
+  }
+  function chapterStat(no) {
+    var a = 0, ok = 0;
+    Q.forEach(function (q) {
+      if (q.ch !== no || !S.rec[q.id]) return;
+      a++; if (S.rec[q.id].ok) ok++;
+    });
+    return { answered: a, ok: ok, total: CH_COUNT[no].all, acc: pct(ok, a) };
+  }
+  function typeStat(t) {
+    var ids = TYPE_IDS[t], a = 0, ok = 0;
+    ids.forEach(function (id) { var r = S.rec[id]; if (r) { a++; if (r.ok) ok++; } });
+    return { answered: a, ok: ok, total: ids.length, acc: pct(ok, a) };
+  }
+
+  var toastTimer = null;
+  function toast(msg) {
+    var el = document.getElementById('toast');
+    if (!el) {
+      el = document.createElement('div');
+      el.id = 'toast'; el.className = 'toast';
+      document.body.appendChild(el);
+    }
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.classList.remove('show'); }, 1800);
+  }
+
+  /* ---------------- routing ---------------- */
+  var route = { name: 'home' };
+  var sheetOpen = false;
+  var timerId = null;
+  var app = document.getElementById('app');
+
+  function go(name) {
+    route = { name: name };
+    render();
+  }
+
+  function render() {
+    if (route.name === 'quiz' && !(S.sess && !S.sess.finished)) route = { name: 'home' };
+    if (route.name === 'result' && !S.sess) route = { name: 'home' };
+    var html = '';
+    if (route.name === 'home') html = homeView();
+    else if (route.name === 'quiz') html = quizView();
+    else if (route.name === 'result') html = resultView();
+    else if (route.name === 'wrong') html = wrongView();
+    else if (route.name === 'stats') html = statsView();
+    app.innerHTML = html;
+    clearInterval(timerId); timerId = null;
+    if (route.name === 'quiz') {
+      tick();
+      timerId = setInterval(tick, 1000);
+    }
+    window.scrollTo(0, 0);
+  }
+
+  function tick() {
+    var el = document.getElementById('timer');
+    if (!el || !S.sess) return;
+    el.textContent = fmtMs(Date.now() - S.sess.t0);
+  }
+
+  /* ---------------- home ---------------- */
+  function homeView() {
+    var answered = answeredCount(), ok = correctCount(), wrong = wrongIds().length;
+    var mode = S.set.mode;
+    var h = '';
+
+    h += '<div class="wrap">';
+    h += '<div class="hero">' +
+      '<div class="kicker">2026 · 第一学期 · 修订版</div>' +
+      '<h1>金融学 · 刷题</h1>' +
+      '<p class="lead">判断 124 · 单选 136 · 多选 133，共 ' + Q.length + ' 题，全部附答案与解析</p>' +
+      '</div>';
+
+    h += '<div class="strip">' +
+      '<div class="cell"><div class="n">' + answered + '</div><div class="l">已作答</div></div>' +
+      '<div class="cell"><div class="n">' + pct(ok, answered) + '%</div><div class="l">正确率</div></div>' +
+      '<div class="cell"><div class="n">' + wrong + '</div><div class="l">错题待复习</div></div>' +
+      '</div>';
+
+    if (S.sess && !S.sess.finished) {
+      h += '<div class="section-title">接着上次</div>';
+      h += '<button class="resume" data-act="resume">' +
+        '<div class="r-main"><div class="r-t">' + esc(S.sess.title) + '</div>' +
+        '<div class="r-s">第 ' + (S.sess.i + 1) + ' / ' + S.sess.ids.length + ' 题 · ' +
+        (S.sess.mode === 'exam' ? '模考模式' : '练习模式') + '</div></div>' +
+        '<div class="r-go">继续</div></button>';
+    } else {
+      h += '<button class="btn btn-primary" style="width:100%;margin-top:14px" data-act="all">' +
+        '开始刷题 · 全部 ' + Q.length + ' 题</button>';
+    }
+
+    h += '<div class="section-title">练习方式 <small>先选模式，再选范围</small></div>';
+    h += '<div class="card" style="padding:14px 16px">' +
+      '<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">' +
+      '<div class="seg">' +
+      '<button data-mode="practice" class="' + (mode === 'practice' ? 'on' : '') + '">练习模式</button>' +
+      '<button data-mode="exam" class="' + (mode === 'exam' ? 'on' : '') + '">模考模式</button>' +
+      '</div></div>' +
+      '<div class="hint" style="margin-top:9px">' +
+      (mode === 'practice'
+        ? '练习模式：每题选完立即判对错、出解析，错了自动进错题本。'
+        : '模考模式：边做边存答案，交卷后统一给分，和真实考试一样。') +
+      '</div></div>';
+
+    h += '<div class="section-title">按章节 <small>共 12 章 · 393 题</small></div><div class="chapters">';
+    CH.forEach(function (c) {
+      var st = chapterStat(c.no);
+      h += '<button class="ch' + (st.answered === st.total ? ' done' : '') + '" data-act="ch" data-ch="' + c.no + '">' +
+        '<div class="c-n">' + esc(c.num) + '</div>' +
+        '<div class="c-t">' + esc(c.name) + '</div>' +
+        '<div class="c-bar"><i style="width:' + pct(st.answered, st.total) + '%"></i></div>' +
+        '<div class="c-m"><span>' + st.answered + ' / ' + st.total + ' 题</span><span>' +
+        (st.answered ? st.acc + '%' : '未开始') + '</span></div>' +
+        '</button>';
+    });
+    h += '</div>';
+
+    h += '<div class="section-title">按题型</div><div class="modes">';
+    ['j', 's', 'm'].forEach(function (t) {
+      var st = typeStat(t);
+      h += '<button class="mode" data-act="type" data-t="' + t + '">' +
+        '<div class="m-ic">' + TSHORT[t].charAt(0) + '</div>' +
+        '<div><div class="m-t">' + TNAME[t] + '专项</div>' +
+        '<div class="m-s">' + st.total + ' 题 · ' + (st.answered ? '做过 ' + st.answered + ' 题，' + st.acc + '%' : '还没练过') + '</div></div></button>';
+    });
+    h += '<button class="mode" data-act="random"><div class="m-ic">随</div>' +
+      '<div><div class="m-t">随机 20 题</div><div class="m-s">从全部题库里抽，查漏补缺</div></div></button>';
+    h += '</div>';
+
+    h += '<div class="section-title">复习与统计</div><div class="modes">';
+    h += '<button class="mode" data-act="wrong"><div class="m-ic">错</div>' +
+      '<div><div class="m-t">错题本</div><div class="m-s">' + wrong + ' 道错题，按错误次数排序</div></div></button>';
+    h += '<button class="mode" data-act="stats"><div class="m-ic">析</div>' +
+      '<div><div class="m-t">答题统计</div><div class="m-s">各章正确率，看哪里最薄弱</div></div></button>';
+    h += '</div>';
+
+    h += '<div class="divider"></div><p class="hint">进度与错题只存在这台设备的浏览器里，换设备不会同步。' +
+      '清除浏览器数据会重置记录。</p></div>';
+    return h;
+  }
+
+  /* ---------------- session ---------------- */
+  function startSession(ids, title, mode) {
+    if (!ids.length) { toast('这里还没有题目'); return; }
+    S.sess = {
+      ids: ids.slice(), i: 0, resp: {}, shown: {},
+      mode: mode || S.set.mode || 'practice', title: title, t0: Date.now(), finished: false
+    };
+    save();
+    sheetOpen = false;
+    route = { name: 'quiz' };
+    render();
+  }
+
+  function recordAnswer(q, sel, silent) {
+    var ok = grade(q, sel);
+    var r = S.rec[q.id] || { n: 0, w: 0 };
+    r.n = (r.n || 0) + 1;
+    if (!ok) r.w = (r.w || 0) + 1;
+    var wasWrong = S.rec[q.id] && !S.rec[q.id].ok;
+    r.ok = ok; r.sel = sel; r.t = Date.now();
+    S.rec[q.id] = r;
+    save();
+    if (ok && wasWrong && !silent) toast('答对了，已移出错题本');
+  }
+
+  /* ---------------- quiz ---------------- */
+  function quizView() {
+    var s = S.sess;
+    var q = byId[s.ids[s.i]];
+    if (!q) { go('home'); return ''; }
+    var sel = s.resp[q.id] || '';
+    var graded = s.mode === 'practice' && !!s.shown[q.id];
+    var ok = graded ? grade(q, sel) : null;
+    var total = s.ids.length;
+    var ansN = Object.keys(s.resp).filter(function (k) { return s.resp[k]; }).length;
+
+    var h = '';
+    h += '<div class="topbar">' +
+      '<button class="icon-btn" data-act="back" aria-label="返回">←</button>' +
+      '<div><div class="t-title">' + esc(s.title) + '</div>' +
+      '<div class="t-sub"><span id="timer">00:00</span> · ' + (s.i + 1) + ' / ' + total +
+      (s.mode === 'exam' ? ' · 已答 ' + ansN : '') + '</div></div>' +
+      '<div class="spacer"></div>' +
+      '<button class="icon-btn" data-act="sheet" aria-label="答题卡">☰</button></div>';
+
+    h += '<div class="wrap narrow">';
+    h += '<div class="pbar"><i style="width:' + pct(s.i + 1, total) + '%"></i></div>';
+    h += '<div class="qhead">' +
+      '<span class="tag ch">' + esc(CH[q.ch - 1].num) + '</span>' +
+      '<span class="tag t">' + TNAME[q.t] + '</span>' +
+      (graded ? (ok ? '<span class="tag" style="background:var(--ok-bg);color:#0b7a54">已答对</span>'
+        : '<span class="tag" style="background:var(--bad-bg);color:#b02f2f">已答错</span>') : '') +
+      '</div>';
+
+    h += '<div class="card qcard">';
+    h += '<div class="qidx">QUESTION ' + String(s.i + 1).padStart(2, '0') + ' / ' + total + '</div>';
+    h += '<p class="stem">' + esc(q.q) + '</p>';
+    h += q.t === 'j' ? judgeHTML(q, sel, graded) : optsHTML(q, sel, graded);
+
+    if (!graded && q.t === 'm') {
+      h += '<button class="btn btn-primary" style="width:100%;margin-top:14px" data-act="confirm"' +
+        (sel ? '' : ' disabled') + '>确认答案</button>';
+    }
+    if (graded) h += feedbackHTML(q, sel, ok);
+    h += '</div></div>';
+
+    /* bottom bar */
+    h += '<div class="bottombar"><div class="inner">';
+    h += '<button class="btn btn-ghost" data-act="prev"' + (s.i === 0 ? ' disabled' : '') + '>上一题</button>';
+    if (s.i === total - 1) {
+      h += s.mode === 'exam'
+        ? '<button class="btn btn-primary grow" data-act="submit">交卷</button>'
+        : '<button class="btn btn-primary grow" data-act="finish">完成本次</button>';
+    } else {
+      h += '<button class="btn btn-primary grow" data-act="next">下一题</button>';
+    }
+    h += '</div></div>';
+
+    if (sheetOpen) h += sheetHTML(s);
+    return h;
+  }
+
+  function optsHTML(q, sel, graded) {
+    var h = '<div class="opts">';
+    q.o.forEach(function (o) {
+      var k = o[0];
+      var picked = sel.indexOf(k) !== -1;
+      var cls = 'opt';
+      var mark = '';
+      if (graded) {
+        var isAns = q.a.indexOf(k) !== -1;
+        if (isAns) { cls += ' right'; mark = '<span class="mark" style="color:var(--ok)">正确</span>'; }
+        else if (picked) { cls += ' wrong'; mark = '<span class="mark" style="color:var(--bad)">你选的</span>'; }
+        else cls += ' muted';
+      } else if (picked) cls += ' sel';
+      h += '<button class="' + cls + '" data-act="pick" data-k="' + k + '">' +
+        '<span class="letter">' + k + '</span><span class="txt">' + esc(o[1]) + '</span>' + mark + '</button>';
+    });
+    return h + '</div>';
+  }
+
+  function judgeHTML(q, sel, graded) {
+    var h = '<div class="judge">';
+    [['T', '对'], ['F', '错']].forEach(function (p) {
+      var k = p[0], cls = 'jbtn', mark = '';
+      var picked = sel === k;
+      if (graded) {
+        if (q.a === k) { cls += ' right'; mark = ''; }
+        else if (picked) cls += ' wrong';
+        else cls += ' muted';
+      } else if (picked) cls += ' sel';
+      h += '<button class="' + cls + '" data-act="pick" data-k="' + k + '">' + p[1] + '</button>';
+    });
+    return h + '</div>';
+  }
+
+  function feedbackHTML(q, sel, ok) {
+    var h = '<div class="fb ' + (ok ? 'ok' : 'bad') + '">';
+    h += '<div class="f-head">' + (ok ? '✓ 回答正确' : '✕ 回答错误') + '</div>';
+    h += '<div class="f-ans">正确答案：<b>' + ansText(q, q.a) + '</b>';
+    if (!ok && sel) h += '　你的答案：' + ansText(q, sel);
+    h += '</div>';
+    if (q.note) h += '<div class="f-note">教材口径：' + esc(q.note) + '</div>';
+    if (q.e) h += '<div class="f-expl"><b>解析</b>　' + esc(q.e) + '</div>';
+    return h + '</div>';
+  }
+
+  function sheetHTML(s) {
+    var h = '<div class="sheet" data-act="sheet-close"><div class="panel">';
+    h += '<button class="icon-btn sheet-x" data-act="sheet-x" aria-label="关闭">×</button>';
+    h += '<h3>答题卡</h3><div class="sub">已答 ' +
+      Object.keys(s.resp).filter(function (k) { return s.resp[k]; }).length + ' / ' + s.ids.length +
+      ' · 点题号可直接跳转</div><div class="nums">';
+    s.ids.forEach(function (id, i) {
+      var done = !!s.resp[id];
+      h += '<button class="' + (i === s.i ? 'cur' : done ? 'done' : '') + '" data-act="jump" data-i="' + i + '">' + (i + 1) + '</button>';
+    });
+    h += '</div>';
+    if (s.mode === 'exam') {
+      h += '<div style="margin-top:18px"><button class="btn btn-primary" style="width:100%" data-act="submit">交卷并查看结果</button></div>';
+    }
+    h += '</div></div>';
+    return h;
+  }
+
+  /* ---------------- interaction ---------------- */
+  function pick(k) {
+    var s = S.sess, q = byId[s.ids[s.i]];
+    if (s.mode === 'practice' && s.shown[q.id]) return;
+    var cur = s.resp[q.id] || '';
+    if (q.t === 'm') {
+      var arr = cur.split('').filter(Boolean);
+      var i = arr.indexOf(k);
+      if (i >= 0) arr.splice(i, 1); else arr.push(k);
+      arr.sort();
+      s.resp[q.id] = arr.join('');
+    } else {
+      s.resp[q.id] = k;
+      if (s.mode === 'practice') {
+        s.shown[q.id] = true;
+        recordAnswer(q, k);
+      } else {
+        save();
+      }
+      render();
+      return;
+    }
+    save();
+    render();
+  }
+
+  function confirmMulti() {
+    var s = S.sess, q = byId[s.ids[s.i]];
+    var sel = s.resp[q.id] || '';
+    if (!sel) return;
+    if (s.mode === 'practice') {
+      s.shown[q.id] = true;
+      recordAnswer(q, sel);
+      render();
+    }
+  }
+
+  function nextQ(step) {
+    var s = S.sess;
+    step = step || 1;
+    var n = s.i + step;
+    if (n < 0 || n >= s.ids.length) return;
+    s.i = n;
+    sheetOpen = false;
+    save();
+    render();
+  }
+
+  function finish() {
+    var s = S.sess;
+    if (s.mode === 'exam') {
+      s.ids.forEach(function (id) {
+        var sel = s.resp[id];
+        if (sel) recordAnswer(byId[id], sel, true);
+      });
+    }
+    s.finished = true;
+    sheetOpen = false;
+    save();
+    route = { name: 'result' };
+    render();
+  }
+
+  /* ---------------- result ---------------- */
+  function sessionStats() {
+    var s = S.sess, ok = 0, bad = 0, skip = 0, rows = [];
+    s.ids.forEach(function (id, idx) {
+      var q = byId[id], sel = s.resp[id] || '';
+      var g = sel ? grade(q, sel) : null;
+      if (!sel) skip++; else if (g) ok++; else bad++;
+      rows.push({ i: idx, q: q, sel: sel, ok: g });
+    });
+    return { ok: ok, bad: bad, skip: skip, total: s.ids.length, rows: rows };
+  }
+
+  function resultView() {
+    var s = S.sess, st = sessionStats();
+    var score = pct(st.ok, st.total);
+    var used = Date.now() - s.t0;
+    var C = 2 * Math.PI * 72;
+    var off = C * (1 - score / 100);
+    var verdict = score >= 90 ? '稳了，这个状态上考场没问题。'
+      : score >= 75 ? '不错，把错题过一遍就更稳。'
+        : score >= 60 ? '刚过线，建议按章节再刷一遍薄弱部分。'
+          : '别急，先把错题的解析逐条读一遍，再重做。';
+
+    var h = '<div class="topbar"><button class="icon-btn" data-act="home">←</button>' +
+      '<div><div class="t-title">本次结果</div><div class="t-sub">' + esc(s.title) + '</div></div></div>';
+
+    h += '<div class="wrap narrow">';
+    h += '<div class="card"><div class="ring-wrap"><div class="ring">' +
+      '<svg width="168" height="168"><circle cx="84" cy="84" r="72" fill="none" stroke="#eef0f4" stroke-width="12"/>' +
+      '<circle cx="84" cy="84" r="72" fill="none" stroke="' + (score >= 60 ? '#0e9f6e' : '#d63c3c') +
+      '" stroke-width="12" stroke-linecap="round" stroke-dasharray="' + C.toFixed(1) +
+      '" stroke-dashoffset="' + off.toFixed(1) + '"/></svg>' +
+      '<div class="rv"><b>' + score + '</b><span>得分</span></div></div>' +
+      '<div class="verdict">' + verdict + '</div></div>';
+
+    h += '<div class="rgrid">' +
+      '<div class="c ok"><div class="n">' + st.ok + '</div><div class="l">答对</div></div>' +
+      '<div class="c bad"><div class="n">' + st.bad + '</div><div class="l">答错</div></div>' +
+      '<div class="c"><div class="n">' + st.skip + '</div><div class="l">未答</div></div>' +
+      '<div class="c"><div class="n">' + fmtMs(used) + '</div><div class="l">用时</div></div>' +
+      '</div></div>';
+
+    if (st.bad) {
+      h += '<div class="section-title">错题 ' + st.bad + ' 道 <small>点开看解析</small></div>';
+      st.rows.forEach(function (r) {
+        if (r.ok !== false) return;
+        h += wrongRow(r.q, r.sel, 'result');
+      });
+    }
+    if (st.skip) {
+      h += '<p class="hint" style="margin-top:14px">还有 ' + st.skip + ' 道没答，本次没算进正确率。</p>';
+    }
+
+    h += '<div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap">';
+    if (st.bad) h += '<button class="btn btn-primary grow" data-act="redo">重做这 ' + st.bad + ' 道错题</button>';
+    h += '<button class="btn btn-ghost" data-act="home">返回首页</button></div>';
+    h += '<div style="height:20px"></div></div>';
+    return h;
+  }
+
+  function wrongRow(q, sel, ctx) {
+    var r = S.rec[q.id] || {};
+    var h = '<div class="wrow" data-row="' + q.id + '">';
+    h += '<div class="w-meta"><span>' + esc(CH[q.ch - 1].num) + '</span><span>·</span><span>' + TNAME[q.t] + '</span>' +
+      (r.w ? '<span>·</span><span>错 ' + r.w + ' 次</span>' : '') + '<span class="w-more">解析</span></div>';
+    h += '<div class="w-q">' + esc(q.q) + '</div>';
+    h += '<div class="w-a">' + (sel ? '<span class="you">你的答案 ' + ansText(q, sel) + '</span>' : '<span class="you">未作答</span>') +
+      '<span class="cor">正确答案 ' + ansText(q, q.a) + '</span></div>';
+    if (q.note) h += '<div class="w-a" style="margin-top:4px;color:#b7791f;font-size:11.5px">教材口径：' + esc(q.note) + '</div>';
+    h += '<div class="w-expl">';
+    if (q.o.length) {
+      h += '<div class="w-opts">' + q.o.map(function (o) {
+        var isAns = q.a.indexOf(o[0]) !== -1;
+        return '<div class="wo' + (isAns ? ' ok' : '') + '"><b>' + o[0] + '</b>' + esc(o[1]) + '</div>';
+      }).join('') + '</div>';
+    }
+    h += '<div class="w-exp">' + esc(q.e) + '</div></div>';
+    h += '</div>';
+    return h;
+  }
+
+  /* ---------------- wrong book ---------------- */
+  function wrongView() {
+    var ids = wrongIds();
+    var h = '<div class="topbar"><button class="icon-btn" data-act="home">←</button>' +
+      '<div><div class="t-title">错题本</div><div class="t-sub">' + ids.length + ' 道待复习</div></div></div>';
+    h += '<div class="wrap narrow">';
+    if (!ids.length) {
+      h += '<div class="empty"><div class="e1">还没有错题</div><div>练习模式下答错的题会自动收进这里。</div></div>';
+      h += '<div style="text-align:center"><button class="btn btn-ghost" data-act="home">回首页刷几道</button></div>';
+      return h + '</div>';
+    }
+    var sorted = ids.slice().sort(function (a, b) {
+      return (S.rec[b].w || 0) - (S.rec[a].w || 0);
+    });
+    h += '<div style="display:flex;gap:10px;margin-bottom:6px">' +
+      '<button class="btn btn-primary grow" data-act="start-wrong">开始重做（' + ids.length + ' 题）</button></div>';
+    h += '<p class="hint" style="margin:10px 2px 0">点题目展开解析；重做时答对会自动移出。</p>';
+    sorted.forEach(function (id) {
+      var q = byId[id], r = S.rec[id];
+      h += wrongRow(q, r.sel || '', 'book');
+    });
+    h += '<div style="height:20px"></div></div>';
+    return h;
+  }
+
+  /* ---------------- stats ---------------- */
+  function statsView() {
+    var answered = answeredCount(), ok = correctCount(), wrong = wrongIds().length;
+    var h = '<div class="topbar"><button class="icon-btn" data-act="home">←</button>' +
+      '<div><div class="t-title">答题统计</div><div class="t-sub">共 ' + Q.length + ' 题</div></div></div>';
+    h += '<div class="wrap narrow">';
+    h += '<div class="strip">' +
+      '<div class="cell"><div class="n">' + answered + '</div><div class="l">已作答</div></div>' +
+      '<div class="cell"><div class="n">' + pct(ok, answered) + '%</div><div class="l">正确率</div></div>' +
+      '<div class="cell"><div class="n">' + wrong + '</div><div class="l">错题</div></div></div>';
+
+    h += '<div class="section-title">按章节</div><div class="card"><div class="bars">';
+    CH.forEach(function (c) {
+      var st = chapterStat(c.no);
+      h += '<div class="barrow"><div class="b-top"><b>' + esc(c.num) + ' ' + esc(c.name) + '</b>' +
+        '<span style="color:var(--muted)">' + (st.answered ? st.ok + '/' + st.answered + ' · ' + st.acc + '%' : '未开始') +
+        '</span></div><div class="b-track"><i style="width:' + st.acc + '%"></i></div></div>';
+    });
+    h += '</div></div>';
+
+    h += '<div class="section-title">按题型</div><div class="card"><div class="bars">';
+    ['j', 's', 'm'].forEach(function (t) {
+      var st = typeStat(t);
+      h += '<div class="barrow"><div class="b-top"><b>' + TNAME[t] + '</b>' +
+        '<span style="color:var(--muted)">' + (st.answered ? st.ok + '/' + st.answered + ' · ' + st.acc + '%' : '未开始') +
+        '</span></div><div class="b-track"><i style="width:' + st.acc + '%"></i></div></div>';
+    });
+    h += '</div></div>';
+
+    h += '<div class="divider"></div>';
+    h += '<button class="linkbtn" data-act="reset">清除全部作答记录</button>';
+    h += '<div style="height:20px"></div></div>';
+    return h;
+  }
+
+  /* ---------------- events ---------------- */
+  app.addEventListener('click', function (e) {
+    var mchip = e.target.closest('[data-mode]');
+    if (mchip) {
+      S.set.mode = mchip.getAttribute('data-mode');
+      save(); render(); return;
+    }
+    var el = e.target.closest('[data-act]');
+    if (!el) return;
+    var act = el.getAttribute('data-act');
+    if (act === 'sheet-close') {
+      if (e.target.closest('.panel')) return;
+      sheetOpen = false; render(); return;
+    }
+    switch (act) {
+      case 'ch': {
+        var no = +el.getAttribute('data-ch');
+        startSession(TYPE_IDS.all.filter(function (id) { return byId[id].ch === no; }),
+          CH[no - 1].num + ' ' + CH[no - 1].name, S.set.mode);
+        break;
+      }
+      case 'type':
+        var t = el.getAttribute('data-t');
+        startSession(TYPE_IDS[t], TNAME[t] + '专项', S.set.mode);
+        break;
+      case 'random': {
+        var pool = Q.map(function (q) { return q.id; });
+        for (var i = pool.length - 1; i > 0; i--) {
+          var j = Math.floor(Math.random() * (i + 1));
+          var tmp = pool[i]; pool[i] = pool[j]; pool[j] = tmp;
+        }
+        startSession(pool.slice(0, 20), '随机 20 题', S.set.mode);
+        break;
+      }
+      case 'all': startSession(TYPE_IDS.all, '全部 ' + Q.length + ' 题', S.set.mode); break;
+      case 'resume': route = { name: 'quiz' }; render(); break;
+      case 'wrong': go('wrong'); break;
+      case 'stats': go('stats'); break;
+      case 'home': route = { name: 'home' }; render(); break;
+      case 'back':
+        if (S.sess && !S.sess.finished && Object.keys(S.sess.resp).length) {
+          if (!confirm('退出会把当前进度存下来，下次可以继续。确定返回首页？')) break;
+        }
+        route = { name: 'home' }; render(); break;
+      case 'pick': pick(el.getAttribute('data-k')); break;
+      case 'confirm': confirmMulti(); break;
+      case 'next': {
+        var cs = S.sess, cq = byId[cs.ids[cs.i]];
+        if (cs.mode === 'practice' && cq.t === 'm' && cs.resp[cq.id] && !cs.shown[cq.id]) {
+          toast('先点「确认答案」，再看看对不对'); break;
+        }
+        nextQ(1); break;
+      }
+      case 'prev': nextQ(-1); break;
+      case 'sheet': sheetOpen = true; render(); break;
+      case 'sheet-x': sheetOpen = false; render(); break;
+      case 'jump': s_jump(+el.getAttribute('data-i')); break;
+      case 'submit': finish(); break;
+      case 'finish': finish(); break;
+      case 'redo': {
+        var w = sessionStats().rows.filter(function (r) { return r.ok === false; }).map(function (r) { return r.q.id; });
+        startSession(w, '重做错题（' + w.length + '）', 'practice');
+        break;
+      }
+      case 'start-wrong': {
+        var ws = wrongIds();
+        startSession(ws, '错题重做（' + ws.length + '）', 'practice');
+        break;
+      }
+      case 'reset':
+        if (confirm('确定清除全部作答记录和错题本？此操作不可恢复。')) {
+          S.rec = {}; S.sess = null; save(); toast('已清除'); render();
+        }
+        break;
+      default: break;
+    }
+  });
+
+  function s_jump(i) {
+    var s = S.sess;
+    if (!s || i < 0 || i >= s.ids.length) return;
+    s.i = i; sheetOpen = false; save(); render();
+  }
+
+  app.addEventListener('click', function (e) {
+    var row = e.target.closest('.wrow');
+    if (row && !e.target.closest('[data-act]')) {
+      row.classList.toggle('open');
+    }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (route.name !== 'quiz' || !S.sess) return;
+    var k = e.key.toLowerCase();
+    var q = byId[S.sess.ids[S.sess.i]];
+    var letters = q.t === 'j' ? ['1', '2'] : q.o.map(function (o) { return o[0].toLowerCase(); });
+    if (q.t === 'j' && (k === '1' || k === '2')) {
+      pick(k === '1' ? 'T' : 'F'); e.preventDefault(); return;
+    }
+    if (k.length === 1 && letters.indexOf(k) >= 0 && q.t !== 'j') {
+      pick(k.toUpperCase()); e.preventDefault(); return;
+    }
+    if (e.key === 'Enter') {
+      if (q.t === 'm' && S.sess.mode === 'practice' && !S.sess.shown[q.id]) { confirmMulti(); }
+      else if (S.sess.i < S.sess.ids.length - 1) { nextQ(1); }
+      e.preventDefault();
+    }
+    if (e.key === 'ArrowRight') nextQ(1);
+    if (e.key === 'ArrowLeft') nextQ(-1);
+  });
+
+  /* ---------------- demo / selftest ---------------- */
+  if (window.__TEST__) {
+    window.__quiz = {
+      Q: Q, CH: CH, grade: grade, ansText: ansText, pct: pct,
+      start: startSession, pick: pick, confirm: confirmMulti, next: nextQ,
+      finish: finish, stats: sessionStats, wrongIds: wrongIds, state: S, render: render,
+      cur: function () { return route.name; }
+    };
+  }
+
+  var qs = new URLSearchParams(location.search);
+  var demo = qs.get('demo');
+
+  window.addEventListener('error', function (ev) {
+    document.title = 'JSERR:' + ev.message;
+  });
+
+  if (qs.has('selftest')) {
+    var bad = [];
+    Q.forEach(function (q) {
+      if (!q.q || !q.a) bad.push(q.id + ':empty');
+      if (q.t !== 'j') {
+        var ls = q.o.map(function (o) { return o[0]; }).join('');
+        q.a.split('').forEach(function (c) { if (ls.indexOf(c) < 0) bad.push(q.id + ':ans'); });
+      }
+      if (!q.e) bad.push(q.id + ':noexpl');
+    });
+    document.title = bad.length ? 'SELFTEST:FAIL:' + bad.slice(0, 6).join(',') : 'SELFTEST:OK:' + Q.length;
+  }
+
+  if (demo === 'quiz') {
+    startSession(TYPE_IDS.s.slice(0, 10), '单选题专项', 'practice');
+  } else if (demo === 'multi') {
+    startSession(TYPE_IDS.m.slice(0, 10), '多选题专项', 'practice');
+  } else if (demo === 'multifb') {
+    startSession(TYPE_IDS.m.slice(0, 10), '多选题专项', 'practice');
+    var mq = byId[S.sess.ids[0]];
+    pick(mq.o[0][0]);
+    confirmMulti();
+  } else if (demo === 'sheet') {
+    startSession(TYPE_IDS.s.slice(0, 10), '单选题专项', 'practice');
+    sheetOpen = true;
+    render();
+  } else if (demo === 'okfb') {
+    startSession(TYPE_IDS.s.slice(0, 10), '单选题专项', 'practice');
+    var oq = byId[S.sess.ids[0]];
+    pick(oq.a);
+  } else if (demo === 'judge') {
+    var s0 = S.sess = {
+      ids: TYPE_IDS.j.slice(0, 10), i: 0, resp: {}, shown: {}, mode: 'practice',
+      title: '判断题专项', t0: Date.now(), finished: false
+    };
+    s0.resp[s0.ids[0]] = 'T'; s0.shown[s0.ids[0]] = true;
+    recordAnswer(byId[s0.ids[0]], 'T');
+    route = { name: 'quiz' }; render();
+  } else if (demo === 'result') {
+    var ids = TYPE_IDS.all.slice(0, 12);
+    S.sess = { ids: ids, i: 0, resp: {}, shown: {}, mode: 'exam', title: '随机 12 题', t0: Date.now() - 754000, finished: false };
+    ids.forEach(function (id, i) {
+      var q = byId[id];
+      var right = q.t === 'j' ? q.a : q.a.split('').sort().join('');
+      S.sess.resp[id] = i % 3 === 0 ? wrongPick(q, right) : right;
+    });
+    finish();
+  } else if (demo === 'wrong') {
+    var ids2 = TYPE_IDS.all.slice(0, 4);
+    ids2.forEach(function (id, i) {
+      var q = byId[id];
+      S.rec[id] = { ok: false, sel: wrongPick(q, q.a), n: 1, w: 2 - (i % 2), t: Date.now() };
+    });
+    save(); go('wrong');
+  } else if (demo === 'stats') {
+    Q.forEach(function (q, i) {
+      if (i % 3) S.rec[q.id] = { ok: i % 4 !== 0, sel: '', n: 1, w: 0, t: Date.now() };
+    });
+    save(); go('stats');
+  } else {
+    render();
+  }
+
+  function wrongPick(q, right) {
+    if (q.t === 'j') return right === 'T' ? 'F' : 'T';
+    var ls = q.o.map(function (o) { return o[0]; });
+    for (var i = 0; i < ls.length; i++) if (right.indexOf(ls[i]) < 0) return ls[i];
+    return ls[0];
+  }
+})();
+
+</script>
+</body>
+</html>
